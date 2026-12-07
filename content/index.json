@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "name": "Candle Gradients",
+  "name": "APaint content library",
   "author": "Candle 3D",
-  "revision": 1,
+  "revision": 2,
   "license": "CC-BY-4.0",
   "items": [
     {
@@ -10,17 +10,17 @@
       "name": "Ember Glow",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 1,
+      "revision": 2,
       "pack": {
         "file": "packs/ember-glow.apack",
-        "bytes": 1206,
-        "sha256": "02437f4ad3d8f79631b2551638691dc17bf76fdce60c776101ea656675c3a5d5",
+        "bytes": 1223,
+        "sha256": "bc6ec0fad700bdb8485613d854b72ca7f137f712201346f8cf524dd9ec4023a8",
         "url": ""
       },
       "thumb": {
         "file": "thumbs/ember-glow.png",
-        "bytes": 2230,
-        "sha256": "bd808d769c241b37a65c35b064c3222c8bde476dd6f4e3e53ef90e29dd16b68e",
+        "bytes": 1091,
+        "sha256": "ef6f1d7a3b9366e2e0d59793e9a0d9db6bc32fca1496e1e91351f415a750de3b",
         "url": ""
       }
     },
@@ -29,17 +29,17 @@
       "name": "Deep Ocean",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 1,
+      "revision": 2,
       "pack": {
         "file": "packs/deep-ocean.apack",
-        "bytes": 1161,
-        "sha256": "a0c072a042dacc5fc3a6313d0412071445d8f79185f8f6b5085b9e3a03b7d756",
+        "bytes": 1175,
+        "sha256": "53070d68422af72d0bb83169325c2f5eaf73b23a69e41b800a3616aa183f17e0",
         "url": ""
       },
       "thumb": {
         "file": "thumbs/deep-ocean.png",
-        "bytes": 2213,
-        "sha256": "92398fe2ca2db53c66367f0c78eb18b9c1a7c98860f8079b4b5562b2d10d6d3f",
+        "bytes": 1041,
+        "sha256": "9f00b1a9402ff8850cbbf30cfec368c41a8b0c396717d1a8e93133513e8f2d6b",
         "url": ""
       }
     },
@@ -48,17 +48,17 @@
       "name": "Copper Patina",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 1,
+      "revision": 2,
       "pack": {
         "file": "packs/copper-patina.apack",
-        "bytes": 1220,
-        "sha256": "fcb45c66be83fe607acd501f61241563403415c59dcc5e2e2f4d0f4e59a10d7f",
+        "bytes": 1234,
+        "sha256": "c5c2663de1b84a7cafdb522c39f098f090c010b73c1bd0e21feeab7d63c0d1fa",
         "url": ""
       },
       "thumb": {
         "file": "thumbs/copper-patina.png",
-        "bytes": 2222,
-        "sha256": "57290475a312aa0c9382d51ed6e1375727544f5d5a7bcb50d31d209ddccf0f9a",
+        "bytes": 1093,
+        "sha256": "117211d47150c53a93de0540a9d2130dd3bab599e7a4d12e2318cab123469d39",
         "url": ""
       }
     },
@@ -67,17 +67,17 @@
       "name": "Lavender Dusk",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 1,
+      "revision": 2,
       "pack": {
         "file": "packs/lavender-dusk.apack",
-        "bytes": 1190,
-        "sha256": "6aa21f88fee4dd446a3117e9912aad3b73c734ece29116297e96ff1a3462f00c",
+        "bytes": 1203,
+        "sha256": "e0ae27cd37793e307b2413c60257dc1776b16764aa3fd4950207762a1fefbd71",
         "url": ""
       },
       "thumb": {
         "file": "thumbs/lavender-dusk.png",
-        "bytes": 2225,
-        "sha256": "55a71005263f51702c808c246813d96e0670e429d1e2d719e80ac6967140b5dc",
+        "bytes": 1028,
+        "sha256": "af01a633207dd1827791ff8b87c7c689c6c2b5b20d8f0fb548c01799711504d3",
         "url": ""
       }
     },
@@ -86,17 +86,17 @@
       "name": "Forest Canopy",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 1,
+      "revision": 2,
       "pack": {
         "file": "packs/forest-canopy.apack",
-        "bytes": 1198,
-        "sha256": "341c5d9b79ad27a95df67195d60e51ef31b433664dc89b3de1cd585d70482e11",
+        "bytes": 1213,
+        "sha256": "44fca8359478148145fdc87da97597376adc9fe3530ef095f74adb2cd4425632",
         "url": ""
       },
       "thumb": {
         "file": "thumbs/forest-canopy.png",
-        "bytes": 2218,
-        "sha256": "13c8028ada0a5e5da651b06d8d8062bd64f4cb975dc8680e8efb64a9a3116709",
+        "bytes": 1067,
+        "sha256": "e8cc6fbe0a9af380e646ba51f32856ef26a270669008d08aba5520ef46032e43",
         "url": ""
       }
     },
@@ -105,17 +105,17 @@
       "name": "Desert Clay",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 1,
+      "revision": 2,
       "pack": {
         "file": "packs/desert-clay.apack",
-        "bytes": 1183,
-        "sha256": "bb0ae7d933c1ee838b8844e8b29bddd2dfa4c3ea7e1c8153e1cac6c294e86325",
+        "bytes": 1196,
+        "sha256": "3906173d72a36edcc8e277419da25b3a37e0e21dc211dff13550869e9e19bbd4",
         "url": ""
       },
       "thumb": {
         "file": "thumbs/desert-clay.png",
-        "bytes": 2216,
-        "sha256": "c7116522fc74ef85bbf4cd9f5aca1169d123a5cfacf3e318bd12295b94789e12",
+        "bytes": 1072,
+        "sha256": "78accf508bdd0c1053d13cdd3bbd01a2abc00a76c27c8aa25544f28bb8dcc73c",
         "url": ""
       }
     },
@@ -124,17 +124,17 @@
       "name": "Neon Signal",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 1,
+      "revision": 2,
       "pack": {
         "file": "packs/neon-signal.apack",
-        "bytes": 1208,
-        "sha256": "53bfad92819f0b8f42a8af0c50df06305c328c393f49f49d470ad8b24efca55a",
+        "bytes": 1223,
+        "sha256": "1f5779ac154a40852bfba8433ee5468d80a9fd14f11ff84b83df8047ea377598",
         "url": ""
       },
       "thumb": {
         "file": "thumbs/neon-signal.png",
-        "bytes": 2195,
-        "sha256": "8d7bbd1db50ce3cf1ad68ab0aeb2e574074554ca1d34dbb845e0180f878045ab",
+        "bytes": 1047,
+        "sha256": "dd80063e4e4e977ecae59fa5f4e9ea1b23cb841509204740263b24b450c4276d",
         "url": ""
       }
     },
@@ -143,17 +143,17 @@
       "name": "Mono Fade",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 1,
+      "revision": 2,
       "pack": {
         "file": "packs/mono-fade.apack",
-        "bytes": 1108,
-        "sha256": "1734c1a7489fb606cc6208156925525b422224f781c0e1afcdf518aa157a4faa",
+        "bytes": 1122,
+        "sha256": "a4b7608d6ffe81e68eb3349affb6242e98a6e5ec0dabbf8b7f0ed79776282037",
         "url": ""
       },
       "thumb": {
         "file": "thumbs/mono-fade.png",
-        "bytes": 2220,
-        "sha256": "bcd9afee38daf07bc45afe2bc70fb332f4a8042ccc7ca5627345fa5c5fa21f7b",
+        "bytes": 990,
+        "sha256": "4dc9cfefc3824c7aba3fb033802da083037ef0a30ca8009af921e47757fba67f",
         "url": ""
       }
     },
@@ -162,17 +162,17 @@
       "name": "Gold Leaf",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 1,
+      "revision": 2,
       "pack": {
         "file": "packs/gold-leaf.apack",
-        "bytes": 1169,
-        "sha256": "6737985ad6324026b760160adfa4b527b7d84c72065089678f82f483b390c2fc",
+        "bytes": 1185,
+        "sha256": "73ccf743c552c9912f304d6003d6f068eadff0210f75050f4a09c82c9affa0d5",
         "url": ""
       },
       "thumb": {
         "file": "thumbs/gold-leaf.png",
-        "bytes": 2223,
-        "sha256": "026ffd5d48134ea1725dd4c5af8ba331e05df3de02c199a9e1f1fa496d58784c",
+        "bytes": 1043,
+        "sha256": "c527a5c09cf94ced87f976776c6f42078ddf0c168a2657f0878facc1292a0a79",
         "url": ""
       }
     },
@@ -181,17 +181,17 @@
       "name": "Storm Front",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 1,
+      "revision": 2,
       "pack": {
         "file": "packs/storm-front.apack",
-        "bytes": 1170,
-        "sha256": "01ebd78df2bb21f3b080593d3b1cbf548be0b94f73e1f58f98ce1070a49234c3",
+        "bytes": 1182,
+        "sha256": "ea7dcbb5de4763a3f11eb8e0cef1c37c57d369d862e9ab2d09b2221bd3381f2d",
         "url": ""
       },
       "thumb": {
         "file": "thumbs/storm-front.png",
-        "bytes": 2223,
-        "sha256": "a1022d4f5e50ff53a546f7f5a5c3c16dc1918af94a01abb16df5dbc401a8dc83",
+        "bytes": 1054,
+        "sha256": "c7615d7e7532e4e2326f12718e09246a779cd96d36ef8bf13429bdc75873e377",
         "url": ""
       }
     },
@@ -200,17 +200,17 @@
       "name": "Cherry Blossom",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 1,
+      "revision": 2,
       "pack": {
         "file": "packs/cherry-blossom.apack",
-        "bytes": 1193,
-        "sha256": "a13dad9446378d69f87e6eded368505c9968372e15d7043080aff69e9eadcec4",
+        "bytes": 1209,
+        "sha256": "2737d75e9850118a8bcc3557e2925d5cc250cc937e186e1bcc5e6b48f9bb44d3",
         "url": ""
       },
       "thumb": {
         "file": "thumbs/cherry-blossom.png",
-        "bytes": 2217,
-        "sha256": "5d05c0b31e23667a2a26593f1f4d5d4abbefbece94084a643f42400b6a25bff9",
+        "bytes": 1083,
+        "sha256": "df2c93879ced515f6694916890d17498559c5e3de087ee65aa6883aa4cdbb469",
         "url": ""
       }
     },
@@ -219,17 +219,188 @@
       "name": "Toxic Slime",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 1,
+      "revision": 2,
       "pack": {
         "file": "packs/toxic-slime.apack",
-        "bytes": 1179,
-        "sha256": "24c0a32b8d8cd2e31a1be448a64b11a5f163104bd5b3a6646a7becf8f9cec321",
+        "bytes": 1191,
+        "sha256": "d0e71d9e8a3435c2ecd2fd0e459534aa58d4db83a0db19d693628db741c63e6a",
         "url": ""
       },
       "thumb": {
         "file": "thumbs/toxic-slime.png",
-        "bytes": 2228,
-        "sha256": "3fa8d15d7f439d610de740a0edbc2ed5291bcdfdbe8da40c9fe74c3bbb9a137a",
+        "bytes": 999,
+        "sha256": "c017c3a1758d11095b625373d924cc08a5c6694c9ff00190954ba844baf38c08",
+        "url": ""
+      }
+    },
+    {
+      "id": "board-formed-concrete",
+      "name": "Board-Formed Concrete",
+      "kind": "material",
+      "category": "Stone",
+      "revision": 1,
+      "pack": {
+        "file": "packs/board-formed-concrete.apack",
+        "bytes": 54060,
+        "sha256": "38a593b2e2157d175b0afddf964a6e05bd8d43fee0a52fb4ff6cdb698995125c",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/board-formed-concrete.png",
+        "bytes": 17836,
+        "sha256": "605e1a010e3d7e4d992677723d057049f78961354cc0eaea60c2234724a07e3a",
+        "url": ""
+      }
+    },
+    {
+      "id": "diamond-plate",
+      "name": "Diamond Plate",
+      "kind": "material",
+      "category": "Metal",
+      "revision": 1,
+      "pack": {
+        "file": "packs/diamond-plate.apack",
+        "bytes": 53083,
+        "sha256": "569388c258e22142b4571d2a0e324bff8cd88f182f1608b14f16235d8e263afc",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/diamond-plate.png",
+        "bytes": 17627,
+        "sha256": "069c33d8c62a3c7119494ba01a2d23971da7100b9969e10a9a5b010be12e2624",
+        "url": ""
+      }
+    },
+    {
+      "id": "dry-cracked-mud",
+      "name": "Dry Cracked Mud",
+      "kind": "material",
+      "category": "Ground",
+      "revision": 1,
+      "pack": {
+        "file": "packs/dry-cracked-mud.apack",
+        "bytes": 52354,
+        "sha256": "257c582c205dbcc48fddcba66c60a2a0e560ffb52fcc743bf801019f02d7ad33",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/dry-cracked-mud.png",
+        "bytes": 17680,
+        "sha256": "7cdbc77d6d3d4e65695ca3b636bfd91a9341bfe7b24b2c749533457765a9c5d2",
+        "url": ""
+      }
+    },
+    {
+      "id": "hammered-copper",
+      "name": "Hammered Copper",
+      "kind": "material",
+      "category": "Metal",
+      "revision": 1,
+      "pack": {
+        "file": "packs/hammered-copper.apack",
+        "bytes": 52175,
+        "sha256": "eedde8ce4690d7d0577c15318ce83ffb46293ae69418587ec5af2635c044de15",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/hammered-copper.png",
+        "bytes": 16931,
+        "sha256": "db5ccd0a96cf7f18a0ce19bdef98f11ca2a2000cd57dff4bf53352679e3d9fa2",
+        "url": ""
+      }
+    },
+    {
+      "id": "linen-canvas",
+      "name": "Linen Canvas",
+      "kind": "material",
+      "category": "Fabric",
+      "revision": 1,
+      "pack": {
+        "file": "packs/linen-canvas.apack",
+        "bytes": 71994,
+        "sha256": "b29ce8a3905ad62ec443fc61cb6ea43c403325d8c4d3a3818ade735c578ddc67",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/linen-canvas.png",
+        "bytes": 21021,
+        "sha256": "8ee9fa44d8edc26d9e1982fd32912cac1ffc04b6ff8ebbdb7d0a8cd5d1fc122f",
+        "url": ""
+      }
+    },
+    {
+      "id": "oak-plank-floor",
+      "name": "Oak Plank Floor",
+      "kind": "material",
+      "category": "Wood",
+      "revision": 1,
+      "pack": {
+        "file": "packs/oak-plank-floor.apack",
+        "bytes": 60852,
+        "sha256": "8caf813d71f48ecfaaf6ab056d170d35df9cc8a6ae2f3581efcdb528a934428a",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/oak-plank-floor.png",
+        "bytes": 18373,
+        "sha256": "c985c6e9f2cf21045a48c216759161d5e7c60c945b453d360c158a313c7e78f9",
+        "url": ""
+      }
+    },
+    {
+      "id": "pine-boards",
+      "name": "Pine Boards",
+      "kind": "material",
+      "category": "Wood",
+      "revision": 1,
+      "pack": {
+        "file": "packs/pine-boards.apack",
+        "bytes": 53289,
+        "sha256": "54494bc53f7358650022ade2f4c2246f4a8dd39a7dc903aa80a22be14daa72a7",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/pine-boards.png",
+        "bytes": 17587,
+        "sha256": "521e0aa9a0686601b4e00fedfa62e9e5f081d958dc27d4f6d87c077103b526ca",
+        "url": ""
+      }
+    },
+    {
+      "id": "red-brick-running-bond",
+      "name": "Red Brick Running Bond",
+      "kind": "material",
+      "category": "Stone",
+      "revision": 1,
+      "pack": {
+        "file": "packs/red-brick-running-bond.apack",
+        "bytes": 67786,
+        "sha256": "f5d564cf394a0fc397d89160ab5e8580d67d78a847b41d2133560ea1b118314a",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/red-brick-running-bond.png",
+        "bytes": 19435,
+        "sha256": "eea4a5e4870fcaed2c027317e562fa01db8195e430c9779a458241a75700e451",
+        "url": ""
+      }
+    },
+    {
+      "id": "walnut-veneer",
+      "name": "Walnut Veneer",
+      "kind": "material",
+      "category": "Wood",
+      "revision": 1,
+      "pack": {
+        "file": "packs/walnut-veneer.apack",
+        "bytes": 54412,
+        "sha256": "900d5b0a6819b1d60a33083ecad6d4f442570cc78ec5e06d7df180d423e038f2",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/walnut-veneer.png",
+        "bytes": 17354,
+        "sha256": "0a9bed9b4c26ed09fd93c6180b2912ad2a17e9401043217ddcebc07cf1122128",
         "url": ""
       }
     }
