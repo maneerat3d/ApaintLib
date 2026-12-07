@@ -1,0 +1,237 @@
+{
+  "format": 1,
+  "name": "Candle Gradients",
+  "author": "Candle 3D",
+  "revision": 1,
+  "license": "CC-BY-4.0",
+  "items": [
+    {
+      "id": "ember-glow",
+      "name": "Ember Glow",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 1,
+      "pack": {
+        "file": "packs/ember-glow.apack",
+        "bytes": 1206,
+        "sha256": "02437f4ad3d8f79631b2551638691dc17bf76fdce60c776101ea656675c3a5d5",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/ember-glow.png",
+        "bytes": 2230,
+        "sha256": "bd808d769c241b37a65c35b064c3222c8bde476dd6f4e3e53ef90e29dd16b68e",
+        "url": ""
+      }
+    },
+    {
+      "id": "deep-ocean",
+      "name": "Deep Ocean",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 1,
+      "pack": {
+        "file": "packs/deep-ocean.apack",
+        "bytes": 1161,
+        "sha256": "a0c072a042dacc5fc3a6313d0412071445d8f79185f8f6b5085b9e3a03b7d756",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/deep-ocean.png",
+        "bytes": 2213,
+        "sha256": "92398fe2ca2db53c66367f0c78eb18b9c1a7c98860f8079b4b5562b2d10d6d3f",
+        "url": ""
+      }
+    },
+    {
+      "id": "copper-patina",
+      "name": "Copper Patina",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 1,
+      "pack": {
+        "file": "packs/copper-patina.apack",
+        "bytes": 1220,
+        "sha256": "fcb45c66be83fe607acd501f61241563403415c59dcc5e2e2f4d0f4e59a10d7f",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/copper-patina.png",
+        "bytes": 2222,
+        "sha256": "57290475a312aa0c9382d51ed6e1375727544f5d5a7bcb50d31d209ddccf0f9a",
+        "url": ""
+      }
+    },
+    {
+      "id": "lavender-dusk",
+      "name": "Lavender Dusk",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 1,
+      "pack": {
+        "file": "packs/lavender-dusk.apack",
+        "bytes": 1190,
+        "sha256": "6aa21f88fee4dd446a3117e9912aad3b73c734ece29116297e96ff1a3462f00c",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/lavender-dusk.png",
+        "bytes": 2225,
+        "sha256": "55a71005263f51702c808c246813d96e0670e429d1e2d719e80ac6967140b5dc",
+        "url": ""
+      }
+    },
+    {
+      "id": "forest-canopy",
+      "name": "Forest Canopy",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 1,
+      "pack": {
+        "file": "packs/forest-canopy.apack",
+        "bytes": 1198,
+        "sha256": "341c5d9b79ad27a95df67195d60e51ef31b433664dc89b3de1cd585d70482e11",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/forest-canopy.png",
+        "bytes": 2218,
+        "sha256": "13c8028ada0a5e5da651b06d8d8062bd64f4cb975dc8680e8efb64a9a3116709",
+        "url": ""
+      }
+    },
+    {
+      "id": "desert-clay",
+      "name": "Desert Clay",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 1,
+      "pack": {
+        "file": "packs/desert-clay.apack",
+        "bytes": 1183,
+        "sha256": "bb0ae7d933c1ee838b8844e8b29bddd2dfa4c3ea7e1c8153e1cac6c294e86325",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/desert-clay.png",
+        "bytes": 2216,
+        "sha256": "c7116522fc74ef85bbf4cd9f5aca1169d123a5cfacf3e318bd12295b94789e12",
+        "url": ""
+      }
+    },
+    {
+      "id": "neon-signal",
+      "name": "Neon Signal",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 1,
+      "pack": {
+        "file": "packs/neon-signal.apack",
+        "bytes": 1208,
+        "sha256": "53bfad92819f0b8f42a8af0c50df06305c328c393f49f49d470ad8b24efca55a",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/neon-signal.png",
+        "bytes": 2195,
+        "sha256": "8d7bbd1db50ce3cf1ad68ab0aeb2e574074554ca1d34dbb845e0180f878045ab",
+        "url": ""
+      }
+    },
+    {
+      "id": "mono-fade",
+      "name": "Mono Fade",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 1,
+      "pack": {
+        "file": "packs/mono-fade.apack",
+        "bytes": 1108,
+        "sha256": "1734c1a7489fb606cc6208156925525b422224f781c0e1afcdf518aa157a4faa",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/mono-fade.png",
+        "bytes": 2220,
+        "sha256": "bcd9afee38daf07bc45afe2bc70fb332f4a8042ccc7ca5627345fa5c5fa21f7b",
+        "url": ""
+      }
+    },
+    {
+      "id": "gold-leaf",
+      "name": "Gold Leaf",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 1,
+      "pack": {
+        "file": "packs/gold-leaf.apack",
+        "bytes": 1169,
+        "sha256": "6737985ad6324026b760160adfa4b527b7d84c72065089678f82f483b390c2fc",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/gold-leaf.png",
+        "bytes": 2223,
+        "sha256": "026ffd5d48134ea1725dd4c5af8ba331e05df3de02c199a9e1f1fa496d58784c",
+        "url": ""
+      }
+    },
+    {
+      "id": "storm-front",
+      "name": "Storm Front",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 1,
+      "pack": {
+        "file": "packs/storm-front.apack",
+        "bytes": 1170,
+        "sha256": "01ebd78df2bb21f3b080593d3b1cbf548be0b94f73e1f58f98ce1070a49234c3",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/storm-front.png",
+        "bytes": 2223,
+        "sha256": "a1022d4f5e50ff53a546f7f5a5c3c16dc1918af94a01abb16df5dbc401a8dc83",
+        "url": ""
+      }
+    },
+    {
+      "id": "cherry-blossom",
+      "name": "Cherry Blossom",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 1,
+      "pack": {
+        "file": "packs/cherry-blossom.apack",
+        "bytes": 1193,
+        "sha256": "a13dad9446378d69f87e6eded368505c9968372e15d7043080aff69e9eadcec4",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/cherry-blossom.png",
+        "bytes": 2217,
+        "sha256": "5d05c0b31e23667a2a26593f1f4d5d4abbefbece94084a643f42400b6a25bff9",
+        "url": ""
+      }
+    },
+    {
+      "id": "toxic-slime",
+      "name": "Toxic Slime",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 1,
+      "pack": {
+        "file": "packs/toxic-slime.apack",
+        "bytes": 1179,
+        "sha256": "24c0a32b8d8cd2e31a1be448a64b11a5f163104bd5b3a6646a7becf8f9cec321",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/toxic-slime.png",
+        "bytes": 2228,
+        "sha256": "3fa8d15d7f439d610de740a0edbc2ed5291bcdfdbe8da40c9fe74c3bbb9a137a",
+        "url": ""
+      }
+    }
+  ]
+}
