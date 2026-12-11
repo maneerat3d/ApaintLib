@@ -2,7 +2,7 @@
   "format": 1,
   "name": "APaint content library",
   "author": "Candle 3D",
-  "revision": 3,
+  "revision": 4,
   "license": "CC-BY-4.0",
   "items": [
     {
@@ -234,6 +234,25 @@
       }
     },
     {
+      "id": "anodised-aluminium-blue",
+      "name": "Anodised Aluminium Blue",
+      "kind": "material",
+      "category": "Metal",
+      "revision": 1,
+      "pack": {
+        "file": "packs/anodised-aluminium-blue.apack",
+        "bytes": 56922,
+        "sha256": "b53d39a550c0a8dbc7ebc389c354c568ba71594ded426fdca37c706153fbea31",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/anodised-aluminium-blue.png",
+        "bytes": 17434,
+        "sha256": "74135a50229186f0511ad9f210fae1b38a4360797c1fa1cb96753fbd03208410",
+        "url": ""
+      }
+    },
+    {
       "id": "beach-sand-ripples",
       "name": "Beach Sand Ripples",
       "kind": "material",
@@ -287,6 +306,63 @@
         "file": "thumbs/board-formed-concrete.png",
         "bytes": 17836,
         "sha256": "605e1a010e3d7e4d992677723d057049f78961354cc0eaea60c2234724a07e3a",
+        "url": ""
+      }
+    },
+    {
+      "id": "burlap-sack",
+      "name": "Burlap Sack",
+      "kind": "material",
+      "category": "Fabric",
+      "revision": 1,
+      "pack": {
+        "file": "packs/burlap-sack.apack",
+        "bytes": 83382,
+        "sha256": "97970cd0eea2b8f6b3538cde03043c61490407632054c220fd928d429760b1f6",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/burlap-sack.png",
+        "bytes": 21423,
+        "sha256": "5de2e15309f49f2c08f6aa848baf7ad29447ab0fa0cf98c8852eb9c74673e576",
+        "url": ""
+      }
+    },
+    {
+      "id": "carbon-fibre-twill",
+      "name": "Carbon Fibre Twill",
+      "kind": "material",
+      "category": "Fabric",
+      "revision": 1,
+      "pack": {
+        "file": "packs/carbon-fibre-twill.apack",
+        "bytes": 74110,
+        "sha256": "5799ed996285c893e0cfde560d5bb659fc7e9d6a7fb1132831bd0b438dba7efc",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/carbon-fibre-twill.png",
+        "bytes": 19928,
+        "sha256": "67ac14b1262d3deef7f5a260be614104f77c7a7df7487b92665687f665cd5e93",
+        "url": ""
+      }
+    },
+    {
+      "id": "cast-iron-pitted",
+      "name": "Cast Iron Pitted",
+      "kind": "material",
+      "category": "Metal",
+      "revision": 1,
+      "pack": {
+        "file": "packs/cast-iron-pitted.apack",
+        "bytes": 76334,
+        "sha256": "fa9652f8508b6e359449504a721ae7ff2e315921ab02abb4b4c1677b168a92af",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/cast-iron-pitted.png",
+        "bytes": 19281,
+        "sha256": "d2ee057eb57ebba02da284d84255517558685923f5e71d8570ad949803d13906",
         "url": ""
       }
     },
@@ -367,6 +443,25 @@
       }
     },
     {
+      "id": "ebony-polished",
+      "name": "Ebony Polished",
+      "kind": "material",
+      "category": "Wood",
+      "revision": 1,
+      "pack": {
+        "file": "packs/ebony-polished.apack",
+        "bytes": 58959,
+        "sha256": "458c022ae5dc938476bab46c9d2f11ce140dcf10fc7eb66bc04b95dae514e690",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/ebony-polished.png",
+        "bytes": 17053,
+        "sha256": "164823e56d30d008fb56e6dbf783b40a61a28a47f8266dfae69d0b5a0d70b47b",
+        "url": ""
+      }
+    },
+    {
       "id": "forest-floor-litter",
       "name": "Forest Floor Litter",
       "kind": "material",
@@ -382,6 +477,25 @@
         "file": "thumbs/forest-floor-litter.png",
         "bytes": 17424,
         "sha256": "7e166f6ba19a8f669869c776f29d8620ac5c6973daae4cf9ee1f3bfd0b64d374",
+        "url": ""
+      }
+    },
+    {
+      "id": "gravel-path",
+      "name": "Gravel Path",
+      "kind": "material",
+      "category": "Ground",
+      "revision": 1,
+      "pack": {
+        "file": "packs/gravel-path.apack",
+        "bytes": 61529,
+        "sha256": "498a9017660a3695a1b61ace187bbabe7dc8660cd04fc80d5d4b1293c1d8ee8d",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/gravel-path.png",
+        "bytes": 19126,
+        "sha256": "bccb20c4ee4ddbd04a685b8965d17fed44dc9ecf6454de5d9758d989f9cd8c4b",
         "url": ""
       }
     },
@@ -443,6 +557,25 @@
       }
     },
     {
+      "id": "hex-mosaic-tiles",
+      "name": "Hex Mosaic Tiles",
+      "kind": "material",
+      "category": "Stone",
+      "revision": 1,
+      "pack": {
+        "file": "packs/hex-mosaic-tiles.apack",
+        "bytes": 55039,
+        "sha256": "fde27fa349ef8a4da89d288620cdb55d83e8b51d7c9b6ac859914e6fafc79e47",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/hex-mosaic-tiles.png",
+        "bytes": 19002,
+        "sha256": "8b54c8a9c0502f41615ad6901be0c9cf12c775a708f6bd5ac3f18b31b7024e27",
+        "url": ""
+      }
+    },
+    {
       "id": "linen-canvas",
       "name": "Linen Canvas",
       "kind": "material",
@@ -458,6 +591,25 @@
         "file": "thumbs/linen-canvas.png",
         "bytes": 21021,
         "sha256": "8ee9fa44d8edc26d9e1982fd32912cac1ffc04b6ff8ebbdb7d0a8cd5d1fc122f",
+        "url": ""
+      }
+    },
+    {
+      "id": "mahogany-gloss",
+      "name": "Mahogany Gloss",
+      "kind": "material",
+      "category": "Wood",
+      "revision": 1,
+      "pack": {
+        "file": "packs/mahogany-gloss.apack",
+        "bytes": 61029,
+        "sha256": "e678260e460bec098a663f9e6f637e864ee91892db4a66181db87ea96e69844a",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/mahogany-gloss.png",
+        "bytes": 17462,
+        "sha256": "778d01b08ab3812eb79b6659e12b448b1378806ef96c82724e65d214eff77f78",
         "url": ""
       }
     },
@@ -557,6 +709,25 @@
       }
     },
     {
+      "id": "red-quarry-tiles",
+      "name": "Red Quarry Tiles",
+      "kind": "material",
+      "category": "Stone",
+      "revision": 1,
+      "pack": {
+        "file": "packs/red-quarry-tiles.apack",
+        "bytes": 53248,
+        "sha256": "8d745b5600b275569407c60d167c14a1e2eeb64e48c91ce48966dfbc3e1ed4c3",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/red-quarry-tiles.png",
+        "bytes": 17214,
+        "sha256": "c9b87d163eca23ce49357a5d09410f0ad749bc2f91371367fec7c9d9f5a9dcd9",
+        "url": ""
+      }
+    },
+    {
       "id": "slate-tiles",
       "name": "Slate Tiles",
       "kind": "material",
@@ -572,6 +743,25 @@
         "file": "thumbs/slate-tiles.png",
         "bytes": 17168,
         "sha256": "c8fcb470174ec5fcb7fac0adb3879a7a2e1f0aa8dde7f10d8d4fd9a8f7aacbe2",
+        "url": ""
+      }
+    },
+    {
+      "id": "subway-tile-white",
+      "name": "Subway Tile White",
+      "kind": "material",
+      "category": "Stone",
+      "revision": 1,
+      "pack": {
+        "file": "packs/subway-tile-white.apack",
+        "bytes": 50785,
+        "sha256": "c1bb5ce50a0d889338c7948ba463f65f212143d1e4c5aa5b34965fb0022588da",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/subway-tile-white.png",
+        "bytes": 17537,
+        "sha256": "ab3f03713508ce613113596722916117681c1a03584b544300f8f6c9c8c4c42a",
         "url": ""
       }
     },
