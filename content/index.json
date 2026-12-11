@@ -2,7 +2,7 @@
   "format": 1,
   "name": "APaint content library",
   "author": "Candle 3D",
-  "revision": 2,
+  "revision": 3,
   "license": "CC-BY-4.0",
   "items": [
     {
@@ -234,6 +234,44 @@
       }
     },
     {
+      "id": "beach-sand-ripples",
+      "name": "Beach Sand Ripples",
+      "kind": "material",
+      "category": "Ground",
+      "revision": 1,
+      "pack": {
+        "file": "packs/beach-sand-ripples.apack",
+        "bytes": 70402,
+        "sha256": "e5c0d61847961cb320a08651551bb9bdd4018f6f059def01086abfc6497746a4",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/beach-sand-ripples.png",
+        "bytes": 18313,
+        "sha256": "f1a1afa1769e7e76288beecf461af2dc320c6d5ab87cd0a676922ac6e81e4bec",
+        "url": ""
+      }
+    },
+    {
+      "id": "birch-plywood",
+      "name": "Birch Plywood",
+      "kind": "material",
+      "category": "Wood",
+      "revision": 1,
+      "pack": {
+        "file": "packs/birch-plywood.apack",
+        "bytes": 42618,
+        "sha256": "9a4f7530669e9b366b1502a67c02be80df1eb0910422805847126805ac0c9106",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/birch-plywood.png",
+        "bytes": 15551,
+        "sha256": "e3acf480d127e708bd996c3904f20ab1db809aa31d37272a329492ee2e7ca14f",
+        "url": ""
+      }
+    },
+    {
       "id": "board-formed-concrete",
       "name": "Board-Formed Concrete",
       "kind": "material",
@@ -241,14 +279,52 @@
       "revision": 1,
       "pack": {
         "file": "packs/board-formed-concrete.apack",
-        "bytes": 54060,
-        "sha256": "38a593b2e2157d175b0afddf964a6e05bd8d43fee0a52fb4ff6cdb698995125c",
+        "bytes": 54080,
+        "sha256": "81499e022256ad81193d4e1bcdb1fee2b3639c64716c4e1ab39e1b51b58e3fc5",
         "url": ""
       },
       "thumb": {
         "file": "thumbs/board-formed-concrete.png",
         "bytes": 17836,
         "sha256": "605e1a010e3d7e4d992677723d057049f78961354cc0eaea60c2234724a07e3a",
+        "url": ""
+      }
+    },
+    {
+      "id": "cobblestone-street",
+      "name": "Cobblestone Street",
+      "kind": "material",
+      "category": "Stone",
+      "revision": 1,
+      "pack": {
+        "file": "packs/cobblestone-street.apack",
+        "bytes": 67524,
+        "sha256": "1ddaae8c73f3794648492bc0f2537d0a87ffd50a9a14ed671215f3a6b9df77d9",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/cobblestone-street.png",
+        "bytes": 18773,
+        "sha256": "fbf3b1034cd327113231a4fe38854f2a7bbd130f97d8200bad126eb60a9a5233",
+        "url": ""
+      }
+    },
+    {
+      "id": "corrugated-iron-sheet",
+      "name": "Corrugated Iron Sheet",
+      "kind": "material",
+      "category": "Metal",
+      "revision": 1,
+      "pack": {
+        "file": "packs/corrugated-iron-sheet.apack",
+        "bytes": 49946,
+        "sha256": "c81b8eef33afe2896ce40afe534236f882e717c032f919de6897bc0ab3fc870a",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/corrugated-iron-sheet.png",
+        "bytes": 16913,
+        "sha256": "c77c92b7f782d6442ae63336c44eeeac658e739dab80b34bc516fe934eb34a61",
         "url": ""
       }
     },
@@ -260,8 +336,8 @@
       "revision": 1,
       "pack": {
         "file": "packs/diamond-plate.apack",
-        "bytes": 53083,
-        "sha256": "569388c258e22142b4571d2a0e324bff8cd88f182f1608b14f16235d8e263afc",
+        "bytes": 53092,
+        "sha256": "4db0513ba259f6be6268dda5fa65f42d5d4aa3bdb36a367acd7fe8e1192abf50",
         "url": ""
       },
       "thumb": {
@@ -279,14 +355,33 @@
       "revision": 1,
       "pack": {
         "file": "packs/dry-cracked-mud.apack",
-        "bytes": 52354,
-        "sha256": "257c582c205dbcc48fddcba66c60a2a0e560ffb52fcc743bf801019f02d7ad33",
+        "bytes": 52369,
+        "sha256": "e5bfe2b3c5db5452eee5cf87887015f2e6b2cff02439383b47b126c886751af3",
         "url": ""
       },
       "thumb": {
         "file": "thumbs/dry-cracked-mud.png",
         "bytes": 17680,
         "sha256": "7cdbc77d6d3d4e65695ca3b636bfd91a9341bfe7b24b2c749533457765a9c5d2",
+        "url": ""
+      }
+    },
+    {
+      "id": "forest-floor-litter",
+      "name": "Forest Floor Litter",
+      "kind": "material",
+      "category": "Ground",
+      "revision": 1,
+      "pack": {
+        "file": "packs/forest-floor-litter.apack",
+        "bytes": 53153,
+        "sha256": "c1c41d37c08b3f0f92b5ff133f5708d70e367993cad0fc99e7e36c5319996b2b",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/forest-floor-litter.png",
+        "bytes": 17424,
+        "sha256": "7e166f6ba19a8f669869c776f29d8620ac5c6973daae4cf9ee1f3bfd0b64d374",
         "url": ""
       }
     },
@@ -298,14 +393,52 @@
       "revision": 1,
       "pack": {
         "file": "packs/hammered-copper.apack",
-        "bytes": 52175,
-        "sha256": "eedde8ce4690d7d0577c15318ce83ffb46293ae69418587ec5af2635c044de15",
+        "bytes": 52186,
+        "sha256": "4e731780e3cd59c58f551ecac452cd1214ca6ea66d61f952f9c2990633cf2b23",
         "url": ""
       },
       "thumb": {
         "file": "thumbs/hammered-copper.png",
         "bytes": 16931,
         "sha256": "db5ccd0a96cf7f18a0ce19bdef98f11ca2a2000cd57dff4bf53352679e3d9fa2",
+        "url": ""
+      }
+    },
+    {
+      "id": "herringbone-parquet",
+      "name": "Herringbone Parquet",
+      "kind": "material",
+      "category": "Wood",
+      "revision": 1,
+      "pack": {
+        "file": "packs/herringbone-parquet.apack",
+        "bytes": 57467,
+        "sha256": "d47a5b23c5bf2d36d132aeee45cb1c6683af2691c9474edf1fc269953f5b76c8",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/herringbone-parquet.png",
+        "bytes": 17577,
+        "sha256": "0a34666549c553c1e310b46ffabf23b0f2152db2f5d1cc610aa7c30416156262",
+        "url": ""
+      }
+    },
+    {
+      "id": "herringbone-tweed",
+      "name": "Herringbone Tweed",
+      "kind": "material",
+      "category": "Fabric",
+      "revision": 1,
+      "pack": {
+        "file": "packs/herringbone-tweed.apack",
+        "bytes": 82966,
+        "sha256": "f93042f6136b61b488066ed0235cba01a03afe6ff089b0f5bf10afaff3dc46e4",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/herringbone-tweed.png",
+        "bytes": 24242,
+        "sha256": "623fbf5da51724a1aeddab178dd1e13e449c947d76809b081e20f1b0af87110d",
         "url": ""
       }
     },
@@ -317,14 +450,33 @@
       "revision": 1,
       "pack": {
         "file": "packs/linen-canvas.apack",
-        "bytes": 71994,
-        "sha256": "b29ce8a3905ad62ec443fc61cb6ea43c403325d8c4d3a3818ade735c578ddc67",
+        "bytes": 72013,
+        "sha256": "4cc5bfe5b0543be511903067175d536042b120fc30efb8416580ea27b1c7a7a8",
         "url": ""
       },
       "thumb": {
         "file": "thumbs/linen-canvas.png",
         "bytes": 21021,
         "sha256": "8ee9fa44d8edc26d9e1982fd32912cac1ffc04b6ff8ebbdb7d0a8cd5d1fc122f",
+        "url": ""
+      }
+    },
+    {
+      "id": "maple-butcher-block",
+      "name": "Maple Butcher Block",
+      "kind": "material",
+      "category": "Wood",
+      "revision": 1,
+      "pack": {
+        "file": "packs/maple-butcher-block.apack",
+        "bytes": 58124,
+        "sha256": "060888758f52ac904fc5a6a1ef5185efef912e5c70adb9285a0aefd938d95a1f",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/maple-butcher-block.png",
+        "bytes": 17664,
+        "sha256": "961e01f1a587ab352b938dd7251587c1835549cc9b1b651c7771ff5917ca7054",
         "url": ""
       }
     },
@@ -336,14 +488,33 @@
       "revision": 1,
       "pack": {
         "file": "packs/oak-plank-floor.apack",
-        "bytes": 60852,
-        "sha256": "8caf813d71f48ecfaaf6ab056d170d35df9cc8a6ae2f3581efcdb528a934428a",
+        "bytes": 60866,
+        "sha256": "5a7c250fdad9c7aaf574b9005625afe2ba4ed8f86ed5d833963b730ae9f7bd5e",
         "url": ""
       },
       "thumb": {
         "file": "thumbs/oak-plank-floor.png",
         "bytes": 18373,
         "sha256": "c985c6e9f2cf21045a48c216759161d5e7c60c945b453d360c158a313c7e78f9",
+        "url": ""
+      }
+    },
+    {
+      "id": "perforated-sheet",
+      "name": "Perforated Sheet",
+      "kind": "material",
+      "category": "Metal",
+      "revision": 1,
+      "pack": {
+        "file": "packs/perforated-sheet.apack",
+        "bytes": 53715,
+        "sha256": "cc73b0bdd86088e0b587a5ec6576eb7cae6d9719af2d0ab39da648b9ac377ae2",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/perforated-sheet.png",
+        "bytes": 18920,
+        "sha256": "1ab07c8954a50c07358b039a71342da17903cf748fde338945ecf9ba4167ed4f",
         "url": ""
       }
     },
@@ -355,8 +526,8 @@
       "revision": 1,
       "pack": {
         "file": "packs/pine-boards.apack",
-        "bytes": 53289,
-        "sha256": "54494bc53f7358650022ade2f4c2246f4a8dd39a7dc903aa80a22be14daa72a7",
+        "bytes": 53300,
+        "sha256": "fcc5ffd29030ad78516cb6d3e50cc4544ee17e9badb5669de57aed6edab510d1",
         "url": ""
       },
       "thumb": {
@@ -374,14 +545,33 @@
       "revision": 1,
       "pack": {
         "file": "packs/red-brick-running-bond.apack",
-        "bytes": 67786,
-        "sha256": "f5d564cf394a0fc397d89160ab5e8580d67d78a847b41d2133560ea1b118314a",
+        "bytes": 67802,
+        "sha256": "08bf0bcafbe48b6a0665137cd14df672cfdbffd410443a74a7bec04121edc598",
         "url": ""
       },
       "thumb": {
         "file": "thumbs/red-brick-running-bond.png",
         "bytes": 19435,
         "sha256": "eea4a5e4870fcaed2c027317e562fa01db8195e430c9779a458241a75700e451",
+        "url": ""
+      }
+    },
+    {
+      "id": "slate-tiles",
+      "name": "Slate Tiles",
+      "kind": "material",
+      "category": "Stone",
+      "revision": 1,
+      "pack": {
+        "file": "packs/slate-tiles.apack",
+        "bytes": 53219,
+        "sha256": "2933be6971e9bc9bb182918600d874a4778888f2f1ed5d10cbca4cbaf4cdd098",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/slate-tiles.png",
+        "bytes": 17168,
+        "sha256": "c8fcb470174ec5fcb7fac0adb3879a7a2e1f0aa8dde7f10d8d4fd9a8f7aacbe2",
         "url": ""
       }
     },
@@ -393,8 +583,8 @@
       "revision": 1,
       "pack": {
         "file": "packs/walnut-veneer.apack",
-        "bytes": 54412,
-        "sha256": "900d5b0a6819b1d60a33083ecad6d4f442570cc78ec5e06d7df180d423e038f2",
+        "bytes": 54427,
+        "sha256": "161693ecf6bdbd528f225d59cae64c3d4e40f7765a9bb25b1864014f658a5d7a",
         "url": ""
       },
       "thumb": {
