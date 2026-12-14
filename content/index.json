@@ -2,7 +2,7 @@
   "format": 1,
   "name": "APaint content library",
   "author": "Candle 3D",
-  "revision": 4,
+  "revision": 6,
   "license": "CC-BY-4.0",
   "items": [
     {
@@ -10,11 +10,11 @@
       "name": "Ember Glow",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/ember-glow.apack",
         "bytes": 1223,
-        "sha256": "bc6ec0fad700bdb8485613d854b72ca7f137f712201346f8cf524dd9ec4023a8",
+        "sha256": "c91113cd6588ed844f41ad96575ef8b626d8e0baf32370a9ae3575d82b5f20b2",
         "url": ""
       },
       "thumb": {
@@ -29,11 +29,11 @@
       "name": "Deep Ocean",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/deep-ocean.apack",
         "bytes": 1175,
-        "sha256": "53070d68422af72d0bb83169325c2f5eaf73b23a69e41b800a3616aa183f17e0",
+        "sha256": "67e4688921c226999a33d954cfee128995ec64d1acf1f836776d266ae34fd4b8",
         "url": ""
       },
       "thumb": {
@@ -48,11 +48,11 @@
       "name": "Copper Patina",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/copper-patina.apack",
         "bytes": 1234,
-        "sha256": "c5c2663de1b84a7cafdb522c39f098f090c010b73c1bd0e21feeab7d63c0d1fa",
+        "sha256": "e086dc117051112322a82a9f343d9d6ca91ebc44bdc2ff9d4190bdff1d6aa86a",
         "url": ""
       },
       "thumb": {
@@ -67,11 +67,11 @@
       "name": "Lavender Dusk",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/lavender-dusk.apack",
         "bytes": 1203,
-        "sha256": "e0ae27cd37793e307b2413c60257dc1776b16764aa3fd4950207762a1fefbd71",
+        "sha256": "106ea0c7e07e2572667c298f3b2fb0db4deeac37491231dc89a00d45d2c9f62d",
         "url": ""
       },
       "thumb": {
@@ -86,11 +86,11 @@
       "name": "Forest Canopy",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/forest-canopy.apack",
         "bytes": 1213,
-        "sha256": "44fca8359478148145fdc87da97597376adc9fe3530ef095f74adb2cd4425632",
+        "sha256": "c4a287db23b11d169a5856b6aecd9d9f4cb9f231dbc085919a7eae1a5fc6f9f3",
         "url": ""
       },
       "thumb": {
@@ -105,11 +105,11 @@
       "name": "Desert Clay",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/desert-clay.apack",
         "bytes": 1196,
-        "sha256": "3906173d72a36edcc8e277419da25b3a37e0e21dc211dff13550869e9e19bbd4",
+        "sha256": "74ae4c8ace03c4a7ec6eb0ed5b8b4c248dff2b8e9eba1537b2f935f5d6b61dbe",
         "url": ""
       },
       "thumb": {
@@ -124,11 +124,11 @@
       "name": "Neon Signal",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/neon-signal.apack",
         "bytes": 1223,
-        "sha256": "1f5779ac154a40852bfba8433ee5468d80a9fd14f11ff84b83df8047ea377598",
+        "sha256": "9235ec00935aa44ff3f8e7f7303aba931202f6cc9677347ba99c8a9a9935733e",
         "url": ""
       },
       "thumb": {
@@ -143,11 +143,11 @@
       "name": "Mono Fade",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/mono-fade.apack",
         "bytes": 1122,
-        "sha256": "a4b7608d6ffe81e68eb3349affb6242e98a6e5ec0dabbf8b7f0ed79776282037",
+        "sha256": "5a87df79e2d233436e30a6e694a5bc452c21792cc4800c0692783a555e7edd5c",
         "url": ""
       },
       "thumb": {
@@ -162,11 +162,11 @@
       "name": "Gold Leaf",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/gold-leaf.apack",
         "bytes": 1185,
-        "sha256": "73ccf743c552c9912f304d6003d6f068eadff0210f75050f4a09c82c9affa0d5",
+        "sha256": "76b53bf17738041f358aefcfd93953b414d1192a4d293de55ed94bc1e024f741",
         "url": ""
       },
       "thumb": {
@@ -181,11 +181,11 @@
       "name": "Storm Front",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/storm-front.apack",
         "bytes": 1182,
-        "sha256": "ea7dcbb5de4763a3f11eb8e0cef1c37c57d369d862e9ab2d09b2221bd3381f2d",
+        "sha256": "1c9f16bcae8ae9dff80179937c2561a646b6d0ee4f1496452cc9bf7ea3b997ac",
         "url": ""
       },
       "thumb": {
@@ -200,11 +200,11 @@
       "name": "Cherry Blossom",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/cherry-blossom.apack",
-        "bytes": 1209,
-        "sha256": "2737d75e9850118a8bcc3557e2925d5cc250cc937e186e1bcc5e6b48f9bb44d3",
+        "bytes": 1208,
+        "sha256": "3cbad9b9f8588a0adc24432b1deb8ac67ff57de829c9cb5608d0bff3be37d974",
         "url": ""
       },
       "thumb": {
@@ -219,17 +219,701 @@
       "name": "Toxic Slime",
       "kind": "gradient",
       "category": "Gradients",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/toxic-slime.apack",
         "bytes": 1191,
-        "sha256": "d0e71d9e8a3435c2ecd2fd0e459534aa58d4db83a0db19d693628db741c63e6a",
+        "sha256": "7caabce13d75e14f6ca0928c5c4e5f5e11919e28c2cd39a4ed42dc6869b7be1d",
         "url": ""
       },
       "thumb": {
         "file": "thumbs/toxic-slime.png",
         "bytes": 999,
         "sha256": "c017c3a1758d11095b625373d924cc08a5c6694c9ff00190954ba844baf38c08",
+        "url": ""
+      }
+    },
+    {
+      "id": "lava",
+      "name": "Lava",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/lava.apack",
+        "bytes": 1198,
+        "sha256": "ea5734679bfb9424644d35a2740612326751c0b5366f443f2e8d7e4855361aad",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/lava.png",
+        "bytes": 994,
+        "sha256": "50dd23795ec99103af662fc3eb5cb53ea3b6bc0298a19ccb0f2089ccd73460b1",
+        "url": ""
+      }
+    },
+    {
+      "id": "contrast-s-curve-grey",
+      "name": "Contrast S Curve Grey",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/contrast-s-curve-grey.apack",
+        "bytes": 1226,
+        "sha256": "a4ca468c5a80907a57feaff29b39d7fd36aebacf58fea7e6ee641f756cd05b97",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/contrast-s-curve-grey.png",
+        "bytes": 1011,
+        "sha256": "715a3a380d4aa32a7d167951825f3361b398d30adfdc4cb04c53e15c71e5b6ae",
+        "url": ""
+      }
+    },
+    {
+      "id": "skin-light-ramp",
+      "name": "Skin Light Ramp",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/skin-light-ramp.apack",
+        "bytes": 1238,
+        "sha256": "3e071787a3460d7e1463c623abcde4238eb39c334c2413750d432b6e3733e411",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/skin-light-ramp.png",
+        "bytes": 1125,
+        "sha256": "41f943d19503e55f986ff9ff8bc12a16d2fb3cbb45843fbd48cba2eedc96f844",
+        "url": ""
+      }
+    },
+    {
+      "id": "height-valley-dirt",
+      "name": "Height Valley Dirt",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/height-valley-dirt.apack",
+        "bytes": 1274,
+        "sha256": "1d7e54840175fce79cb2652cbe1bffe181cf7306f6509de2f62b53613113db40",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/height-valley-dirt.png",
+        "bytes": 1023,
+        "sha256": "7c61ab53fec6f089e32fb4d0dfecb8e1b9df58b554cbfb5a4536975e3315dd15",
+        "url": ""
+      }
+    },
+    {
+      "id": "copper-warm",
+      "name": "Copper Warm",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/copper-warm.apack",
+        "bytes": 1225,
+        "sha256": "976774fb171a8891d00c02cb763d781fa65a4ba178162f2a84ca853f56a3c715",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/copper-warm.png",
+        "bytes": 1021,
+        "sha256": "b3e2cd33e49d00d7b0bdbe2ed8577f02e03c5f3a3c9ccedac1557a11b0f93f18",
+        "url": ""
+      }
+    },
+    {
+      "id": "blue-hour",
+      "name": "Blue Hour",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/blue-hour.apack",
+        "bytes": 1231,
+        "sha256": "61396bd4125f05a8b78f75a82786433659824ebebe45af0438cbcc5ca29ff9cb",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/blue-hour.png",
+        "bytes": 1111,
+        "sha256": "7f30f23b8bb9e11eaefc82bcc406c6434110f041fde6d105d2b3ed37fa6e8e29",
+        "url": ""
+      }
+    },
+    {
+      "id": "blackbody-glow",
+      "name": "Blackbody Glow",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/blackbody-glow.apack",
+        "bytes": 1274,
+        "sha256": "1979d3a8c459e9329c320efee2b97c0161e1e4040f39ce738c6a0f85e42a28db",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/blackbody-glow.png",
+        "bytes": 986,
+        "sha256": "076e3cd737e8f4e9be2cdeb8d600cf60267e999178dc91a9cb0dfaad46ccb6da",
+        "url": ""
+      }
+    },
+    {
+      "id": "autumn-leaves",
+      "name": "Autumn Leaves",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/autumn-leaves.apack",
+        "bytes": 1231,
+        "sha256": "2ce2d0fd0401263cf73c251d123eb6fe96b792a6608234929eb9a1bbbbbc0f6f",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/autumn-leaves.png",
+        "bytes": 1070,
+        "sha256": "e96cfa965e7a201a8cb6ffc17289aa9f41c096eb1e63c8b2916df925644ffcc6",
+        "url": ""
+      }
+    },
+    {
+      "id": "brass-aged",
+      "name": "Brass Aged",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/brass-aged.apack",
+        "bytes": 1202,
+        "sha256": "33aadd8efa6498b2b7452ba62e0e9e0a7bd392e3cf8693ca7e9da6818ede15e4",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/brass-aged.png",
+        "bytes": 1028,
+        "sha256": "1e770deb9c0b6163a92f9af47d34ac988019ca95e64bf99e3c55cd697c353f61",
+        "url": ""
+      }
+    },
+    {
+      "id": "low-key-grey",
+      "name": "Low Key Grey",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/low-key-grey.apack",
+        "bytes": 1177,
+        "sha256": "2c0d45b4f06c1074b83eeea3a0e657cd0447129946687bc9682e34ca614f66be",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/low-key-grey.png",
+        "bytes": 894,
+        "sha256": "d7d9c98ba9c864744cd272099deae0283ae1fd15f68264c4606335e4dc94946d",
+        "url": ""
+      }
+    },
+    {
+      "id": "black-and-gold",
+      "name": "Black and Gold",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/black-and-gold.apack",
+        "bytes": 1231,
+        "sha256": "d9873055894fa3e5a49f3989e08b000d08bba542ddf2c8b24ed837030f10cbd2",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/black-and-gold.png",
+        "bytes": 981,
+        "sha256": "e76f83598a776d119ff2efdbf4c69a34d78a8a396249bc1fdaf17823b4040a8a",
+        "url": ""
+      }
+    },
+    {
+      "id": "silver-cool",
+      "name": "Silver Cool",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/silver-cool.apack",
+        "bytes": 1221,
+        "sha256": "db37d71e921b4e4a7fde80dd4abe2d10c66f6561c6c80df81557d247e75878b3",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/silver-cool.png",
+        "bytes": 1073,
+        "sha256": "11c197f7d62bad983eeba615156683af4badcc1a160cb627738ce52772e13140",
+        "url": ""
+      }
+    },
+    {
+      "id": "tropical-water",
+      "name": "Tropical Water",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/tropical-water.apack",
+        "bytes": 1253,
+        "sha256": "82c1d551cfa712125a3d655ce567fda97bbffc5b8663161de87d7a533d1e4a45",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/tropical-water.png",
+        "bytes": 995,
+        "sha256": "aa6b6632c346489e2ed82231ba7690386b0038815e5a7110b6e494f20269b055",
+        "url": ""
+      }
+    },
+    {
+      "id": "oak-tone-ramp",
+      "name": "Oak Tone Ramp",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/oak-tone-ramp.apack",
+        "bytes": 1236,
+        "sha256": "8bf4b0651ca6944345c1a0f4edfef0db13b4859412d7a69a43da9487c1fc2145",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/oak-tone-ramp.png",
+        "bytes": 1080,
+        "sha256": "c12344d4e207dd3bd67257da6281ad925ec76b02a88ca8a8c6b6662c753ca187",
+        "url": ""
+      }
+    },
+    {
+      "id": "granite-ramp",
+      "name": "Granite Ramp",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/granite-ramp.apack",
+        "bytes": 1197,
+        "sha256": "bb9b0f3e93f0ab6c53681aa4c4b360dce59fa05371981a9e9ba839f06dba3245",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/granite-ramp.png",
+        "bytes": 1077,
+        "sha256": "776ce4c6260c0ef79f4adcf610465f914853f2b84c77f39747025ad6e28a2c14",
+        "url": ""
+      }
+    },
+    {
+      "id": "skin-medium-ramp",
+      "name": "Skin Medium Ramp",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/skin-medium-ramp.apack",
+        "bytes": 1252,
+        "sha256": "10f80a006c31c2e879293eda0e710429f10d92b095356f6072448cb678996432",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/skin-medium-ramp.png",
+        "bytes": 1092,
+        "sha256": "f87a34a5f6b914a73ff1595a30603d3acc9732095c4651cef2b869b591af38bd",
+        "url": ""
+      }
+    },
+    {
+      "id": "height-peak-dust",
+      "name": "Height Peak Dust",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/height-peak-dust.apack",
+        "bytes": 1198,
+        "sha256": "b76e1ff82c5ac16082c00fbfb7405ab53df15cf8a52136e3f3876f31fae021eb",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/height-peak-dust.png",
+        "bytes": 1054,
+        "sha256": "0b6eab5d6af134a28360d153e883a1fdc0a6d98b468cf715bb41faf5410f9b78",
+        "url": ""
+      }
+    },
+    {
+      "id": "bronze-statue",
+      "name": "Bronze Statue",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/bronze-statue.apack",
+        "bytes": 1234,
+        "sha256": "9103ccb1e54d66a06dfb4a340d9612d82a0c9f5133055c3724bf1fe4bb7fe8a8",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/bronze-statue.png",
+        "bytes": 1058,
+        "sha256": "100ed6e34e66c4a114c9dcd284bcfc93d62b663548deb3e4d480fa8fda0f6f1b",
+        "url": ""
+      }
+    },
+    {
+      "id": "threshold-narrow-band",
+      "name": "Threshold Narrow Band",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/threshold-narrow-band.apack",
+        "bytes": 1141,
+        "sha256": "b2fecef18c7917eb21e927b0a69da93c0ca652e69467cbf291d9d0e7d1241987",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/threshold-narrow-band.png",
+        "bytes": 759,
+        "sha256": "d5837670134d9e5fbc22627dc7ef2d3a44f414d8149c9d30059756d1b8099757",
+        "url": ""
+      }
+    },
+    {
+      "id": "heat-map",
+      "name": "Heat Map",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/heat-map.apack",
+        "bytes": 1296,
+        "sha256": "2b90cf1f577500b868d9afb120458c89b3fca16c48ccbcc6f35f5b473efcef6c",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/heat-map.png",
+        "bytes": 960,
+        "sha256": "9ee84d96d941c01f17bc9024f62a556bd90ffbc8e2346b843af5fd14082a308a",
+        "url": ""
+      }
+    },
+    {
+      "id": "verdigris",
+      "name": "Verdigris",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/verdigris.apack",
+        "bytes": 1205,
+        "sha256": "5745073c3d43c93a6e59f481c53617b4d7373b2c0d15f2ea257379961e523a7b",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/verdigris.png",
+        "bytes": 1043,
+        "sha256": "6a1ccdd14e16be9c70b08ce8e14a7d6789ab43794cc03610f780e2929a2f8cea",
+        "url": ""
+      }
+    },
+    {
+      "id": "skin-dark-ramp",
+      "name": "Skin Dark Ramp",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/skin-dark-ramp.apack",
+        "bytes": 1253,
+        "sha256": "7981fc00f17be9e1e67cd94988223dc4ca553f67cbc655c6124130be19bf57a8",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/skin-dark-ramp.png",
+        "bytes": 1094,
+        "sha256": "31a44cd9359f77419c19c051cfbd63e5cbf2f4bf2f88d682f8a0c9428c50e1d8",
+        "url": ""
+      }
+    },
+    {
+      "id": "thermal-camera",
+      "name": "Thermal Camera",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/thermal-camera.apack",
+        "bytes": 1327,
+        "sha256": "6272351f3f833ad9812e45829c8e14d1599df4882edd70225c2d8e09a645e6cc",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/thermal-camera.png",
+        "bytes": 999,
+        "sha256": "358185492ec657577b8fcfbea1c943a8b1c3689e28b57d59c840d5e315f0780c",
+        "url": ""
+      }
+    },
+    {
+      "id": "iron-heat-blue",
+      "name": "Iron Heat Blue",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/iron-heat-blue.apack",
+        "bytes": 1339,
+        "sha256": "2f9d961afb91fe75bde46c1c1d40f676e57d0bd17599d792740b9c8d47a26ce8",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/iron-heat-blue.png",
+        "bytes": 1070,
+        "sha256": "d3c52815054e400609b10d2da026dd94df46121f9a29578336e4027b3e939b36",
+        "url": ""
+      }
+    },
+    {
+      "id": "mask-edge-pulse",
+      "name": "Mask Edge Pulse",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/mask-edge-pulse.apack",
+        "bytes": 1369,
+        "sha256": "ffa809b06bfa4c2906a97c51b6a2e325b57a88d936924cbddd416b3451ea3d6f",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/mask-edge-pulse.png",
+        "bytes": 1028,
+        "sha256": "5a0c15494bcece430ce4fbdffb16569d27aafa78442ca07bccae0216fb3d45cf",
+        "url": ""
+      }
+    },
+    {
+      "id": "spring-green",
+      "name": "Spring Green",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/spring-green.apack",
+        "bytes": 1214,
+        "sha256": "664e259d3233e235cb963b879b44bfa9dd3ecf636546284bc61b40d90a623a6f",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/spring-green.png",
+        "bytes": 1125,
+        "sha256": "bb322d0ab6b90450dcc67f4f774f017fe62cb056562bb9fbf04221f4d9224a4c",
+        "url": ""
+      }
+    },
+    {
+      "id": "cavity-tint",
+      "name": "Cavity Tint",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/cavity-tint.apack",
+        "bytes": 1135,
+        "sha256": "a7139ad0c2c6521dc642b7edf76092430dd46d9d639e9873339704cf4e5b8a92",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/cavity-tint.png",
+        "bytes": 886,
+        "sha256": "ba9a17ed233cb64ce2a18753b4e0f9dc04c1d1dd1d482751e729cb1923b457fb",
+        "url": ""
+      }
+    },
+    {
+      "id": "titanium-anodise",
+      "name": "Titanium Anodise",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/titanium-anodise.apack",
+        "bytes": 1318,
+        "sha256": "1809a3ceb67076f1603b377b189ea7e7de4f7aefd933f9f12042fcbd1744971b",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/titanium-anodise.png",
+        "bytes": 1052,
+        "sha256": "cfa41fb31f72f048a2f568d7023b6a4e83e0a85006b5ce177192b249c3821211",
+        "url": ""
+      }
+    },
+    {
+      "id": "cooling-iron",
+      "name": "Cooling Iron",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/cooling-iron.apack",
+        "bytes": 1283,
+        "sha256": "881d8c7cf40c6194ea7d636d76e0f5733bbf934ead56a0762b0353b4ae763df8",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/cooling-iron.png",
+        "bytes": 953,
+        "sha256": "9db395a7d8bee3bc7450184dbc09b8fb99755d0c30bc07324e3abdb1e490841c",
+        "url": ""
+      }
+    },
+    {
+      "id": "teal-and-orange",
+      "name": "Teal and Orange",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/teal-and-orange.apack",
+        "bytes": 1281,
+        "sha256": "2207646594a70b54c43733f14b1159616f526aa63c6ea411973a51f3a6cb0a8f",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/teal-and-orange.png",
+        "bytes": 1069,
+        "sha256": "6421dd06fa3dd57f34a7d5c1c3da13966357de136c410e7b5d26328858e9116b",
+        "url": ""
+      }
+    },
+    {
+      "id": "dawn-pink",
+      "name": "Dawn Pink",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/dawn-pink.apack",
+        "bytes": 1207,
+        "sha256": "97bed46668aa0eb042f07ed499893877e2551d871a35e9b6e7a7eb229a948b08",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/dawn-pink.png",
+        "bytes": 1042,
+        "sha256": "6e37a3bbcc74aaa85cfccf2e9cbb32b914bdf52119af402ec28a8c0209125676",
+        "url": ""
+      }
+    },
+    {
+      "id": "blush-cheek",
+      "name": "Blush Cheek",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/blush-cheek.apack",
+        "bytes": 1190,
+        "sha256": "c5c60a0152f59bde6bd1410dfc8d740c5da648df92a1ce4a56d50c3aebc0fc9c",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/blush-cheek.png",
+        "bytes": 1002,
+        "sha256": "0b0049fe9a1ad98e2e69e6580881aee672b6082abdf9bd324fd72cee9622a65d",
+        "url": ""
+      }
+    },
+    {
+      "id": "weathered-grey-ramp",
+      "name": "Weathered Grey Ramp",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/weathered-grey-ramp.apack",
+        "bytes": 1238,
+        "sha256": "3eaffd43457bf4408b188a218632c5d551e336b58e53fb5fa7acef7e3009b991",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/weathered-grey-ramp.png",
+        "bytes": 1064,
+        "sha256": "b1b03f80837fbebc3a6690513f17c3e613227d9d8b4cd82b117af169f98b4afd",
+        "url": ""
+      }
+    },
+    {
+      "id": "sandstone-ramp",
+      "name": "Sandstone Ramp",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/sandstone-ramp.apack",
+        "bytes": 1215,
+        "sha256": "32ac115443b8c5bdf85d8edfa52e0f51b16b34c97c8252d0eb6fd5043288a7c9",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/sandstone-ramp.png",
+        "bytes": 1043,
+        "sha256": "b3c4a94fb834cfc12137281fb6df648eb86ed3fc098c05dcb9b688090d90989f",
+        "url": ""
+      }
+    },
+    {
+      "id": "forest-floor",
+      "name": "Forest Floor",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/forest-floor.apack",
+        "bytes": 1223,
+        "sha256": "fc2cc9c48d9f6df7c2b94ed1821d8ea73ba8326b359d2cb7de86806db87202f3",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/forest-floor.png",
+        "bytes": 1022,
+        "sha256": "6ac023358605d2f9b8067627ec8196e3351075c85a47cc91b14fda0d7c5710f5",
+        "url": ""
+      }
+    },
+    {
+      "id": "night-stars",
+      "name": "Night Stars",
+      "kind": "gradient",
+      "category": "Gradients",
+      "revision": 3,
+      "pack": {
+        "file": "packs/night-stars.apack",
+        "bytes": 1177,
+        "sha256": "ac0a393a0b75df45a9999054b37b6f5f7bee09b3ca629fe188f91b7e34859445",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/night-stars.png",
+        "bytes": 986,
+        "sha256": "467c834bdae50ae680f239947a0d01f2728ec0da269e843a091b60200c8e3a6e",
         "url": ""
       }
     },
@@ -249,6 +933,25 @@
         "file": "thumbs/anodised-aluminium-blue.png",
         "bytes": 17434,
         "sha256": "74135a50229186f0511ad9f210fae1b38a4360797c1fa1cb96753fbd03208410",
+        "url": ""
+      }
+    },
+    {
+      "id": "bamboo-strip",
+      "name": "Bamboo Strip",
+      "kind": "material",
+      "category": "Wood",
+      "revision": 1,
+      "pack": {
+        "file": "packs/bamboo-strip.apack",
+        "bytes": 49876,
+        "sha256": "c20681763449189d56367126d833a68f043d7967d298993b02d847f39deadf1f",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/bamboo-strip.png",
+        "bytes": 16651,
+        "sha256": "eb953d1613c29d7e44e554ad9e7e57e1bae37ed2cff32ba3fd32de70164453a7",
         "url": ""
       }
     },
@@ -287,6 +990,44 @@
         "file": "thumbs/birch-plywood.png",
         "bytes": 15551,
         "sha256": "e3acf480d127e708bd996c3904f20ab1db809aa31d37272a329492ee2e7ca14f",
+        "url": ""
+      }
+    },
+    {
+      "id": "black-gold-marble",
+      "name": "Black Gold Marble",
+      "kind": "material",
+      "category": "Stone",
+      "revision": 1,
+      "pack": {
+        "file": "packs/black-gold-marble.apack",
+        "bytes": 64026,
+        "sha256": "05758e34690d75193a87d51ba07a0d6fcbf9e6c08ed062f426e5fbee8ef569b8",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/black-gold-marble.png",
+        "bytes": 17893,
+        "sha256": "3aeb3de50f0875c7e18733caf1c9b298422594bed9ff0952ba03a9cab3f5437e",
+        "url": ""
+      }
+    },
+    {
+      "id": "blued-steel",
+      "name": "Blued Steel",
+      "kind": "material",
+      "category": "Metal",
+      "revision": 1,
+      "pack": {
+        "file": "packs/blued-steel.apack",
+        "bytes": 55655,
+        "sha256": "521ef39198f2399cecc57fa7245e6ff0b2d3b02b29781581e5ac0cf006d096df",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/blued-steel.png",
+        "bytes": 16404,
+        "sha256": "85c44edb6553bac52d177d257801e76d7dedfdb25a0dbbf14b0f4dd3699a8f73",
         "url": ""
       }
     },
@@ -363,6 +1104,25 @@
         "file": "thumbs/cast-iron-pitted.png",
         "bytes": 19281,
         "sha256": "d2ee057eb57ebba02da284d84255517558685923f5e71d8570ad949803d13906",
+        "url": ""
+      }
+    },
+    {
+      "id": "cedar-shingles",
+      "name": "Cedar Shingles",
+      "kind": "material",
+      "category": "Wood",
+      "revision": 1,
+      "pack": {
+        "file": "packs/cedar-shingles.apack",
+        "bytes": 63137,
+        "sha256": "ba703b69bfb0cccd635c2ef319244d4e2bd8eca1f74000e54d6878f8542a8320",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/cedar-shingles.png",
+        "bytes": 17964,
+        "sha256": "0a1f8eebbb8b81eac02fa8a31fec403e32008c29c927953ee60cd53ea488e706",
         "url": ""
       }
     },
@@ -576,6 +1336,25 @@
       }
     },
     {
+      "id": "honed-travertine",
+      "name": "Honed Travertine",
+      "kind": "material",
+      "category": "Stone",
+      "revision": 1,
+      "pack": {
+        "file": "packs/honed-travertine.apack",
+        "bytes": 56239,
+        "sha256": "1650c407ef1d129262c191dc211c35f08efeab9f29b857a1de53b3520f2c8f69",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/honed-travertine.png",
+        "bytes": 17884,
+        "sha256": "0a4201b606f46cddb737dfa9592408f040066b690ae6ab89f7162400e0ef957a",
+        "url": ""
+      }
+    },
+    {
       "id": "linen-canvas",
       "name": "Linen Canvas",
       "kind": "material",
@@ -690,6 +1469,25 @@
       }
     },
     {
+      "id": "quilted-leather",
+      "name": "Quilted Leather",
+      "kind": "material",
+      "category": "Fabric",
+      "revision": 1,
+      "pack": {
+        "file": "packs/quilted-leather.apack",
+        "bytes": 57195,
+        "sha256": "942898936c5c1304a013f2a4c03972b0cc902bb2bc58e04cc389fdea32bf2e4e",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/quilted-leather.png",
+        "bytes": 17323,
+        "sha256": "9562b499f0e9eaef1906d2525c1c141befb9ddefa4c0fbf9cd0228037cdd7229",
+        "url": ""
+      }
+    },
+    {
       "id": "red-brick-running-bond",
       "name": "Red Brick Running Bond",
       "kind": "material",
@@ -766,6 +1564,44 @@
       }
     },
     {
+      "id": "teak-deck",
+      "name": "Teak Deck",
+      "kind": "material",
+      "category": "Wood",
+      "revision": 1,
+      "pack": {
+        "file": "packs/teak-deck.apack",
+        "bytes": 55786,
+        "sha256": "6f6c505ad8048c714265f9d4605115dae360c702f8de78d5a3860fa6a1aea6b3",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/teak-deck.png",
+        "bytes": 18265,
+        "sha256": "4f922ca5e58766233c06e0465178824b39655f841fec07f86a67a1de5492f396",
+        "url": ""
+      }
+    },
+    {
+      "id": "titanium-heat-tint",
+      "name": "Titanium Heat Tint",
+      "kind": "material",
+      "category": "Metal",
+      "revision": 1,
+      "pack": {
+        "file": "packs/titanium-heat-tint.apack",
+        "bytes": 67596,
+        "sha256": "8392f5f00749e91f0802c5085b2252d58c33f6d856dcf01f8528c4a676443b82",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/titanium-heat-tint.png",
+        "bytes": 18861,
+        "sha256": "5b545e7bfde2a1068c780e8f4c65c586cd7564982ad8d3f12c53dacd3a331271",
+        "url": ""
+      }
+    },
+    {
       "id": "walnut-veneer",
       "name": "Walnut Veneer",
       "kind": "material",
@@ -781,6 +1617,1053 @@
         "file": "thumbs/walnut-veneer.png",
         "bytes": 17354,
         "sha256": "0a9bed9b4c26ed09fd93c6180b2912ad2a17e9401043217ddcebc07cf1122128",
+        "url": ""
+      }
+    },
+    {
+      "id": "wrought-iron-forged",
+      "name": "Wrought Iron Forged",
+      "kind": "material",
+      "category": "Metal",
+      "revision": 1,
+      "pack": {
+        "file": "packs/wrought-iron-forged.apack",
+        "bytes": 57469,
+        "sha256": "a5d65c8765505503654d1753ab83cf03e1f859e5af2ff59270f13d3641144d35",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/wrought-iron-forged.png",
+        "bytes": 17849,
+        "sha256": "2ff581ac45421d1ce108f5fcc90ef083ef54b410866bb35abb767c2b4ffb72ce",
+        "url": ""
+      }
+    },
+    {
+      "id": "corner-rub",
+      "name": "Corner Rub",
+      "kind": "mask",
+      "category": "Edge",
+      "revision": 1,
+      "pack": {
+        "file": "packs/corner-rub.apack",
+        "bytes": 57095,
+        "sha256": "e173425a32d35bb79e1ac5f16bdf50385681b12db46762eb1678c96ee06e21e4",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/corner-rub.png",
+        "bytes": 17562,
+        "sha256": "692ca992690d99ee34ce5c90d17a8b870e85d875f1d5d8e3613fd64c35156876",
+        "url": ""
+      }
+    },
+    {
+      "id": "fine-dust-film",
+      "name": "Fine Dust Film",
+      "kind": "mask",
+      "category": "Dust",
+      "revision": 1,
+      "pack": {
+        "file": "packs/fine-dust-film.apack",
+        "bytes": 52741,
+        "sha256": "42b9da7bde1b9bdbf427156c8f90ea3b5f41cce14e267cf151e4f53a1ee55030",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/fine-dust-film.png",
+        "bytes": 16466,
+        "sha256": "1a69f5e44abbb3cafb09185a9a4613999e1cc345b3b38e7becaa1b7979547000",
+        "url": ""
+      }
+    },
+    {
+      "id": "fine-scratch-haze",
+      "name": "Fine Scratch Haze",
+      "kind": "mask",
+      "category": "Scratch",
+      "revision": 1,
+      "pack": {
+        "file": "packs/fine-scratch-haze.apack",
+        "bytes": 54162,
+        "sha256": "f7e7a0dfc15acf89e0024b480b0115c546e0db773137f08b09c6373efcacb2df",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/fine-scratch-haze.png",
+        "bytes": 16870,
+        "sha256": "9b7aa32a2a1e00cbb5c0186be52f9b664ed0d4cf67f59a408fceeb042e6f2561",
+        "url": ""
+      }
+    },
+    {
+      "id": "grease-grime-build-up",
+      "name": "Grease Grime Build-Up",
+      "kind": "mask",
+      "category": "Dirt",
+      "revision": 1,
+      "pack": {
+        "file": "packs/grease-grime-build-up.apack",
+        "bytes": 55772,
+        "sha256": "e4ab35ad2f7863cdad5ff2b8f47b2d2d60ed3f04eab5c8b23f5602642a7fd0e9",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/grease-grime-build-up.png",
+        "bytes": 17261,
+        "sha256": "592e0df070f39063c04eccfd3fd51971875868507f00d3f1cce81ab3edee8f53",
+        "url": ""
+      }
+    },
+    {
+      "id": "moss-in-crevices",
+      "name": "Moss in Crevices",
+      "kind": "mask",
+      "category": "Moss",
+      "revision": 1,
+      "pack": {
+        "file": "packs/moss-in-crevices.apack",
+        "bytes": 55653,
+        "sha256": "728704da1c8f9944e671dba35a073c75e7c2106f6f7efbdc1cfd6bf6889cf231",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/moss-in-crevices.png",
+        "bytes": 17256,
+        "sha256": "4bcd83202b8eb18c6bf34fbd25209f7fc2a78a81e958d6ccb038df9819acf3a9",
+        "url": ""
+      }
+    },
+    {
+      "id": "mud-splash-low",
+      "name": "Mud Splash Low",
+      "kind": "mask",
+      "category": "Dirt",
+      "revision": 1,
+      "pack": {
+        "file": "packs/mud-splash-low.apack",
+        "bytes": 56540,
+        "sha256": "f4bb84286ebd4050d6afb66b3a09b87c3145a06719ed2acfdfa5b8a14f120f85",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/mud-splash-low.png",
+        "bytes": 17421,
+        "sha256": "8623defc2d0c1315f9fe2fb11d8446007d78b59649d7a94c99e2802e07188117",
+        "url": ""
+      }
+    },
+    {
+      "id": "paint-chip-large",
+      "name": "Paint Chip Large",
+      "kind": "mask",
+      "category": "Chip",
+      "revision": 1,
+      "pack": {
+        "file": "packs/paint-chip-large.apack",
+        "bytes": 63871,
+        "sha256": "bf4b9f5b0184be811b668e078f5d1e9bdc7fa1c5b95bdc2f953cce46ee9e9cf0",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/paint-chip-large.png",
+        "bytes": 19351,
+        "sha256": "904fabb89619bddf6ca5c3645a9533da3d90afa059b08ddd6f102050289268b8",
+        "url": ""
+      }
+    },
+    {
+      "id": "rust-pit-bloom",
+      "name": "Rust Pit Bloom",
+      "kind": "mask",
+      "category": "Rust",
+      "revision": 1,
+      "pack": {
+        "file": "packs/rust-pit-bloom.apack",
+        "bytes": 58518,
+        "sha256": "d3115ad1eca6bf2e00427cd1173a442d6309afa91df2d1d026258ea68f52246e",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/rust-pit-bloom.png",
+        "bytes": 18164,
+        "sha256": "46dc562d51cb477261b9191acaca26ec69e6b4a52e5bfc8e212ba829cee7d9e9",
+        "url": ""
+      }
+    },
+    {
+      "id": "surface-rust-film",
+      "name": "Surface Rust Film",
+      "kind": "mask",
+      "category": "Rust",
+      "revision": 1,
+      "pack": {
+        "file": "packs/surface-rust-film.apack",
+        "bytes": 54799,
+        "sha256": "f95cdb139b8f69d7f325a16b6be8741b98b5bc6e47f8d9b0ff513473b784a12c",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/surface-rust-film.png",
+        "bytes": 17116,
+        "sha256": "2d29a2b33c67688ac3ebc0f37955e1953b9392726a815deb8519f600f9ef7f4c",
+        "url": ""
+      }
+    },
+    {
+      "id": "water-streaks-down",
+      "name": "Water Streaks Down",
+      "kind": "mask",
+      "category": "Water",
+      "revision": 1,
+      "pack": {
+        "file": "packs/water-streaks-down.apack",
+        "bytes": 57185,
+        "sha256": "e818829e87ef9415ccd8aad05ddb35ce56d2e8064f6fc6412ff0a9d392ff7ba4",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/water-streaks-down.png",
+        "bytes": 17639,
+        "sha256": "e035aa49d424194131d0c47cf3326e0e5d492b03b6273702540c5846d0fcf135",
+        "url": ""
+      }
+    }
+  ],
+  "items_0_9_14": [
+    {
+      "id": "algae-streaks",
+      "name": "Algae Streaks",
+      "kind": "particle",
+      "category": "Particles",
+      "revision": 1,
+      "pack": {
+        "file": "packs/algae-streaks.apack",
+        "bytes": 19265,
+        "sha256": "8e64d15e0a4ce0b77acf4a002756a80a81f0ed39c2e5bb8cbad3a01606469882",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/algae-streaks.png",
+        "bytes": 7322,
+        "sha256": "8f9d8bfd44bb9b308bbdfa92e821fde93b99688e46be6ec30fe01a29a77e7df1",
+        "url": ""
+      }
+    },
+    {
+      "id": "cool-stipple-drift",
+      "name": "Cool Stipple Drift",
+      "kind": "particle",
+      "category": "Particles",
+      "revision": 1,
+      "pack": {
+        "file": "packs/cool-stipple-drift.apack",
+        "bytes": 7791,
+        "sha256": "635971ae922f7028d589c87c4de9727bb58b60a438efc8724d4f2563c1d9a4bb",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/cool-stipple-drift.png",
+        "bytes": 4866,
+        "sha256": "e5653895e17907d967ddc57075a74079fc4a7908ecff591b44f2f6ca903385da",
+        "url": ""
+      }
+    },
+    {
+      "id": "dry-brush-edge-drift",
+      "name": "Dry-brush Edge Drift",
+      "kind": "particle",
+      "category": "Particles",
+      "revision": 1,
+      "pack": {
+        "file": "packs/dry-brush-edge-drift.apack",
+        "bytes": 12962,
+        "sha256": "02e150c27bb46ee787bbb2d61a48e1651b32203009011f96a89d87b00d789e5c",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/dry-brush-edge-drift.png",
+        "bytes": 6651,
+        "sha256": "73cefb59e6961d9329fbb4e064e95fa6df19ba2836976498ce95049a100ee2fe",
+        "url": ""
+      }
+    },
+    {
+      "id": "limescale-runs",
+      "name": "Limescale Runs",
+      "kind": "particle",
+      "category": "Particles",
+      "revision": 1,
+      "pack": {
+        "file": "packs/limescale-runs.apack",
+        "bytes": 19099,
+        "sha256": "e034ab1ab90f22c74701dc7a6fa0e0519549254e1bd1ce5a1e898bc2a3ead362",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/limescale-runs.png",
+        "bytes": 7464,
+        "sha256": "48d29ab6964f419a29243cf39ae57c15d9ef03e0d0c50543ac6b8b0b3326597e",
+        "url": ""
+      }
+    },
+    {
+      "id": "mixed-grit",
+      "name": "Mixed Grit",
+      "kind": "particle",
+      "category": "Particles",
+      "revision": 1,
+      "pack": {
+        "file": "packs/mixed-grit.apack",
+        "bytes": 6362,
+        "sha256": "a9e575cbfcf0eba687aa037069ff97bc55101701a57a21455f30fe9624f543be",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/mixed-grit.png",
+        "bytes": 3591,
+        "sha256": "5eaaa4fac8f82277faca4b13c4081a8a7e7770fbfdb7061471272ae02dfc3778",
+        "url": ""
+      }
+    },
+    {
+      "id": "mixed-lichen",
+      "name": "Mixed Lichen",
+      "kind": "particle",
+      "category": "Particles",
+      "revision": 1,
+      "pack": {
+        "file": "packs/mixed-lichen.apack",
+        "bytes": 6983,
+        "sha256": "45990d85cf00ca1039151ae7a4f0805733ac84e6fe9b31b53fee5bca59e2f5f6",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/mixed-lichen.png",
+        "bytes": 3852,
+        "sha256": "b9178a0292b24fb330b4bc6f2a497c5b6851c9a1819ba1e98067110563b3b31c",
+        "url": ""
+      }
+    },
+    {
+      "id": "primer-drips",
+      "name": "Primer Drips",
+      "kind": "particle",
+      "category": "Particles",
+      "revision": 1,
+      "pack": {
+        "file": "packs/primer-drips.apack",
+        "bytes": 28877,
+        "sha256": "4b38d2f255ed9d2d2116452451138fa8dba6af74494b8bbb289502282d6086cb",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/primer-drips.png",
+        "bytes": 9030,
+        "sha256": "23d02491f5bb0809d840e4ddf5d84eb6bc2bbd93d8b1c51d381f60f16ef79ba1",
+        "url": ""
+      }
+    },
+    {
+      "id": "rust-speckle-mix",
+      "name": "Rust Speckle Mix",
+      "kind": "particle",
+      "category": "Particles",
+      "revision": 1,
+      "pack": {
+        "file": "packs/rust-speckle-mix.apack",
+        "bytes": 9599,
+        "sha256": "29ec52bfe8ca495c5ad32d291e9a4d261d01278219f2dbf39b5ef0d447ac2804",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/rust-speckle-mix.png",
+        "bytes": 5304,
+        "sha256": "0c7a53c0cf8404aa99354e15c5b667fc053ca17ca8253daed1c7edfeadb127e1",
+        "url": ""
+      }
+    },
+    {
+      "id": "tannin-stain-runs",
+      "name": "Tannin Stain Runs",
+      "kind": "particle",
+      "category": "Particles",
+      "revision": 1,
+      "pack": {
+        "file": "packs/tannin-stain-runs.apack",
+        "bytes": 15524,
+        "sha256": "60063ba34a7f99fec006cea846a58d51f4ce45276c99457a070bd3d39ac34818",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/tannin-stain-runs.png",
+        "bytes": 6658,
+        "sha256": "b34cf4d1cd92826882855c47656e72b9763195ffe27c5c16e9fe27c90ab25c42",
+        "url": ""
+      }
+    },
+    {
+      "id": "terrazzo-chips",
+      "name": "Terrazzo Chips",
+      "kind": "particle",
+      "category": "Particles",
+      "revision": 1,
+      "pack": {
+        "file": "packs/terrazzo-chips.apack",
+        "bytes": 7049,
+        "sha256": "02e9f853750057894512b3f70fde5214465c76d6ff2fa1f75b5a328381d1fdbb",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/terrazzo-chips.png",
+        "bytes": 4302,
+        "sha256": "1ca2752dabb21183ace1d213df8e219b3f67d4606383d3d114c0a701295d0b55",
+        "url": ""
+      }
+    },
+    {
+      "id": "verdigris-runs",
+      "name": "Verdigris Runs",
+      "kind": "particle",
+      "category": "Particles",
+      "revision": 1,
+      "pack": {
+        "file": "packs/verdigris-runs.apack",
+        "bytes": 18166,
+        "sha256": "61cf6c5152bfcdd9c80a775b70497fa82c0b43cda29bfbaa0644bc04acdeb94b",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/verdigris-runs.png",
+        "bytes": 7924,
+        "sha256": "f938e727cffce701d1a4d44992ab11a50c8861eac82be134f4272886f3356b52",
+        "url": ""
+      }
+    },
+    {
+      "id": "warm-hatch-drift",
+      "name": "Warm Hatch Drift",
+      "kind": "particle",
+      "category": "Particles",
+      "revision": 1,
+      "pack": {
+        "file": "packs/warm-hatch-drift.apack",
+        "bytes": 5906,
+        "sha256": "158d67671eed80481ae72cc0f3715ccda71e9a625998ca6a17b3f536ec82642a",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/warm-hatch-drift.png",
+        "bytes": 3407,
+        "sha256": "1eb83585218e05ea5e46735374ee387e359202a6efc3759aa5bc9a19175ccff1",
+        "url": ""
+      }
+    },
+    {
+      "id": "daisy-knob",
+      "name": "Daisy Knob",
+      "kind": "decal",
+      "category": "Furniture hardware",
+      "revision": 1,
+      "pack": {
+        "file": "packs/daisy-knob.apack",
+        "bytes": 53447,
+        "sha256": "52acd4bd49ca0de878e50d827e14aedebc9931f1e07b27ca84e3dc892f64c712",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/daisy-knob.png",
+        "bytes": 19794,
+        "sha256": "e3bf875804cb95509a86eec7fb794176e7bbd997ec2301851355a7e0ba92cd03",
+        "url": ""
+      }
+    },
+    {
+      "id": "deep-dish-button",
+      "name": "Deep Dish Button",
+      "kind": "decal",
+      "category": "Doll faces",
+      "revision": 1,
+      "pack": {
+        "file": "packs/deep-dish-button.apack",
+        "bytes": 49932,
+        "sha256": "17ac6199d500d2dd043ff887fae36b08b6f119be969be183e9fabecd8008a4b3",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/deep-dish-button.png",
+        "bytes": 20389,
+        "sha256": "96c7ed1bfd41ee1560525265f2661ccd93cc636e5c9e2cae5d1032a3df3014e5",
+        "url": ""
+      }
+    },
+    {
+      "id": "fluted-knob",
+      "name": "Fluted Knob",
+      "kind": "decal",
+      "category": "Furniture hardware",
+      "revision": 1,
+      "pack": {
+        "file": "packs/fluted-knob.apack",
+        "bytes": 67009,
+        "sha256": "37f207d64798d8ae0f842e8a7bd7eea86a6095786d6b738560ef03469e344bbb",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/fluted-knob.png",
+        "bytes": 23848,
+        "sha256": "4ba2556f8cd18613546c3a5223032148553d7251a0bf16ddfb23a2f8d038a95c",
+        "url": ""
+      }
+    },
+    {
+      "id": "glitter-heart",
+      "name": "Glitter Heart",
+      "kind": "decal",
+      "category": "Doll faces",
+      "revision": 1,
+      "pack": {
+        "file": "packs/glitter-heart.apack",
+        "bytes": 134029,
+        "sha256": "7e09fca367a2030eb10378d6578d543f11d5c74020766ef9ba97934a9c6e7d09",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/glitter-heart.png",
+        "bytes": 39094,
+        "sha256": "89177e9c5cc72b36f1006ad38f63b2620ef1a0216d0f71f2c4f0c69b417ac332",
+        "url": ""
+      }
+    },
+    {
+      "id": "glossy-dog-nose",
+      "name": "Glossy Dog Nose",
+      "kind": "decal",
+      "category": "Doll faces",
+      "revision": 1,
+      "pack": {
+        "file": "packs/glossy-dog-nose.apack",
+        "bytes": 21969,
+        "sha256": "1301b6ab13898366866845bd11d28a027cdba8ef61a2dc9b587818687173cd51",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/glossy-dog-nose.png",
+        "bytes": 10017,
+        "sha256": "dcac4d20e8ba60b47a7fc66dcb2e81f61c38fe6f47c8be9dd07269037e2bb1ce",
+        "url": ""
+      }
+    },
+    {
+      "id": "heavy-bar-handle",
+      "name": "Heavy Bar Handle",
+      "kind": "decal",
+      "category": "Furniture hardware",
+      "revision": 1,
+      "pack": {
+        "file": "packs/heavy-bar-handle.apack",
+        "bytes": 16785,
+        "sha256": "de47f6d98149c41ca2465b30dffb2978137dc9f618a5474e1ae250d7d68a59fa",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/heavy-bar-handle.png",
+        "bytes": 6898,
+        "sha256": "e3f70f5ff5db7736174b3c392800b58d9a5c1b2c0c25f4f516a34985e8ffbf7a",
+        "url": ""
+      }
+    },
+    {
+      "id": "oval-glass-eye",
+      "name": "Oval Glass Eye",
+      "kind": "decal",
+      "category": "Doll faces",
+      "revision": 1,
+      "pack": {
+        "file": "packs/oval-glass-eye.apack",
+        "bytes": 30897,
+        "sha256": "22e0ff1d6a4e75c680754e036b8e05ff338d175a677e2dc5558aceca57ff0fb9",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/oval-glass-eye.png",
+        "bytes": 13257,
+        "sha256": "24f975661ae14657e1f016759c30d739637c370bb698cd22ae08453e37592846",
+        "url": ""
+      }
+    },
+    {
+      "id": "pin-pupil-eye",
+      "name": "Pin Pupil Eye",
+      "kind": "decal",
+      "category": "Doll faces",
+      "revision": 1,
+      "pack": {
+        "file": "packs/pin-pupil-eye.apack",
+        "bytes": 41020,
+        "sha256": "174fbf56ba9d69d673cd8863ada2255471284da2ad4d4ce9a21dbc9e8351f128",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/pin-pupil-eye.png",
+        "bytes": 17698,
+        "sha256": "9700c89da5e6a9c8545f8b72bfb842217c098bc3a837c3f10b2a74b429850b63",
+        "url": ""
+      }
+    },
+    {
+      "id": "plain-cup-pull",
+      "name": "Plain Cup Pull",
+      "kind": "decal",
+      "category": "Furniture hardware",
+      "revision": 1,
+      "pack": {
+        "file": "packs/plain-cup-pull.apack",
+        "bytes": 16789,
+        "sha256": "cc8b41c994bd24e67db52beff176701c90a22065f80c34ceb1a72092f4312ff6",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/plain-cup-pull.png",
+        "bytes": 6419,
+        "sha256": "cb991ad2c2e96b806d6c18ec9bf7aa9002d4d137670bd6e16354844618ba1c98",
+        "url": ""
+      }
+    },
+    {
+      "id": "plain-drop-handle",
+      "name": "Plain Drop Handle",
+      "kind": "decal",
+      "category": "Furniture hardware",
+      "revision": 1,
+      "pack": {
+        "file": "packs/plain-drop-handle.apack",
+        "bytes": 27155,
+        "sha256": "52242bad8f643dbd92d1dc2aa7f4be2e5d2870ef00f98a224ebbccec8e4eddf9",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/plain-drop-handle.png",
+        "bytes": 11277,
+        "sha256": "e8207aaf2563b84514be144b5c01cfc4db2149424346d969655eb2b3f8c82d12",
+        "url": ""
+      }
+    },
+    {
+      "id": "plain-keyhole-plate",
+      "name": "Plain Keyhole Plate",
+      "kind": "decal",
+      "category": "Furniture hardware",
+      "revision": 1,
+      "pack": {
+        "file": "packs/plain-keyhole-plate.apack",
+        "bytes": 34852,
+        "sha256": "41e42a15e559693cc4f64a9e201791b1b3b92d5585fed7d14e9283da7f4871d9",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/plain-keyhole-plate.png",
+        "bytes": 14148,
+        "sha256": "39bf80d717f064a4aab8897045e3d8a1ae504eda80dec14722326b5164ea6dd1",
+        "url": ""
+      }
+    },
+    {
+      "id": "plain-knob",
+      "name": "Plain Knob",
+      "kind": "decal",
+      "category": "Furniture hardware",
+      "revision": 1,
+      "pack": {
+        "file": "packs/plain-knob.apack",
+        "bytes": 32720,
+        "sha256": "adaae374a7f661b815f7e9fbf4d2edb23fb83c115229057e0b7d607f399bc6d0",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/plain-knob.png",
+        "bytes": 13125,
+        "sha256": "f0d7dd97ee0136a7d8888015a6aaa4b7debb6eb1754ddad1be12d91b2b965506",
+        "url": ""
+      }
+    },
+    {
+      "id": "plain-ring-pull",
+      "name": "Plain Ring Pull",
+      "kind": "decal",
+      "category": "Furniture hardware",
+      "revision": 1,
+      "pack": {
+        "file": "packs/plain-ring-pull.apack",
+        "bytes": 27472,
+        "sha256": "c2f43edc59fb383ab2db25522e6bd4f0bd9f14698f6dc8cb3c55e8e7feb8d5ad",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/plain-ring-pull.png",
+        "bytes": 12179,
+        "sha256": "e1832b309e6989d20c913429a2796d601201ddc882471cab14853ffd24883b46",
+        "url": ""
+      }
+    },
+    {
+      "id": "puppy-eye",
+      "name": "Puppy Eye",
+      "kind": "decal",
+      "category": "Doll faces",
+      "revision": 1,
+      "pack": {
+        "file": "packs/puppy-eye.apack",
+        "bytes": 33712,
+        "sha256": "029e86ca117d9245f5b550897c34409c3ffbc06d8d0a3149fd35ef65953969bc",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/puppy-eye.png",
+        "bytes": 14576,
+        "sha256": "45b8c94765ebab7a459cf0111c962043d452b61b3dfa2a6ffe7a9a023fa12a62",
+        "url": ""
+      }
+    },
+    {
+      "id": "rococo-drop-handle",
+      "name": "Rococo Drop Handle",
+      "kind": "decal",
+      "category": "Furniture hardware",
+      "revision": 1,
+      "pack": {
+        "file": "packs/rococo-drop-handle.apack",
+        "bytes": 46532,
+        "sha256": "d274e1d0df2797c8ba7f16b9c67a7f4203419ee5ce74f93a7c69f88ecdfa883f",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/rococo-drop-handle.png",
+        "bytes": 16412,
+        "sha256": "5637617d06a3891aeff89106fa7453263e36aa18823ece5f10aac050a49a5548",
+        "url": ""
+      }
+    },
+    {
+      "id": "rosette-keyhole-plate",
+      "name": "Rosette Keyhole Plate",
+      "kind": "decal",
+      "category": "Furniture hardware",
+      "revision": 1,
+      "pack": {
+        "file": "packs/rosette-keyhole-plate.apack",
+        "bytes": 42959,
+        "sha256": "02faa14b5042aa01542e07c225b206efc36990a1406e0d85d9eb98795ab7c80c",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/rosette-keyhole-plate.png",
+        "bytes": 15485,
+        "sha256": "46a1d5af390b1e705fdeed37e8d49a498445efa28c855fe0504704e63c4eedf1",
+        "url": ""
+      }
+    },
+    {
+      "id": "sad-mouth",
+      "name": "Sad Mouth",
+      "kind": "decal",
+      "category": "Doll faces",
+      "revision": 1,
+      "pack": {
+        "file": "packs/sad-mouth.apack",
+        "bytes": 15661,
+        "sha256": "ceb887594d993d891d606c0199d72b42db4cba0961e0b1dff563c1351e92dc0e",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/sad-mouth.png",
+        "bytes": 5602,
+        "sha256": "01ce802b5142121e6bad144583ce8ba0c96b8a982eb426115bdc2e819223bc66",
+        "url": ""
+      }
+    },
+    {
+      "id": "scalloped-cup-pull",
+      "name": "Scalloped Cup Pull",
+      "kind": "decal",
+      "category": "Furniture hardware",
+      "revision": 1,
+      "pack": {
+        "file": "packs/scalloped-cup-pull.apack",
+        "bytes": 27643,
+        "sha256": "91fc7e53d05910695444b6177261cae3f7404e6d66044593e76c87e08b653f53",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/scalloped-cup-pull.png",
+        "bytes": 9534,
+        "sha256": "a7514436fce231e515445f3e12c804472988432a08ac4bad0f0ff581ef71a1aa",
+        "url": ""
+      }
+    },
+    {
+      "id": "sewn-oval-nose",
+      "name": "Sewn Oval Nose",
+      "kind": "decal",
+      "category": "Doll faces",
+      "revision": 1,
+      "pack": {
+        "file": "packs/sewn-oval-nose.apack",
+        "bytes": 30421,
+        "sha256": "0c230175cc048ab80a65a6cd35d5b7027834e08008354decb1860e8c49edb595",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/sewn-oval-nose.png",
+        "bytes": 13151,
+        "sha256": "a2e6b22b7984848970c91f4019f1842b5bf33b4a9c03d0fa8ae0b9903a9d1477",
+        "url": ""
+      }
+    },
+    {
+      "id": "sewn-round-eye",
+      "name": "Sewn Round Eye",
+      "kind": "decal",
+      "category": "Doll faces",
+      "revision": 1,
+      "pack": {
+        "file": "packs/sewn-round-eye.apack",
+        "bytes": 58538,
+        "sha256": "b5be131e0bce7e8020d6f4b3166971b4a81592740c9640ec204df0cb40a7507d",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/sewn-round-eye.png",
+        "bytes": 28569,
+        "sha256": "2f1c220c1801f14e8bde8ed5c9ea872f1c251b68fd2d6dcb99e8c18089482d85",
+        "url": ""
+      }
+    },
+    {
+      "id": "slim-bar-handle",
+      "name": "Slim Bar Handle",
+      "kind": "decal",
+      "category": "Furniture hardware",
+      "revision": 1,
+      "pack": {
+        "file": "packs/slim-bar-handle.apack",
+        "bytes": 9736,
+        "sha256": "937b43ff5472cd59a3abe21426cb579a398ef28074de38eca3b174f591a43853",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/slim-bar-handle.png",
+        "bytes": 3859,
+        "sha256": "e51d9f674569d10325e16cb256b1da69643d8ab3dd14ef96f04e09aee8f8f5a2",
+        "url": ""
+      }
+    },
+    {
+      "id": "straight-mouth",
+      "name": "Straight Mouth",
+      "kind": "decal",
+      "category": "Doll faces",
+      "revision": 1,
+      "pack": {
+        "file": "packs/straight-mouth.apack",
+        "bytes": 10658,
+        "sha256": "b70a526ed104af0c9609713121710c3eeec10ec0876afabd057404b0c326d015",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/straight-mouth.png",
+        "bytes": 4485,
+        "sha256": "6b6dd03457f81d2ae9e6dc43954dcbc085c14cee6e262861e225c9d556becf98",
+        "url": ""
+      }
+    },
+    {
+      "id": "sunflower-ring-pull",
+      "name": "Sunflower Ring Pull",
+      "kind": "decal",
+      "category": "Furniture hardware",
+      "revision": 1,
+      "pack": {
+        "file": "packs/sunflower-ring-pull.apack",
+        "bytes": 55112,
+        "sha256": "7ddd9ba8d32382a6fcb91951545474ee805a5d385e9b83af81afb1eb09ddc6bf",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/sunflower-ring-pull.png",
+        "bytes": 19858,
+        "sha256": "8c5a7cc0eee8ce9958b48f6046ccc8078f5dcfa5b53409e59083b8ecd9ecb8bb",
+        "url": ""
+      }
+    },
+    {
+      "id": "two-hole-button",
+      "name": "Two Hole Button",
+      "kind": "decal",
+      "category": "Doll faces",
+      "revision": 1,
+      "pack": {
+        "file": "packs/two-hole-button.apack",
+        "bytes": 55446,
+        "sha256": "cff9b738d9d5d4d73ba1a5e6599f17c4f7454cde5aeb0de26052d44a118b9ef5",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/two-hole-button.png",
+        "bytes": 20862,
+        "sha256": "be22bba19448cc7d36e83faf9db36ad536f0f5d5c1811253cd2b52c7ebe80895",
+        "url": ""
+      }
+    },
+    {
+      "id": "wide-smile",
+      "name": "Wide Smile",
+      "kind": "decal",
+      "category": "Doll faces",
+      "revision": 1,
+      "pack": {
+        "file": "packs/wide-smile.apack",
+        "bytes": 17716,
+        "sha256": "b5816efe9ebe1f3d5292ff2f1487442a7f5fa6ae4e387f54f3e04d065adad74a",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/wide-smile.png",
+        "bytes": 5911,
+        "sha256": "5cfe02d0eaea91a000ba66aabce5449c3fe70c27a0e77b9e714bf154d7bf68bd",
+        "url": ""
+      }
+    },
+    {
+      "id": "yarn-cross-eye",
+      "name": "Yarn Cross Eye",
+      "kind": "decal",
+      "category": "Doll faces",
+      "revision": 1,
+      "pack": {
+        "file": "packs/yarn-cross-eye.apack",
+        "bytes": 38548,
+        "sha256": "aed6fa286b12d7afcf3e250cfdd2c20918128a846caddb9c7ae18431fac36efe",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/yarn-cross-eye.png",
+        "bytes": 18136,
+        "sha256": "996bdf66310ef8905f269aaa1b41147c570cc067e2bab94cfa11622e62f237f4",
+        "url": ""
+      }
+    },
+    {
+      "id": "bead-and-reel",
+      "name": "Bead and Reel",
+      "kind": "stitch",
+      "category": "Furniture trims",
+      "revision": 1,
+      "pack": {
+        "file": "packs/bead-and-reel.apack",
+        "bytes": 20371,
+        "sha256": "39e24f047dec806118e6ceebff0cd0e9a1c06c47966be19099b67f3e32e27f42",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/bead-and-reel.png",
+        "bytes": 7803,
+        "sha256": "1134f3ea98b6197126ebc0ead9466c877028e945149571daa264151068d844d4",
+        "url": ""
+      }
+    },
+    {
+      "id": "leaf-cove-moulding",
+      "name": "Leaf Cove Moulding",
+      "kind": "stitch",
+      "category": "Furniture trims",
+      "revision": 1,
+      "pack": {
+        "file": "packs/leaf-cove-moulding.apack",
+        "bytes": 20162,
+        "sha256": "6eef0ede748d2d8173517af012886ce8502702a5e814c0591608eca0ee771456",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/leaf-cove-moulding.png",
+        "bytes": 7486,
+        "sha256": "c1ee642cb03210f1088288fee8ba74a8bf53b497fa3ebb3afc76f7e5afc90294",
+        "url": ""
+      }
+    },
+    {
+      "id": "reeded-block-frame",
+      "name": "Reeded Block Frame",
+      "kind": "stitch",
+      "category": "Furniture trims",
+      "revision": 1,
+      "pack": {
+        "file": "packs/reeded-block-frame.apack",
+        "bytes": 12219,
+        "sha256": "a737fe5cbcce0f64f9945e7aee937cc9c40724e83a56e8db4870d3e3b63c1951",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/reeded-block-frame.png",
+        "bytes": 4863,
+        "sha256": "d83c6685fe9b8eb3b66c32e4b9f7aa6314c5117e4fef6a640237ef49a185e59d",
+        "url": ""
+      }
+    },
+    {
+      "id": "rosette-corner-panel",
+      "name": "Rosette Corner Panel",
+      "kind": "stitch",
+      "category": "Furniture trims",
+      "revision": 1,
+      "pack": {
+        "file": "packs/rosette-corner-panel.apack",
+        "bytes": 12451,
+        "sha256": "fe6d6889f0a1433230596daa0fc3d1b28e77dad558afb3ec3e5e02ba6fcac547",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/rosette-corner-panel.png",
+        "bytes": 4930,
+        "sha256": "d88af2093ba747620405c2e5b71cbdd24662b4bb82c5b61e8c0536a6c733a776",
+        "url": ""
+      }
+    },
+    {
+      "id": "scroll-frieze",
+      "name": "Scroll Frieze",
+      "kind": "stitch",
+      "category": "Furniture trims",
+      "revision": 1,
+      "pack": {
+        "file": "packs/scroll-frieze.apack",
+        "bytes": 29390,
+        "sha256": "452047806a96d703141cfe32d5233bad7984efeffffeb6319195ce4bc0ad5991",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/scroll-frieze.png",
+        "bytes": 10569,
+        "sha256": "ee1b093f0ee0e8df5dce5e7a6f3464052fc1804784982c97c9055a780192a257",
+        "url": ""
+      }
+    },
+    {
+      "id": "shell-corner-frame",
+      "name": "Shell Corner Frame",
+      "kind": "stitch",
+      "category": "Furniture trims",
+      "revision": 1,
+      "pack": {
+        "file": "packs/shell-corner-frame.apack",
+        "bytes": 32937,
+        "sha256": "74cbe37f5ecaa8a4d6f410474f68aec0dc090eeb410c3abe321b7051bb076eba",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/shell-corner-frame.png",
+        "bytes": 11709,
+        "sha256": "ee242149bf53a71e9b3357be947340279ce67b75263fc5c292a58f7d01800c23",
         "url": ""
       }
     }

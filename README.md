@@ -1,7 +1,7 @@
 # APaint content library
 
-The downloadable content for [APaint](https://github.com/maneerat3d) — materials, masks, gradients and decals, all
-procedural. There is no code here and no photographic texture: every item is a formula, so the whole library is a few
+The downloadable content for [APaint](https://github.com/maneerat3d) — materials, masks, gradients, decals, particle
+brushes and stitches, all procedural. There is no code here and no photographic texture: every item is a formula, so the whole library is a few
 megabytes rather than a few gigabytes.
 
 APaint's **Online Assets** window reads this repository and installs an item with one press. Nothing here has to be
@@ -25,6 +25,9 @@ The raw address of the folder is what APaint is pointed at:
 ```
 https://raw.githubusercontent.com/maneerat3d/ApaintLib/main/content
 ```
+
+`index.json` has two lists: `items`, which every version of APaint installs, and `items_0_9_14`, which needs APaint
+0.9.14 or newer (particle brushes, stitches and the newer decals).
 
 ## Licence
 
