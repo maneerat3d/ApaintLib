@@ -2,7 +2,7 @@
   "format": 1,
   "name": "APaint content library",
   "author": "Candle 3D",
-  "revision": 6,
+  "revision": 7,
   "license": "CC-BY-4.0",
   "items": [
     {
@@ -2056,6 +2056,652 @@
         "file": "thumbs/warm-hatch-drift.png",
         "bytes": 3407,
         "sha256": "1eb83585218e05ea5e46735374ee387e359202a6efc3759aa5bc9a19175ccff1",
+        "url": ""
+      }
+    },
+    {
+      "id": "assembly-point-group",
+      "name": "Assembly Point Group",
+      "kind": "decal",
+      "category": "Exit",
+      "revision": 1,
+      "pack": {
+        "file": "packs/assembly-point-group.apack",
+        "bytes": 9013,
+        "sha256": "852450ce8c8b6b27195834c97a00a74d5ef80187e1011144570b7f368cb45988",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/assembly-point-group.png",
+        "bytes": 11690,
+        "sha256": "9acb0f93f179f7a15f09155f329ad4a07e5b74b6af3a0b7b52cf4ff76c6a050c",
+        "url": ""
+      }
+    },
+    {
+      "id": "barcode-block",
+      "name": "Barcode Block",
+      "kind": "decal",
+      "category": "Label",
+      "revision": 1,
+      "pack": {
+        "file": "packs/barcode-block.apack",
+        "bytes": 2321,
+        "sha256": "a7293097aa28da31d6f476a336e2a6a5a1817bfeb684997a3fd544238aff2653",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/barcode-block.png",
+        "bytes": 3799,
+        "sha256": "ee23f9d6b2a573b2ffd4c1bf57e429abeab262908a97706627cc02a7df8749d5",
+        "url": ""
+      }
+    },
+    {
+      "id": "chemical-hazard-diamond-blank",
+      "name": "Chemical Hazard Diamond Blank",
+      "kind": "decal",
+      "category": "Hazard",
+      "revision": 1,
+      "pack": {
+        "file": "packs/chemical-hazard-diamond-blank.apack",
+        "bytes": 6465,
+        "sha256": "8486dff5e855a7d046acad34d80ddec1432d5b3cdae168487a09d087236ad514",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/chemical-hazard-diamond-blank.png",
+        "bytes": 11180,
+        "sha256": "7de6866d1866d65c961bdbacd3f5b0a2b065cbb60b930422cfe3b447ec71df06",
+        "url": ""
+      }
+    },
+    {
+      "id": "crosswalk-stripes",
+      "name": "Crosswalk Stripes",
+      "kind": "decal",
+      "category": "Road",
+      "revision": 1,
+      "pack": {
+        "file": "packs/crosswalk-stripes.apack",
+        "bytes": 1141,
+        "sha256": "57cfe3f7c742b2e5cecafef751c6689366bf854433397af7472f5bdff6572b52",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/crosswalk-stripes.png",
+        "bytes": 2005,
+        "sha256": "871a0c4428e91fc18ab87953ec492afc4d63ddb73627bca8cc02434ae61e35ff",
+        "url": ""
+      }
+    },
+    {
+      "id": "dashed-centre-line",
+      "name": "Dashed Centre Line",
+      "kind": "decal",
+      "category": "Road",
+      "revision": 1,
+      "pack": {
+        "file": "packs/dashed-centre-line.apack",
+        "bytes": 1226,
+        "sha256": "bf08513a793923b6400a73e08a80f00a65af92e7fc2bde6e5dc62b9055102cc2",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/dashed-centre-line.png",
+        "bytes": 1383,
+        "sha256": "afdb68a63c1d9981d1d6229d7705047768fee2aeaefca4a09f13554e203ce82b",
+        "url": ""
+      }
+    },
+    {
+      "id": "disabled-bay-symbol",
+      "name": "Disabled Bay Symbol",
+      "kind": "decal",
+      "category": "Road",
+      "revision": 1,
+      "pack": {
+        "file": "packs/disabled-bay-symbol.apack",
+        "bytes": 7798,
+        "sha256": "7e2fe7dbd40b78f54288a4aca6f134e5cc3bfdbd5fed27f651d890ed85da6361",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/disabled-bay-symbol.png",
+        "bytes": 8176,
+        "sha256": "92e4e9e57903e9beda6cd5a100cb00784989985acb2b80c8c509ae423b39a84a",
+        "url": ""
+      }
+    },
+    {
+      "id": "duct-tape-patch",
+      "name": "Duct Tape Patch",
+      "kind": "decal",
+      "category": "Tape",
+      "revision": 1,
+      "pack": {
+        "file": "packs/duct-tape-patch.apack",
+        "bytes": 42522,
+        "sha256": "87501739aa91bd1c00dade40c69e4be1800db57dbe8b3118d09a28bcdf89b90a",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/duct-tape-patch.png",
+        "bytes": 10412,
+        "sha256": "e1573210616b214439bf0d1a0dce8404ca522d97208d4630c941e95a63c05d40",
+        "url": ""
+      }
+    },
+    {
+      "id": "engine-number-plate",
+      "name": "Engine Number Plate",
+      "kind": "decal",
+      "category": "Plate",
+      "revision": 1,
+      "pack": {
+        "file": "packs/engine-number-plate.apack",
+        "bytes": 13208,
+        "sha256": "bfd34e2cb6e50a72f6318f30a9bba140d1bfa22b77f98a49c1e26c4cb7bd6cbd",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/engine-number-plate.png",
+        "bytes": 12143,
+        "sha256": "8c4708d2f2fcda40d8c99d858d5b9ff213ba1b83270989f671df5d8b15e3310b",
+        "url": ""
+      }
+    },
+    {
+      "id": "exit-running-figure-arrow",
+      "name": "Exit Running Figure Arrow",
+      "kind": "decal",
+      "category": "Exit",
+      "revision": 1,
+      "pack": {
+        "file": "packs/exit-running-figure-arrow.apack",
+        "bytes": 6183,
+        "sha256": "fe5c10deb7b12f15ad44a74ec003c8320ec7961238cabd0f64dfc58ad1f90c88",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/exit-running-figure-arrow.png",
+        "bytes": 6351,
+        "sha256": "946a2917c790a4fc5e7a37415aafddea8ef6b4174a7defe13386193d1fda7dc4",
+        "url": ""
+      }
+    },
+    {
+      "id": "fire-extinguisher-point",
+      "name": "Fire Extinguisher Point",
+      "kind": "decal",
+      "category": "Exit",
+      "revision": 1,
+      "pack": {
+        "file": "packs/fire-extinguisher-point.apack",
+        "bytes": 7702,
+        "sha256": "d5e98e799bf823fea4db47e94e55e3acf85c8d183a900690b9fe574742aefaaf",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/fire-extinguisher-point.png",
+        "bytes": 7911,
+        "sha256": "4fb363ea8be1fe9082812da6522bc117de81fd41b40a05ad227cb5b6dc445611",
+        "url": ""
+      }
+    },
+    {
+      "id": "first-aid-cross-point",
+      "name": "First Aid Cross Point",
+      "kind": "decal",
+      "category": "Exit",
+      "revision": 1,
+      "pack": {
+        "file": "packs/first-aid-cross-point.apack",
+        "bytes": 2854,
+        "sha256": "204b4f2ca3a4505d1844b8ea17b17b09de95eca826d46b82949e08c1cdd51120",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/first-aid-cross-point.png",
+        "bytes": 2551,
+        "sha256": "3916d6174d1b5da793c110bac61c8a07525b1fa73f9ba332ec210bc0d3f5deb8",
+        "url": ""
+      }
+    },
+    {
+      "id": "fragile-glass-label",
+      "name": "Fragile Glass Label",
+      "kind": "decal",
+      "category": "Label",
+      "revision": 1,
+      "pack": {
+        "file": "packs/fragile-glass-label.apack",
+        "bytes": 5385,
+        "sha256": "5f7afbd1618caa47018db9014b378350bfabf1d7d7ed1c90728d65d0b9188846",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/fragile-glass-label.png",
+        "bytes": 5328,
+        "sha256": "5274b3ac66ff8e7ab6537f47ffe63b12ca61734b7210e79e95273b6f263f38e1",
+        "url": ""
+      }
+    },
+    {
+      "id": "handle-with-care-hand",
+      "name": "Handle With Care Hand",
+      "kind": "decal",
+      "category": "Label",
+      "revision": 1,
+      "pack": {
+        "file": "packs/handle-with-care-hand.apack",
+        "bytes": 3996,
+        "sha256": "5e2e611a8ebb81606df46daa7992b8b5e5c8b7595732b15255fa628c950de1dc",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/handle-with-care-hand.png",
+        "bytes": 4457,
+        "sha256": "64ee3ab67b5be632fc30d52310c711e791fe7f6f08605581e85aa4b0cb0b7fb3",
+        "url": ""
+      }
+    },
+    {
+      "id": "hazard-stripe-band",
+      "name": "Hazard Stripe Band",
+      "kind": "decal",
+      "category": "Hazard",
+      "revision": 1,
+      "pack": {
+        "file": "packs/hazard-stripe-band.apack",
+        "bytes": 1854,
+        "sha256": "25476d9edf3e01e000ff88f837abe017b1e1d9cfa38a0b5ca1fc656743f38a60",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/hazard-stripe-band.png",
+        "bytes": 7572,
+        "sha256": "4938b1f14288c9c0ed60fc3d83d3c24fa0c25faaa607e1687e96ecc71b786329",
+        "url": ""
+      }
+    },
+    {
+      "id": "high-voltage-bolt",
+      "name": "High Voltage Bolt",
+      "kind": "decal",
+      "category": "Hazard",
+      "revision": 1,
+      "pack": {
+        "file": "packs/high-voltage-bolt.apack",
+        "bytes": 8290,
+        "sha256": "dac514b37a15f6138457c1ef6a67ebd216e464e09964af232ac71cf91381d576",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/high-voltage-bolt.png",
+        "bytes": 8624,
+        "sha256": "4eccd0f1f6f1784f06eabc13bc282ee94a08baeeae6541986831c2d6995247ce",
+        "url": ""
+      }
+    },
+    {
+      "id": "hot-surface-warning",
+      "name": "Hot Surface Warning",
+      "kind": "decal",
+      "category": "Hazard",
+      "revision": 1,
+      "pack": {
+        "file": "packs/hot-surface-warning.apack",
+        "bytes": 9279,
+        "sha256": "933b48f9df5aa8266c70f6f728fd5013fcfb0756807b22fad63e23427f482ee0",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/hot-surface-warning.png",
+        "bytes": 10260,
+        "sha256": "a1848c19d55185688f30756ce8de57a9d9f9f82150a9c9ac919eebacb73db4ea",
+        "url": ""
+      }
+    },
+    {
+      "id": "inspection-passed-stamp",
+      "name": "Inspection Passed Stamp",
+      "kind": "decal",
+      "category": "Label",
+      "revision": 1,
+      "pack": {
+        "file": "packs/inspection-passed-stamp.apack",
+        "bytes": 32187,
+        "sha256": "794ab0ba77809ac72c037e58bc5a4119005c44b49e7b9e3a1c2c79dc0b4b2030",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/inspection-passed-stamp.png",
+        "bytes": 32981,
+        "sha256": "c742d4b12c181068ebf0e4316bad85f70b7b6d4b16cae5d0b3c516a93dd5ef6d",
+        "url": ""
+      }
+    },
+    {
+      "id": "keep-dry-umbrella",
+      "name": "Keep Dry Umbrella",
+      "kind": "decal",
+      "category": "Label",
+      "revision": 1,
+      "pack": {
+        "file": "packs/keep-dry-umbrella.apack",
+        "bytes": 6192,
+        "sha256": "58b3bd59323130ff088b6a93436680c9abe738c6400a32e14e2080f8444d5f54",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/keep-dry-umbrella.png",
+        "bytes": 6953,
+        "sha256": "032ac8772aea1539e60d28abb078c83d16f95ae3696d12a767da09983477ceab",
+        "url": ""
+      }
+    },
+    {
+      "id": "leak-drip-stain",
+      "name": "Leak Drip Stain",
+      "kind": "decal",
+      "category": "Stain",
+      "revision": 1,
+      "pack": {
+        "file": "packs/leak-drip-stain.apack",
+        "bytes": 39844,
+        "sha256": "a1b8300517c211d9f195dd5716461663550a8827ee17eb0bbffd912a48713bfa",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/leak-drip-stain.png",
+        "bytes": 7927,
+        "sha256": "922d4af6a83ca034a878d2430781694410b3d5da0d096a190f24d5bc5f87b9cb",
+        "url": ""
+      }
+    },
+    {
+      "id": "licence-plate-frame-generic",
+      "name": "Licence Plate Frame Generic",
+      "kind": "decal",
+      "category": "Plate",
+      "revision": 1,
+      "pack": {
+        "file": "packs/licence-plate-frame-generic.apack",
+        "bytes": 3677,
+        "sha256": "ea2a9f048db420dbd1562e9d704356ddc4e9a960c9c2023d2b3551517f05ad4c",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/licence-plate-frame-generic.png",
+        "bytes": 2450,
+        "sha256": "4b9cebbf70c5259c23e1620e24e4e8ccfc5015ee91469e1a9d860d7560fffd46",
+        "url": ""
+      }
+    },
+    {
+      "id": "no-entry-disc",
+      "name": "No Entry Disc",
+      "kind": "decal",
+      "category": "Rule",
+      "revision": 1,
+      "pack": {
+        "file": "packs/no-entry-disc.apack",
+        "bytes": 9038,
+        "sha256": "316edd4886850856f76187e6d47d6e041c02e68cb0dbe32c6ccd04aaa7510c91",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/no-entry-disc.png",
+        "bytes": 11427,
+        "sha256": "8d8b19f77f2afe254405e35c438a7e3c95bb445ce215b7bdd8bec1c82e48a653",
+        "url": ""
+      }
+    },
+    {
+      "id": "no-parking-disc",
+      "name": "No Parking Disc",
+      "kind": "decal",
+      "category": "Rule",
+      "revision": 1,
+      "pack": {
+        "file": "packs/no-parking-disc.apack",
+        "bytes": 12965,
+        "sha256": "453434cad909561199adbd72f59a68ae5c535cb51c4fad2130da1ed2e6d33764",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/no-parking-disc.png",
+        "bytes": 16434,
+        "sha256": "866c62f92c8ac97557279883c7b890aaf0979e2df968fa8d873984bd6226a662",
+        "url": ""
+      }
+    },
+    {
+      "id": "no-smoking-disc",
+      "name": "No Smoking Disc",
+      "kind": "decal",
+      "category": "Rule",
+      "revision": 1,
+      "pack": {
+        "file": "packs/no-smoking-disc.apack",
+        "bytes": 14165,
+        "sha256": "cd4d032aa2bdc589b384f8065ddc37e26f1e1a5eee542cbe2bea28a3c4ea8aef",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/no-smoking-disc.png",
+        "bytes": 18225,
+        "sha256": "d68b1104fc122c8a49d113bf8674cb5d5b475fe1d058a7d5f50622ecb1d50484",
+        "url": ""
+      }
+    },
+    {
+      "id": "parking-bay-line-set",
+      "name": "Parking Bay Line Set",
+      "kind": "decal",
+      "category": "Road",
+      "revision": 1,
+      "pack": {
+        "file": "packs/parking-bay-line-set.apack",
+        "bytes": 1299,
+        "sha256": "6c77af627d2300557dd9cf44dfc798935bdac2cd778729a9057d59439e6682d1",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/parking-bay-line-set.png",
+        "bytes": 1979,
+        "sha256": "7a6172d6ab8684d0cdd72321e56a0f76650793df7ee9f5b64e5005486a77f4ac",
+        "url": ""
+      }
+    },
+    {
+      "id": "pipe-joint-leak",
+      "name": "Pipe Joint Leak",
+      "kind": "decal",
+      "category": "Stain",
+      "revision": 1,
+      "pack": {
+        "file": "packs/pipe-joint-leak.apack",
+        "bytes": 36599,
+        "sha256": "f716608ef6d6c6050bb779d4a884b17d18f8a44ea216d6f470ab5fa98c707d38",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/pipe-joint-leak.png",
+        "bytes": 7156,
+        "sha256": "a8f0509dac43a5005978e9165a2b279a087df119416324d64996e6458e8e9231",
+        "url": ""
+      }
+    },
+    {
+      "id": "rating-plate-blank",
+      "name": "Rating Plate Blank",
+      "kind": "decal",
+      "category": "Plate",
+      "revision": 1,
+      "pack": {
+        "file": "packs/rating-plate-blank.apack",
+        "bytes": 12107,
+        "sha256": "1e4fc3a891a83be81145cc612fed81dfa829555e20511a0fc28017add994d519",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/rating-plate-blank.png",
+        "bytes": 13116,
+        "sha256": "25793719e19006491080c2f532c89db580c55d79633131a714992f9df6a4394c",
+        "url": ""
+      }
+    },
+    {
+      "id": "rotating-blade-warning",
+      "name": "Rotating Blade Warning",
+      "kind": "decal",
+      "category": "Hazard",
+      "revision": 1,
+      "pack": {
+        "file": "packs/rotating-blade-warning.apack",
+        "bytes": 9231,
+        "sha256": "b02ff180e4f71f366b1ec59b2eb142ee5a98981714d7b2440fc473ac1f5143c3",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/rotating-blade-warning.png",
+        "bytes": 9051,
+        "sha256": "98b3946fa759614cc5f03ce663b6c34472ede39ab49b5c0f4c69bfaa028d972c",
+        "url": ""
+      }
+    },
+    {
+      "id": "shipping-label-blank",
+      "name": "Shipping Label Blank",
+      "kind": "decal",
+      "category": "Label",
+      "revision": 1,
+      "pack": {
+        "file": "packs/shipping-label-blank.apack",
+        "bytes": 3912,
+        "sha256": "89c31fbda39386d0fe540401bf67944c914d1f930ad6ea5c5ef50ec47ed05a9b",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/shipping-label-blank.png",
+        "bytes": 5462,
+        "sha256": "5040c7dae22a57c7c9a36f098a4a63dea87e316ca1d79205b8f1001565af126b",
+        "url": ""
+      }
+    },
+    {
+      "id": "slippery-floor-man",
+      "name": "Slippery Floor Man",
+      "kind": "decal",
+      "category": "Hazard",
+      "revision": 1,
+      "pack": {
+        "file": "packs/slippery-floor-man.apack",
+        "bytes": 9889,
+        "sha256": "0cb56885815f020f174d14022427922b6b86674a611466b7b532a401f23d2840",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/slippery-floor-man.png",
+        "bytes": 10320,
+        "sha256": "c4789faf5f6ec138a70ddf391f456d1a102c363d3c4731931d7272734f2993f3",
+        "url": ""
+      }
+    },
+    {
+      "id": "stop-line-bar",
+      "name": "Stop Line Bar",
+      "kind": "decal",
+      "category": "Road",
+      "revision": 1,
+      "pack": {
+        "file": "packs/stop-line-bar.apack",
+        "bytes": 1326,
+        "sha256": "20206360ac4628b988624635f236a3a5b3afd3a70ac70d7833fece413d044454",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/stop-line-bar.png",
+        "bytes": 1099,
+        "sha256": "b400456bbb508f963ccf9a05fff07c2d51da5fd499db0161d43a035eff84e89f",
+        "url": ""
+      }
+    },
+    {
+      "id": "straight-arrow-lane",
+      "name": "Straight Arrow Lane",
+      "kind": "decal",
+      "category": "Road",
+      "revision": 1,
+      "pack": {
+        "file": "packs/straight-arrow-lane.apack",
+        "bytes": 2847,
+        "sha256": "bc53c27aaebad375561b4b80f2f5c1cae8ad96291f530b7599eb83c5ec008b08",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/straight-arrow-lane.png",
+        "bytes": 3235,
+        "sha256": "cf64054e28021054faf83c8cf327f3125003ce24d1f5fc7a5d87eadf0bb0d2e4",
+        "url": ""
+      }
+    },
+    {
+      "id": "this-way-up-arrows",
+      "name": "This Way Up Arrows",
+      "kind": "decal",
+      "category": "Label",
+      "revision": 1,
+      "pack": {
+        "file": "packs/this-way-up-arrows.apack",
+        "bytes": 3477,
+        "sha256": "fa1c5f8fcdff20c2c3e7bd1a530f14515c9c011f4f790ddbe3650fe802088158",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/this-way-up-arrows.png",
+        "bytes": 4171,
+        "sha256": "bb7762e378ab13b885bfbfc21d6175b612878d0db4a2dea1702cdc99404391a8",
+        "url": ""
+      }
+    },
+    {
+      "id": "turn-arrow-left",
+      "name": "Turn Arrow Left",
+      "kind": "decal",
+      "category": "Road",
+      "revision": 1,
+      "pack": {
+        "file": "packs/turn-arrow-left.apack",
+        "bytes": 3362,
+        "sha256": "f797a2dc3dff01722664199cceadd5a95b6d9beacd669c98d2cf670b4551bcf1",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/turn-arrow-left.png",
+        "bytes": 3864,
+        "sha256": "43373875b858429fc1fbd5a94e4d27f9cc0ee2311dddad4bfcbf2b6a40125e6f",
+        "url": ""
+      }
+    },
+    {
+      "id": "warning-triangle-blank",
+      "name": "Warning Triangle Blank",
+      "kind": "decal",
+      "category": "Hazard",
+      "revision": 1,
+      "pack": {
+        "file": "packs/warning-triangle-blank.apack",
+        "bytes": 6700,
+        "sha256": "f37f83b660412e6d7b8dcdcad725a5210431b92d2b9daaf393a9cbee3555c865",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/warning-triangle-blank.png",
+        "bytes": 6588,
+        "sha256": "69cdc6acd326bd7f155f056be9a764f4e176c3ee6b16b605818785e77578d944",
         "url": ""
       }
     },
