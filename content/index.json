@@ -2,7 +2,7 @@
   "format": 1,
   "name": "APaint content library",
   "author": "Candle 3D",
-  "revision": 15,
+  "revision": 16,
   "license": "CC-BY-4.0",
   "items": [
     {
@@ -5666,6 +5666,1906 @@
         "file": "thumbs/wet-floor-plate-thai-style.png",
         "bytes": 11798,
         "sha256": "e3175c344d51196d88f1e98167fb3d79d18e43a1276719ec88d0b1deeb9f17fd",
+        "url": ""
+      }
+    },
+    {
+      "id": "hex-bolt-head",
+      "name": "Hex Bolt Head",
+      "kind": "stamp",
+      "category": "Fastener",
+      "revision": 1,
+      "pack": {
+        "file": "packs/hex-bolt-head.apack",
+        "bytes": 18014,
+        "sha256": "4b4bed9bf0df16a0c1c3d00782e47717dfafd4c8d6fe1204126ff41c3f59e203",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/hex-bolt-head.png",
+        "bytes": 4108,
+        "sha256": "6efa220b63c21d000d3bfb55762ed69515f285a2da3e25b83f6f317264b06a0a",
+        "url": ""
+      }
+    },
+    {
+      "id": "slotted-screw",
+      "name": "Slotted Screw",
+      "kind": "stamp",
+      "category": "Fastener",
+      "revision": 1,
+      "pack": {
+        "file": "packs/slotted-screw.apack",
+        "bytes": 28795,
+        "sha256": "cfea73751492c713f7e9403f46001e015f478a1474f1f89a3d073a68d7c1121f",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/slotted-screw.png",
+        "bytes": 5350,
+        "sha256": "0342d3ea84b9fa1b00443643f0dfa36ae470b9f54d8d80459f83efb875a334e0",
+        "url": ""
+      }
+    },
+    {
+      "id": "allen-cap-screw",
+      "name": "Allen Cap Screw",
+      "kind": "stamp",
+      "category": "Fastener",
+      "revision": 1,
+      "pack": {
+        "file": "packs/allen-cap-screw.apack",
+        "bytes": 29099,
+        "sha256": "26b40b828cc2e85a242199c8518c2295be077e4d909f42d31fd6f787c22a6c80",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/allen-cap-screw.png",
+        "bytes": 5187,
+        "sha256": "5fe744bb772d6b265ff39c0aededa57b6bc15d24a5e7f97782690b684d961fe8",
+        "url": ""
+      }
+    },
+    {
+      "id": "countersunk-screw",
+      "name": "Countersunk Screw",
+      "kind": "stamp",
+      "category": "Fastener",
+      "revision": 1,
+      "pack": {
+        "file": "packs/countersunk-screw.apack",
+        "bytes": 30998,
+        "sha256": "7ae887ef77bd524b280239b372a58bbe7d139403479789b20324bed04c33b0eb",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/countersunk-screw.png",
+        "bytes": 5935,
+        "sha256": "1d33375c0d9465aeb773dd35a2486eb456f2162189a470461aba5073c73f853f",
+        "url": ""
+      }
+    },
+    {
+      "id": "carriage-bolt",
+      "name": "Carriage Bolt",
+      "kind": "stamp",
+      "category": "Fastener",
+      "revision": 1,
+      "pack": {
+        "file": "packs/carriage-bolt.apack",
+        "bytes": 21301,
+        "sha256": "dfc8fd7a58337fe25f898f738c01e7a821de96a8e94ade6cf63e344e758118ef",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/carriage-bolt.png",
+        "bytes": 3689,
+        "sha256": "64c34af2cf5308d98480d89a574707a89bca707b45fa4b5b19c39b6c2a649374",
+        "url": ""
+      }
+    },
+    {
+      "id": "wing-nut",
+      "name": "Wing Nut",
+      "kind": "stamp",
+      "category": "Fastener",
+      "revision": 1,
+      "pack": {
+        "file": "packs/wing-nut.apack",
+        "bytes": 14254,
+        "sha256": "2d4cfdea2cc97d44a0ac816589f658dc9570cb33f6e88f84dac317e889518d82",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/wing-nut.png",
+        "bytes": 3406,
+        "sha256": "6b852ac6c850e63d57c6048a8be4d76b32d96e6b9298eaacd6691e6337743a79",
+        "url": ""
+      }
+    },
+    {
+      "id": "hex-nut-and-washer",
+      "name": "Hex Nut and Washer",
+      "kind": "stamp",
+      "category": "Fastener",
+      "revision": 1,
+      "pack": {
+        "file": "packs/hex-nut-and-washer.apack",
+        "bytes": 19185,
+        "sha256": "3a5772a664971d2e7b37a57133db8de78809acf35eb3b336d6e7da6350b9cb2b",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/hex-nut-and-washer.png",
+        "bytes": 4287,
+        "sha256": "568a6a78f5a29f7ee3dc23d40b03016ac4ebfd3ba8f8313e4de114ce6608a004",
+        "url": ""
+      }
+    },
+    {
+      "id": "pozidriv-screw",
+      "name": "Pozidriv Screw",
+      "kind": "stamp",
+      "category": "Fastener",
+      "revision": 1,
+      "pack": {
+        "file": "packs/pozidriv-screw.apack",
+        "bytes": 27505,
+        "sha256": "6db943cd3aed87cce80a4f257d0407bbc0ffa22aacc2e27ce46c4e7bf42ffefc",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/pozidriv-screw.png",
+        "bytes": 5174,
+        "sha256": "8834984c868f7eac79ac5de3064400e310578344cdb244b27e833c7e05fcad48",
+        "url": ""
+      }
+    },
+    {
+      "id": "security-pin-screw",
+      "name": "Security Pin Screw",
+      "kind": "stamp",
+      "category": "Fastener",
+      "revision": 1,
+      "pack": {
+        "file": "packs/security-pin-screw.apack",
+        "bytes": 11526,
+        "sha256": "a8005d032c55bf5407025b73dfda3d3a9434443be95cb8b71192964f4e544e34",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/security-pin-screw.png",
+        "bytes": 2576,
+        "sha256": "0b790f5684c6e1f6b28d7db95b89ee1f2e00993c2221b2f14c3fea5b9f98aa22",
+        "url": ""
+      }
+    },
+    {
+      "id": "thumb-screw",
+      "name": "Thumb Screw",
+      "kind": "stamp",
+      "category": "Fastener",
+      "revision": 1,
+      "pack": {
+        "file": "packs/thumb-screw.apack",
+        "bytes": 28746,
+        "sha256": "a7cb9e32daa19bbd03af28a74b7522c1502b0a80e13092c0a4499de5269fb101",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/thumb-screw.png",
+        "bytes": 5029,
+        "sha256": "16f8540d2dec35a1700efb6df10485ff8947131c844338ed88c36df9f40f3e0e",
+        "url": ""
+      }
+    },
+    {
+      "id": "lock-washer-split",
+      "name": "Lock Washer Split",
+      "kind": "stamp",
+      "category": "Fastener",
+      "revision": 1,
+      "pack": {
+        "file": "packs/lock-washer-split.apack",
+        "bytes": 12092,
+        "sha256": "164ffe10e564afb5795810f035f76341b40460d7095a4278bde0a586c6f9aa00",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/lock-washer-split.png",
+        "bytes": 2902,
+        "sha256": "2c3aa8cdaf7244dc18ab6105ea3485986bff765575de25f84245ae3d1676083f",
+        "url": ""
+      }
+    },
+    {
+      "id": "cotter-pin",
+      "name": "Cotter Pin",
+      "kind": "stamp",
+      "category": "Fastener",
+      "revision": 1,
+      "pack": {
+        "file": "packs/cotter-pin.apack",
+        "bytes": 16148,
+        "sha256": "b70ad4b5ab4258ab30a797b4a304d849ad2faab5908992065071a7a3105a5315",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/cotter-pin.png",
+        "bytes": 3707,
+        "sha256": "94bf1d5b712aa2757d894d7f4e7a4a50e32b0f1850fc0acfe663273810531d9f",
+        "url": ""
+      }
+    },
+    {
+      "id": "eye-bolt",
+      "name": "Eye Bolt",
+      "kind": "stamp",
+      "category": "Fastener",
+      "revision": 1,
+      "pack": {
+        "file": "packs/eye-bolt.apack",
+        "bytes": 8660,
+        "sha256": "219076ceb169ed99f5bc07df624099ec2ab26f10959f22e7c7f9e7a64c3e6a00",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/eye-bolt.png",
+        "bytes": 2478,
+        "sha256": "57b456b7afd83ae8dc0c3973f5f24d0099bb07d6a1e010884eae878652e2a0cd",
+        "url": ""
+      }
+    },
+    {
+      "id": "stripped-screw-head",
+      "name": "Stripped Screw Head",
+      "kind": "stamp",
+      "category": "Fastener",
+      "revision": 1,
+      "pack": {
+        "file": "packs/stripped-screw-head.apack",
+        "bytes": 31704,
+        "sha256": "9e3c88f1e93ea99925b906049fe3fac43d8e76a8d8a582a8340667b7cdbe9920",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/stripped-screw-head.png",
+        "bytes": 5550,
+        "sha256": "11e39307993f54e0717aac6832e0de5ea057b4fda04ef45fdc8c5298306006a5",
+        "url": ""
+      }
+    },
+    {
+      "id": "panel-line-straight",
+      "name": "Panel Line Straight",
+      "kind": "stamp",
+      "category": "Panel",
+      "revision": 1,
+      "pack": {
+        "file": "packs/panel-line-straight.apack",
+        "bytes": 2954,
+        "sha256": "f3e2427de05f0c6f7efc0f338a15689c06d49f85287d3c5282d1edb582b6a7b8",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/panel-line-straight.png",
+        "bytes": 644,
+        "sha256": "8fbc848ad9b321c42a7e4474f6240bce64f3e03e389a6c3a29aaa2850bde4cc1",
+        "url": ""
+      }
+    },
+    {
+      "id": "panel-line-corner",
+      "name": "Panel Line Corner",
+      "kind": "stamp",
+      "category": "Panel",
+      "revision": 1,
+      "pack": {
+        "file": "packs/panel-line-corner.apack",
+        "bytes": 3710,
+        "sha256": "fc9ff27bb76533e6000ad3687728540beeb2cecbc137e6c40736e07e2ef94796",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/panel-line-corner.png",
+        "bytes": 809,
+        "sha256": "777a781d01f27e4fb117b178780b8733d9ba505e0f3b5cc9f84b1bd399124604",
+        "url": ""
+      }
+    },
+    {
+      "id": "panel-line-stepped",
+      "name": "Panel Line Stepped",
+      "kind": "stamp",
+      "category": "Panel",
+      "revision": 1,
+      "pack": {
+        "file": "packs/panel-line-stepped.apack",
+        "bytes": 3852,
+        "sha256": "5db727110b22940c6d60ec508cb6d87c5af0be80bfa76302d682e0a0cb5e29e7",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/panel-line-stepped.png",
+        "bytes": 838,
+        "sha256": "0e7906eef5a0e8d5d176afcc0137b37e9c95a2cddc49678251a9afdf3a98b27e",
+        "url": ""
+      }
+    },
+    {
+      "id": "panel-seam-double",
+      "name": "Panel Seam Double",
+      "kind": "stamp",
+      "category": "Panel",
+      "revision": 1,
+      "pack": {
+        "file": "packs/panel-seam-double.apack",
+        "bytes": 3523,
+        "sha256": "ba5856baf01918fa06d6918416c5fd29b09264c573d8ccc5281e46bd0f5b89a0",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/panel-seam-double.png",
+        "bytes": 750,
+        "sha256": "5490bac1261cbcdb4c4ba27063c0fff13dcb6681442611353395c315aee24fb4",
+        "url": ""
+      }
+    },
+    {
+      "id": "panel-cut-rounded",
+      "name": "Panel Cut Rounded",
+      "kind": "stamp",
+      "category": "Panel",
+      "revision": 1,
+      "pack": {
+        "file": "packs/panel-cut-rounded.apack",
+        "bytes": 8712,
+        "sha256": "7bde215685d119b853c575ddf7c11466af8594246bcd9bb1f4a3cd7d970f3960",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/panel-cut-rounded.png",
+        "bytes": 1791,
+        "sha256": "9f1d6f86c844dda07bb7292a10eaff581a590ecf05819657af340beb1b524aa3",
+        "url": ""
+      }
+    },
+    {
+      "id": "panel-access-hatch",
+      "name": "Panel Access Hatch",
+      "kind": "stamp",
+      "category": "Panel",
+      "revision": 1,
+      "pack": {
+        "file": "packs/panel-access-hatch.apack",
+        "bytes": 4532,
+        "sha256": "4790f75d9dc8398ae2339c1244cfbed03ea72a84fad1fe5595d2f513051cb69b",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/panel-access-hatch.png",
+        "bytes": 1173,
+        "sha256": "ff39c7207c087ade1a5fe1b4fbdfc718804f0822ffed6fe7540289e2b8b437c2",
+        "url": ""
+      }
+    },
+    {
+      "id": "panel-hatch-round",
+      "name": "Panel Hatch Round",
+      "kind": "stamp",
+      "category": "Panel",
+      "revision": 1,
+      "pack": {
+        "file": "packs/panel-hatch-round.apack",
+        "bytes": 21818,
+        "sha256": "592f35b4265fcbaada29abe9d6165e1e75ebae086584916408af6c16a9ac755d",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/panel-hatch-round.png",
+        "bytes": 4501,
+        "sha256": "f1e0df9c1774e4c73f85145bf228d23f61df52efbe2f9db4a46428801ee3c7c3",
+        "url": ""
+      }
+    },
+    {
+      "id": "panel-grid-four",
+      "name": "Panel Grid Four",
+      "kind": "stamp",
+      "category": "Panel",
+      "revision": 1,
+      "pack": {
+        "file": "packs/panel-grid-four.apack",
+        "bytes": 5661,
+        "sha256": "cc43d2199b8fb8ddc4e9fb8eac15c4c073910fcec935c9593f478743c718b5a7",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/panel-grid-four.png",
+        "bytes": 1447,
+        "sha256": "28a3c4bc90704b35cf75efddc7b3b6c01f7448132a61f7185fbfe0a8b1134fb5",
+        "url": ""
+      }
+    },
+    {
+      "id": "panel-edge-chamfer-band",
+      "name": "Panel Edge Chamfer Band",
+      "kind": "stamp",
+      "category": "Panel",
+      "revision": 1,
+      "pack": {
+        "file": "packs/panel-edge-chamfer-band.apack",
+        "bytes": 6055,
+        "sha256": "28762e85fb880dfcb92979e87712119de430f4616f64300366178bd8257bb5fb",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/panel-edge-chamfer-band.png",
+        "bytes": 1339,
+        "sha256": "5a570afb1fafe7ea6d160f0ac404ee2e7c7de48acb22045b1a70652ea06944e1",
+        "url": ""
+      }
+    },
+    {
+      "id": "panel-inset-rect",
+      "name": "Panel Inset Rect",
+      "kind": "stamp",
+      "category": "Panel",
+      "revision": 1,
+      "pack": {
+        "file": "packs/panel-inset-rect.apack",
+        "bytes": 2177,
+        "sha256": "c20ab15c0012a7955f8bb3d14e7445b9222b414027c2dd3fa5f3ef27dd6ea275",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/panel-inset-rect.png",
+        "bytes": 684,
+        "sha256": "317d3b9b7c9973b31a7c4a0b52ede233342f0f090897693729003028e389df5d",
+        "url": ""
+      }
+    },
+    {
+      "id": "panel-fuel-cap-ring",
+      "name": "Panel Fuel Cap Ring",
+      "kind": "stamp",
+      "category": "Panel",
+      "revision": 1,
+      "pack": {
+        "file": "packs/panel-fuel-cap-ring.apack",
+        "bytes": 23299,
+        "sha256": "bbe9bc4d659ba827e688f66cb3a7b25a0465410691a4fe53ad8c8d15bf6ac6fa",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/panel-fuel-cap-ring.png",
+        "bytes": 5251,
+        "sha256": "61133511278e16cc260bcbcf1244faaf50e1bad88ad03be9062f9d849e7992d6",
+        "url": ""
+      }
+    },
+    {
+      "id": "panel-zip-seam",
+      "name": "Panel Zip Seam",
+      "kind": "stamp",
+      "category": "Panel",
+      "revision": 1,
+      "pack": {
+        "file": "packs/panel-zip-seam.apack",
+        "bytes": 3647,
+        "sha256": "2b3f30ed3a9fc899b5b528085681f6865c9e5b6f314ab20f3005e9de5e547140",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/panel-zip-seam.png",
+        "bytes": 1366,
+        "sha256": "085303b2fd9de5624cb713727960c222d5551ef61ac449a30aa39984d882a04e",
+        "url": ""
+      }
+    },
+    {
+      "id": "panel-line-scribed-wavy",
+      "name": "Panel Line Scribed Wavy",
+      "kind": "stamp",
+      "category": "Panel",
+      "revision": 1,
+      "pack": {
+        "file": "packs/panel-line-scribed-wavy.apack",
+        "bytes": 8043,
+        "sha256": "2281b0757784143498658af2b095d4fadfe4769a013d7af08ec4066f81c16043",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/panel-line-scribed-wavy.png",
+        "bytes": 1431,
+        "sha256": "28953ff5a84543e7ef54ac4d16828a9e93ab911edb4592b30c628eecaea002a8",
+        "url": ""
+      }
+    },
+    {
+      "id": "panel-weld-line-grind",
+      "name": "Panel Weld Line Grind",
+      "kind": "stamp",
+      "category": "Panel",
+      "revision": 1,
+      "pack": {
+        "file": "packs/panel-weld-line-grind.apack",
+        "bytes": 6988,
+        "sha256": "864cd6317ad32543497dfeecd543e3d6467981ce7de988ea815520da4b8001b5",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/panel-weld-line-grind.png",
+        "bytes": 1702,
+        "sha256": "3b290607d31a9cbd14bd5bded74e012f708a0a9090c8e96ee04f0a1a51f8e238",
+        "url": ""
+      }
+    },
+    {
+      "id": "fold-crease-long",
+      "name": "Fold Crease Long",
+      "kind": "stamp",
+      "category": "Fabric",
+      "revision": 1,
+      "pack": {
+        "file": "packs/fold-crease-long.apack",
+        "bytes": 12774,
+        "sha256": "7a5b9c38d7c81f36dd0b2531fdecba3afc2491a41891dcc12f7ee00606debc82",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/fold-crease-long.png",
+        "bytes": 2177,
+        "sha256": "22db4c792906fd4d3056db8e8745a4abe47fddd7173a39213a6056ef64dfb205",
+        "url": ""
+      }
+    },
+    {
+      "id": "crease-cluster-elbow",
+      "name": "Crease Cluster Elbow",
+      "kind": "stamp",
+      "category": "Fabric",
+      "revision": 1,
+      "pack": {
+        "file": "packs/crease-cluster-elbow.apack",
+        "bytes": 28546,
+        "sha256": "fcc04df1189a6d99c1fcc5ece789a0e6cc4660318757b13425d40b1c5f792eee",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/crease-cluster-elbow.png",
+        "bytes": 4233,
+        "sha256": "7da0261d9990cd667110420d8f08b2a2a4ffaaf77da3865acf00a05e70a342ae",
+        "url": ""
+      }
+    },
+    {
+      "id": "wrinkle-belt-gather",
+      "name": "Wrinkle Belt Gather",
+      "kind": "stamp",
+      "category": "Fabric",
+      "revision": 1,
+      "pack": {
+        "file": "packs/wrinkle-belt-gather.apack",
+        "bytes": 38187,
+        "sha256": "92577eaecb0da2b745e2d2e9bb6896f1c2067454b56b78c626e25327e57c4189",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/wrinkle-belt-gather.png",
+        "bytes": 5919,
+        "sha256": "bbcf3e90d3ecc01eb7c875231542c3c38ceca86a137debf44c15a830810fa2dc",
+        "url": ""
+      }
+    },
+    {
+      "id": "sleeve-stack-folds",
+      "name": "Sleeve Stack Folds",
+      "kind": "stamp",
+      "category": "Fabric",
+      "revision": 1,
+      "pack": {
+        "file": "packs/sleeve-stack-folds.apack",
+        "bytes": 17505,
+        "sha256": "5c97c70f7bd2109f9e65233055159700b0531555869d1a0b1a75e0c74e250e4c",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/sleeve-stack-folds.png",
+        "bytes": 3793,
+        "sha256": "94d9abf95adeb77d43268b38bd07693bb448942b9f0241ccddec6afd94ca0892",
+        "url": ""
+      }
+    },
+    {
+      "id": "pull-lines-diagonal",
+      "name": "Pull Lines Diagonal",
+      "kind": "stamp",
+      "category": "Fabric",
+      "revision": 1,
+      "pack": {
+        "file": "packs/pull-lines-diagonal.apack",
+        "bytes": 44460,
+        "sha256": "d465c3f8a12c20dea1fc90da2dca1357ea5d4a97577d8fb932603b28da75484a",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/pull-lines-diagonal.png",
+        "bytes": 6361,
+        "sha256": "0b369b69846ddb3cb71cb33fc87ae67a9ef8e6154d51411ef299389b12cdfbcc",
+        "url": ""
+      }
+    },
+    {
+      "id": "drape-swag",
+      "name": "Drape Swag",
+      "kind": "stamp",
+      "category": "Fabric",
+      "revision": 1,
+      "pack": {
+        "file": "packs/drape-swag.apack",
+        "bytes": 18454,
+        "sha256": "0756ff4ee7d49635ca63018d11ffa6cbd2874c05207984f4bd41079e646992cd",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/drape-swag.png",
+        "bytes": 3291,
+        "sha256": "0ccb434eef4e9eff6c2782857b40d37682a21ec79a07ec4edbaab3aeccacc344",
+        "url": ""
+      }
+    },
+    {
+      "id": "pleat-row",
+      "name": "Pleat Row",
+      "kind": "stamp",
+      "category": "Fabric",
+      "revision": 1,
+      "pack": {
+        "file": "packs/pleat-row.apack",
+        "bytes": 2254,
+        "sha256": "f47e3ff85944fedee70dfbe71fc3c2f5be27558687b22517ef3aea6762063388",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/pleat-row.png",
+        "bytes": 1245,
+        "sha256": "4c7889cbab5d6953aaa0158c46ac7c7bc136a14af516d10b78c984305bf03e91",
+        "url": ""
+      }
+    },
+    {
+      "id": "stitch-straight",
+      "name": "Stitch Straight",
+      "kind": "stamp",
+      "category": "Fabric",
+      "revision": 1,
+      "pack": {
+        "file": "packs/stitch-straight.apack",
+        "bytes": 2838,
+        "sha256": "76538ff081a1286f66c8ad752c83ace79a4bbd9130d92c5a5026adbbe7131c85",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/stitch-straight.png",
+        "bytes": 916,
+        "sha256": "ca8f8292a3d60b09bd1b6c14ccb3ee3721ee846d562f7752e8b4bcb1c74a6387",
+        "url": ""
+      }
+    },
+    {
+      "id": "stitch-zigzag",
+      "name": "Stitch Zigzag",
+      "kind": "stamp",
+      "category": "Fabric",
+      "revision": 1,
+      "pack": {
+        "file": "packs/stitch-zigzag.apack",
+        "bytes": 8493,
+        "sha256": "95f264b71bd1b11ce0ea3f2be6fcfcee7e8eec275603e1cc369722fffde31c72",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/stitch-zigzag.png",
+        "bytes": 2231,
+        "sha256": "7d48febbf2c7179858320b26f54dfcf75b82f1e6e66113ca0b7597fa56584ffd",
+        "url": ""
+      }
+    },
+    {
+      "id": "stitch-cross",
+      "name": "Stitch Cross",
+      "kind": "stamp",
+      "category": "Fabric",
+      "revision": 1,
+      "pack": {
+        "file": "packs/stitch-cross.apack",
+        "bytes": 10190,
+        "sha256": "873db6dedd9745f733ef28e555e20e393cf7b8f2b1e84f2089f4d6b0ed57f1a4",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/stitch-cross.png",
+        "bytes": 2489,
+        "sha256": "ec7c7be50349d09e39f6901f2c3a691c2e4431eeda377c302d812c0f65524ce3",
+        "url": ""
+      }
+    },
+    {
+      "id": "seam-welt-raised",
+      "name": "Seam Welt Raised",
+      "kind": "stamp",
+      "category": "Fabric",
+      "revision": 1,
+      "pack": {
+        "file": "packs/seam-welt-raised.apack",
+        "bytes": 3953,
+        "sha256": "509ad0424428350fcb72d26fd1ca3c8d66f2aa364c3ca842f3ef4f7b9ce7873a",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/seam-welt-raised.png",
+        "bytes": 1567,
+        "sha256": "8ed2b69ccac58a906cbbc51dd21a8cdd570e94e3c77c479b4ae0f2e33611034e",
+        "url": ""
+      }
+    },
+    {
+      "id": "button-and-threads",
+      "name": "Button and Threads",
+      "kind": "stamp",
+      "category": "Fabric",
+      "revision": 1,
+      "pack": {
+        "file": "packs/button-and-threads.apack",
+        "bytes": 15920,
+        "sha256": "96032ab9d04f03478bb1b87db03e97f27918bc4254b23714b39ee3397070df49",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/button-and-threads.png",
+        "bytes": 3572,
+        "sha256": "5b32c3ab7b0c51de646ecbe8455861c1366251d8d14292ba46e05bfe6c676ebb",
+        "url": ""
+      }
+    },
+    {
+      "id": "patch-stitched-square",
+      "name": "Patch Stitched Square",
+      "kind": "stamp",
+      "category": "Fabric",
+      "revision": 1,
+      "pack": {
+        "file": "packs/patch-stitched-square.apack",
+        "bytes": 5970,
+        "sha256": "5edd9f9221df69f438384e735badb721db62b1b4e09663bc76aaa3225f43f03f",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/patch-stitched-square.png",
+        "bytes": 2109,
+        "sha256": "478f4c95d3f1e3c02178a69fe379f48b211663fadb29d1e8496a533a46998710",
+        "url": ""
+      }
+    },
+    {
+      "id": "frayed-edge",
+      "name": "Frayed Edge",
+      "kind": "stamp",
+      "category": "Fabric",
+      "revision": 1,
+      "pack": {
+        "file": "packs/frayed-edge.apack",
+        "bytes": 25614,
+        "sha256": "903a4f9eb638454a56ab97881c89d9aed37ed38f701c03e23cb215f7a2ca8ec8",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/frayed-edge.png",
+        "bytes": 3796,
+        "sha256": "895da14977054a200303fcf98e6db30d742aa6b4cb20caa816d5ad72b7c8202c",
+        "url": ""
+      }
+    },
+    {
+      "id": "louvre-vent-straight",
+      "name": "Louvre Vent Straight",
+      "kind": "stamp",
+      "category": "Vent",
+      "revision": 1,
+      "pack": {
+        "file": "packs/louvre-vent-straight.apack",
+        "bytes": 6048,
+        "sha256": "72b00559f87a3bee81aa3d3d2eda3cac0b536bd69a7b388f3db268e51b6f6497",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/louvre-vent-straight.png",
+        "bytes": 2465,
+        "sha256": "26f4f16f2681d49774522ae15bd3d3fb98da5493b1a156a32b9bcb226b4eb0ed",
+        "url": ""
+      }
+    },
+    {
+      "id": "louvre-vent-round",
+      "name": "Louvre Vent Round",
+      "kind": "stamp",
+      "category": "Vent",
+      "revision": 1,
+      "pack": {
+        "file": "packs/louvre-vent-round.apack",
+        "bytes": 13700,
+        "sha256": "7db6e541cd4228545d8c83c7c799ee82d747c6152bf50df408cac2f763157a43",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/louvre-vent-round.png",
+        "bytes": 4070,
+        "sha256": "12ce43c1621a24735d5d9d4bd3e161997089c74875e2436a4a792a09807b375d",
+        "url": ""
+      }
+    },
+    {
+      "id": "grille-slots-long",
+      "name": "Grille Slots Long",
+      "kind": "stamp",
+      "category": "Vent",
+      "revision": 1,
+      "pack": {
+        "file": "packs/grille-slots-long.apack",
+        "bytes": 4438,
+        "sha256": "f5b52ee2d41daafecea309a44d59bdd5e4ab9b5bbbd7b28a573b750f94486382",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/grille-slots-long.png",
+        "bytes": 1161,
+        "sha256": "05abec10921c6889bada64a9b08ed8bfbcf45a34585eb444ef8e13dd4bb3efe3",
+        "url": ""
+      }
+    },
+    {
+      "id": "mesh-grille-square",
+      "name": "Mesh Grille Square",
+      "kind": "stamp",
+      "category": "Vent",
+      "revision": 1,
+      "pack": {
+        "file": "packs/mesh-grille-square.apack",
+        "bytes": 7255,
+        "sha256": "dedb00c6bade7352f592f8d0d58740a4a618a4f8bc58070f4e438b1b5e7d564f",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/mesh-grille-square.png",
+        "bytes": 3475,
+        "sha256": "87e38b6a4dc4e1ee72a4bdea93c24e76112f9a6d8b314566f89271b08190383e",
+        "url": ""
+      }
+    },
+    {
+      "id": "hex-grille-panel",
+      "name": "Hex Grille Panel",
+      "kind": "stamp",
+      "category": "Vent",
+      "revision": 1,
+      "pack": {
+        "file": "packs/hex-grille-panel.apack",
+        "bytes": 16034,
+        "sha256": "c0a984592d9fadecdf1c4b36d8132273a21e0842a8c10737c2870c760649ad6e",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/hex-grille-panel.png",
+        "bytes": 6648,
+        "sha256": "39f489288276536f18ed008f963195f0e1faf2fc6775f61cf6492d91b5542a6c",
+        "url": ""
+      }
+    },
+    {
+      "id": "circular-fan-guard",
+      "name": "Circular Fan Guard",
+      "kind": "stamp",
+      "category": "Vent",
+      "revision": 1,
+      "pack": {
+        "file": "packs/circular-fan-guard.apack",
+        "bytes": 28154,
+        "sha256": "7771282e0cdf8b11ca7aedcf6de66e0d1908b86bb6e8b686d433b57d4d54ce86",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/circular-fan-guard.png",
+        "bytes": 6365,
+        "sha256": "20f3cfaf83796c5858b572ff1edae5d8b8fdc845573c454a270f71b951048576",
+        "url": ""
+      }
+    },
+    {
+      "id": "radiator-fins",
+      "name": "Radiator Fins",
+      "kind": "stamp",
+      "category": "Vent",
+      "revision": 1,
+      "pack": {
+        "file": "packs/radiator-fins.apack",
+        "bytes": 2475,
+        "sha256": "ae4906279270a524f3a43e75858454dbea693790f2e50e4f35d6f79d6fe3c496",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/radiator-fins.png",
+        "bytes": 1178,
+        "sha256": "d95d891cf26cd4722a088813d745dcf3a0a5e70ce62f7cea5937988f8ed2bd90",
+        "url": ""
+      }
+    },
+    {
+      "id": "exhaust-slot-row",
+      "name": "Exhaust Slot Row",
+      "kind": "stamp",
+      "category": "Vent",
+      "revision": 1,
+      "pack": {
+        "file": "packs/exhaust-slot-row.apack",
+        "bytes": 4619,
+        "sha256": "2acb5bdd1380a44691336da2d4c12a7998a21f71d29a496901cac3c6ce61becd",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/exhaust-slot-row.png",
+        "bytes": 1538,
+        "sha256": "957b2cb75dd6b4466269349b277fdb6132dbc01b08184528c81d471c2d270370",
+        "url": ""
+      }
+    },
+    {
+      "id": "air-intake-scoop",
+      "name": "Air Intake Scoop",
+      "kind": "stamp",
+      "category": "Vent",
+      "revision": 1,
+      "pack": {
+        "file": "packs/air-intake-scoop.apack",
+        "bytes": 9680,
+        "sha256": "e4e86e8287a9a316ecc620ef11536ec5535262a076f31b2d23a21247e2b8c922",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/air-intake-scoop.png",
+        "bytes": 2529,
+        "sha256": "4d4507bff9cc7681c277e2f35bd0dee939b0cea0a4f5f835521cd8624e43c629",
+        "url": ""
+      }
+    },
+    {
+      "id": "cooling-holes-round-grid",
+      "name": "Cooling Holes Round Grid",
+      "kind": "stamp",
+      "category": "Vent",
+      "revision": 1,
+      "pack": {
+        "file": "packs/cooling-holes-round-grid.apack",
+        "bytes": 6697,
+        "sha256": "aded53fc5812b3bded87e457e6b27d9a6863dc684ff91caa1716f1d865a92ed7",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/cooling-holes-round-grid.png",
+        "bytes": 6942,
+        "sha256": "61c26fad22995a324c85c13717fad16df4ff812e62d3cfe84fbe6cd6504b0d2e",
+        "url": ""
+      }
+    },
+    {
+      "id": "heat-sink-spikes",
+      "name": "Heat Sink Spikes",
+      "kind": "stamp",
+      "category": "Vent",
+      "revision": 1,
+      "pack": {
+        "file": "packs/heat-sink-spikes.apack",
+        "bytes": 7511,
+        "sha256": "eecad7d737a6026ca26cf411fa87222c75b2a3e690deab356bed38891e9b12fe",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/heat-sink-spikes.png",
+        "bytes": 5058,
+        "sha256": "ba82d9b947b102660f9d2cfa15d1eac01ac47445f4d558320b4f686265d5436e",
+        "url": ""
+      }
+    },
+    {
+      "id": "drain-grate",
+      "name": "Drain Grate",
+      "kind": "stamp",
+      "category": "Vent",
+      "revision": 1,
+      "pack": {
+        "file": "packs/drain-grate.apack",
+        "bytes": 3924,
+        "sha256": "0660e0f4e8ff49159f84f1f2549d51ca6f30601937dca7af531d33c50f7965b8",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/drain-grate.png",
+        "bytes": 1281,
+        "sha256": "196797345f42faa28ad97ef8fda64817d35654ac913b6b37c96eb1d23516d668",
+        "url": ""
+      }
+    },
+    {
+      "id": "dome-rivet-pair",
+      "name": "Dome Rivet Pair",
+      "kind": "stamp",
+      "category": "Rivet",
+      "revision": 1,
+      "pack": {
+        "file": "packs/dome-rivet-pair.apack",
+        "bytes": 20277,
+        "sha256": "2d3aa0ca3cb96dfa43566033875cd77ce387fcad4ffe6f13456cdfbcabf159d5",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/dome-rivet-pair.png",
+        "bytes": 3649,
+        "sha256": "9374cd9b2193dfb8a646e3e8172b54067f4ecaa7cb0b012c003a74d138d055cc",
+        "url": ""
+      }
+    },
+    {
+      "id": "rivet-cluster-hex",
+      "name": "Rivet Cluster Hex",
+      "kind": "stamp",
+      "category": "Rivet",
+      "revision": 1,
+      "pack": {
+        "file": "packs/rivet-cluster-hex.apack",
+        "bytes": 35769,
+        "sha256": "35e82fc2a9677a76ff91a21d53909558184b6c2acbc7035e575826e30cf17140",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/rivet-cluster-hex.png",
+        "bytes": 5522,
+        "sha256": "ea0b84a99fa62deab2398fb0f0f423222d5ec2ac5adef84c7b3f79d40f020933",
+        "url": ""
+      }
+    },
+    {
+      "id": "flat-head-rivet-row-dense",
+      "name": "Flat Head Rivet Row Dense",
+      "kind": "stamp",
+      "category": "Rivet",
+      "revision": 1,
+      "pack": {
+        "file": "packs/flat-head-rivet-row-dense.apack",
+        "bytes": 8059,
+        "sha256": "d1cd1bbb0d798d163c2f7b7dde84ec9f298c872a1e6573aecfc524a73ff9d62a",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/flat-head-rivet-row-dense.png",
+        "bytes": 1800,
+        "sha256": "606d67e4c8927818d406dd95202396f076bd92b58732b20548664fd156012726",
+        "url": ""
+      }
+    },
+    {
+      "id": "pop-rivet",
+      "name": "Pop Rivet",
+      "kind": "stamp",
+      "category": "Rivet",
+      "revision": 1,
+      "pack": {
+        "file": "packs/pop-rivet.apack",
+        "bytes": 22442,
+        "sha256": "c2d5151c7ed24f74402682040f505431da763f09647eb77ae14cf637334aa3a8",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/pop-rivet.png",
+        "bytes": 3933,
+        "sha256": "df213694f867405f6ad3436870d93966edd70886617cabe2dbcde54f243c711c",
+        "url": ""
+      }
+    },
+    {
+      "id": "battleship-rivet-line",
+      "name": "Battleship Rivet Line",
+      "kind": "stamp",
+      "category": "Rivet",
+      "revision": 1,
+      "pack": {
+        "file": "packs/battleship-rivet-line.apack",
+        "bytes": 18429,
+        "sha256": "2f75b96d2a0d3cfda0bbf47ddf3468fe135f84179ce783521dc5fd85f9911a7a",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/battleship-rivet-line.png",
+        "bytes": 3181,
+        "sha256": "b74ba6eaf9222ebb7a52fbc945b54136bddd1f721d658ed9bb0bb100053a97b0",
+        "url": ""
+      }
+    },
+    {
+      "id": "stud-spike-round",
+      "name": "Stud Spike Round",
+      "kind": "stamp",
+      "category": "Rivet",
+      "revision": 1,
+      "pack": {
+        "file": "packs/stud-spike-round.apack",
+        "bytes": 15784,
+        "sha256": "b99d33bdf161b3b02b27f3f8ac056d696ba6102175f13514d409c2f08cebc0f2",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/stud-spike-round.png",
+        "bytes": 2533,
+        "sha256": "cf04621444b4020bbf5a613318daf391c265ca238d7065cde01ff753ccd6a59b",
+        "url": ""
+      }
+    },
+    {
+      "id": "pyramid-stud-grid",
+      "name": "Pyramid Stud Grid",
+      "kind": "stamp",
+      "category": "Rivet",
+      "revision": 1,
+      "pack": {
+        "file": "packs/pyramid-stud-grid.apack",
+        "bytes": 8480,
+        "sha256": "f9258e1e3a02efd7472696553d953c589ef2b9d8ecd3c8927a22d7c761661a6f",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/pyramid-stud-grid.png",
+        "bytes": 4691,
+        "sha256": "db87563975a8f62c9f3012d42758bd5f7534a74783eb25889fdbe36d4683e063",
+        "url": ""
+      }
+    },
+    {
+      "id": "rivet-bad-crush",
+      "name": "Rivet Bad Crush",
+      "kind": "stamp",
+      "category": "Rivet",
+      "revision": 1,
+      "pack": {
+        "file": "packs/rivet-bad-crush.apack",
+        "bytes": 17361,
+        "sha256": "03698ae599ebf499f9d07bf7d3109cc223acaf0d78a1c240278e3c8ba760aaaa",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/rivet-bad-crush.png",
+        "bytes": 2685,
+        "sha256": "95cfc44707b2bab385d73ff351221ced9dcb022e64d2e1739aa271200297ef10",
+        "url": ""
+      }
+    },
+    {
+      "id": "scroll-border-strip",
+      "name": "Scroll Border Strip",
+      "kind": "stamp",
+      "category": "Ornament",
+      "revision": 1,
+      "pack": {
+        "file": "packs/scroll-border-strip.apack",
+        "bytes": 17864,
+        "sha256": "b6797f64321df46bf7a4fb93b85d471adadbf7e9b43b5094c0655d8539e19e42",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/scroll-border-strip.png",
+        "bytes": 4194,
+        "sha256": "80c2f1de577107925e7516aec15e7c09cd210d648126eec10763bbe094ca2612",
+        "url": ""
+      }
+    },
+    {
+      "id": "greek-key-band",
+      "name": "Greek Key Band",
+      "kind": "stamp",
+      "category": "Ornament",
+      "revision": 1,
+      "pack": {
+        "file": "packs/greek-key-band.apack",
+        "bytes": 4623,
+        "sha256": "03658812774e2331e62f6844a677e2839a246ba56889f7713f6c1e738273798d",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/greek-key-band.png",
+        "bytes": 2061,
+        "sha256": "d8367fa7afe1b6c36349e3746cd1548832059325130466494881f7274cad37eb",
+        "url": ""
+      }
+    },
+    {
+      "id": "fleur-corner",
+      "name": "Fleur Corner",
+      "kind": "stamp",
+      "category": "Ornament",
+      "revision": 1,
+      "pack": {
+        "file": "packs/fleur-corner.apack",
+        "bytes": 9535,
+        "sha256": "12b7018bacae1f2648a0e97ff05190139b4d97d0272ed6867849c2f8bb22bc78",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/fleur-corner.png",
+        "bytes": 2268,
+        "sha256": "f3f155ce723fc24d1cbba07f8bf69ed6a27f5c56183d4538e7b14450c26369f5",
+        "url": ""
+      }
+    },
+    {
+      "id": "rosette-round",
+      "name": "Rosette Round",
+      "kind": "stamp",
+      "category": "Ornament",
+      "revision": 1,
+      "pack": {
+        "file": "packs/rosette-round.apack",
+        "bytes": 24700,
+        "sha256": "0f9c9f85d35e0beff12ff1343dda4f2a55dc4bf4dfd4725b6d8ae764a14b5cda",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/rosette-round.png",
+        "bytes": 5670,
+        "sha256": "0ad9efe65343e95fb6280f0fc7fdfb24499c20aafd1f3baa75aef25c42210970",
+        "url": ""
+      }
+    },
+    {
+      "id": "celtic-knot-band",
+      "name": "Celtic Knot Band",
+      "kind": "stamp",
+      "category": "Ornament",
+      "revision": 1,
+      "pack": {
+        "file": "packs/celtic-knot-band.apack",
+        "bytes": 16212,
+        "sha256": "e3634f06cbc3be25af0184cf02b3e3948d89dc79cbee521891a442bf3877f3d1",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/celtic-knot-band.png",
+        "bytes": 3905,
+        "sha256": "41a340bf1794d13cefc3f26bc2c9cf76f6cc9e48e91e7f50a3de51a5dd469819",
+        "url": ""
+      }
+    },
+    {
+      "id": "art-deco-fan",
+      "name": "Art Deco Fan",
+      "kind": "stamp",
+      "category": "Ornament",
+      "revision": 1,
+      "pack": {
+        "file": "packs/art-deco-fan.apack",
+        "bytes": 21773,
+        "sha256": "25b3fef053654a7815392258f4917d8708e0f89b2c839fecc1226c5aee54abcd",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/art-deco-fan.png",
+        "bytes": 5346,
+        "sha256": "d9e92ff39f7770637f8fb3d44ec8246fd38f27c711562704d40a1090d3a9a31e",
+        "url": ""
+      }
+    },
+    {
+      "id": "damask-repeat",
+      "name": "Damask Repeat",
+      "kind": "stamp",
+      "category": "Ornament",
+      "revision": 1,
+      "pack": {
+        "file": "packs/damask-repeat.apack",
+        "bytes": 12037,
+        "sha256": "a375f76846edae59d6f4d60e753e88fcb21601f63cf6880d02cade4c68826498",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/damask-repeat.png",
+        "bytes": 2539,
+        "sha256": "69aa83381feb86793de5f74b2e8a152348cdeb9b03c9370252c47d5b4f5c288c",
+        "url": ""
+      }
+    },
+    {
+      "id": "bead-and-reel-band",
+      "name": "Bead and Reel Band",
+      "kind": "stamp",
+      "category": "Ornament",
+      "revision": 1,
+      "pack": {
+        "file": "packs/bead-and-reel-band.apack",
+        "bytes": 8900,
+        "sha256": "21f3d5417cb9d7210626a1e3de7144b9289e91b4c4c9613754b961fff0001d49",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/bead-and-reel-band.png",
+        "bytes": 2402,
+        "sha256": "53fec538d103ee6bb5d07e28c498a1852c4bd0e7bf9e0a0f4d6eee321fab73fa",
+        "url": ""
+      }
+    },
+    {
+      "id": "egg-and-dart-band",
+      "name": "Egg and Dart Band",
+      "kind": "stamp",
+      "category": "Ornament",
+      "revision": 1,
+      "pack": {
+        "file": "packs/egg-and-dart-band.apack",
+        "bytes": 11072,
+        "sha256": "9ada9e1a5a2d7560180841475e039533d4f97c6d2515cc441cd828ae717ea485",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/egg-and-dart-band.png",
+        "bytes": 2894,
+        "sha256": "e9730ff190d50b77d6af626f6ff7d2673270f7c9b9b1645b4fff88cc34a5d368",
+        "url": ""
+      }
+    },
+    {
+      "id": "lattice-diamond-frame",
+      "name": "Lattice Diamond Frame",
+      "kind": "stamp",
+      "category": "Ornament",
+      "revision": 1,
+      "pack": {
+        "file": "packs/lattice-diamond-frame.apack",
+        "bytes": 22151,
+        "sha256": "685f51a110ae20c2bac410a94fd86f027aa66a0cff4caae23df728b2429cf371",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/lattice-diamond-frame.png",
+        "bytes": 8980,
+        "sha256": "aa5e38341b9425fb45e2065ae3b8f25701713c59acb282d9a7fbc379af275a9b",
+        "url": ""
+      }
+    },
+    {
+      "id": "hose-barb-port",
+      "name": "Hose Barb Port",
+      "kind": "stamp",
+      "category": "Detail",
+      "revision": 1,
+      "pack": {
+        "file": "packs/hose-barb-port.apack",
+        "bytes": 12277,
+        "sha256": "b93e6b54b1e4a141e60157494b8529c1ea41d347f649de6c69b6bc8816323450",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/hose-barb-port.png",
+        "bytes": 3017,
+        "sha256": "b13aa6a4d91ccf787842db26f983a3605e9e726380eedc06354d33a441962671",
+        "url": ""
+      }
+    },
+    {
+      "id": "indicator-light-lens",
+      "name": "Indicator Light Lens",
+      "kind": "stamp",
+      "category": "Detail",
+      "revision": 1,
+      "pack": {
+        "file": "packs/indicator-light-lens.apack",
+        "bytes": 27519,
+        "sha256": "a9df1a35d173b26ab8783540f79e8d435746a03889e90b91144c3c680d4319b9",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/indicator-light-lens.png",
+        "bytes": 5805,
+        "sha256": "5ca10e79b8399e989c30bc0d1fa79d8e45fdb7ca7ab8ce3218eb3aad208522c1",
+        "url": ""
+      }
+    },
+    {
+      "id": "toggle-switch-row",
+      "name": "Toggle Switch Row",
+      "kind": "stamp",
+      "category": "Detail",
+      "revision": 1,
+      "pack": {
+        "file": "packs/toggle-switch-row.apack",
+        "bytes": 9459,
+        "sha256": "0f4c5aebd27ac7afeac9bdff362f6a1173d95eb41ada9bf0f08b2ff8d0d837c1",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/toggle-switch-row.png",
+        "bytes": 2302,
+        "sha256": "46285c36ae0043e6b0eb1ef87644a68a97601a78d4b712d5576ffb475613082f",
+        "url": ""
+      }
+    },
+    {
+      "id": "dial-gauge-ring",
+      "name": "Dial Gauge Ring",
+      "kind": "stamp",
+      "category": "Detail",
+      "revision": 1,
+      "pack": {
+        "file": "packs/dial-gauge-ring.apack",
+        "bytes": 20683,
+        "sha256": "d450a4f910d5057fb4b15e63d5431c65b828d2f34417fd7682363ffe5195df7d",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/dial-gauge-ring.png",
+        "bytes": 4641,
+        "sha256": "ae1f589f63d671cd7f022bb5841e0c7b09de665b022f27abfc6eaa89b36e5ccd",
+        "url": ""
+      }
+    },
+    {
+      "id": "button-pad-grid",
+      "name": "Button Pad Grid",
+      "kind": "stamp",
+      "category": "Detail",
+      "revision": 1,
+      "pack": {
+        "file": "packs/button-pad-grid.apack",
+        "bytes": 13953,
+        "sha256": "37d49b9201889cb84be8e09f8363a342f8a81e2ced1bf211b54624ed726f9494",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/button-pad-grid.png",
+        "bytes": 4287,
+        "sha256": "2cd2f80781a5162eefd75e3f65758824138597ec5cead875a47f579f55b757c8",
+        "url": ""
+      }
+    },
+    {
+      "id": "hinge-barrel",
+      "name": "Hinge Barrel",
+      "kind": "stamp",
+      "category": "Detail",
+      "revision": 1,
+      "pack": {
+        "file": "packs/hinge-barrel.apack",
+        "bytes": 5681,
+        "sha256": "87123e673947480a62e6e03152c15a281310702a1ec799b91009c7002d432e5b",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/hinge-barrel.png",
+        "bytes": 1662,
+        "sha256": "a0d726b84cd5139603dd9df2f6363f825101efdd5d4dabff62b4c165d7daaeb5",
+        "url": ""
+      }
+    },
+    {
+      "id": "latch-hasp",
+      "name": "Latch Hasp",
+      "kind": "stamp",
+      "category": "Detail",
+      "revision": 1,
+      "pack": {
+        "file": "packs/latch-hasp.apack",
+        "bytes": 6795,
+        "sha256": "807bdb93bafe336c0d4a38f86f1baebbca488af263837c5518864514c21fa920",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/latch-hasp.png",
+        "bytes": 1656,
+        "sha256": "9232cf0e93906dc23d400d6f12ffe72d91e4c520a4087460ad87e4f5ee9e0d0d",
+        "url": ""
+      }
+    },
+    {
+      "id": "handle-bar-bracket",
+      "name": "Handle Bar Bracket",
+      "kind": "stamp",
+      "category": "Detail",
+      "revision": 1,
+      "pack": {
+        "file": "packs/handle-bar-bracket.apack",
+        "bytes": 4438,
+        "sha256": "38666eea17456b01f6066a90e9a365e8864054b2546e1aae959a7adec648557d",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/handle-bar-bracket.png",
+        "bytes": 1219,
+        "sha256": "a7937f2620d347e80c4e4ee0a6329a1fea4301c2d0c33619b956d9aed093d45f",
+        "url": ""
+      }
+    },
+    {
+      "id": "label-recess-frame",
+      "name": "Label Recess Frame",
+      "kind": "stamp",
+      "category": "Detail",
+      "revision": 1,
+      "pack": {
+        "file": "packs/label-recess-frame.apack",
+        "bytes": 3790,
+        "sha256": "234d2d05708ea092f17338acf9c416dfa1b786f2ef8d9394e5b74b25f57ac5b3",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/label-recess-frame.png",
+        "bytes": 972,
+        "sha256": "6f94c425951c4c99cbac826354eb377924e062ae3729d880e05d08ba7304f3a5",
+        "url": ""
+      }
+    },
+    {
+      "id": "coil-spring-side",
+      "name": "Coil Spring Side",
+      "kind": "stamp",
+      "category": "Detail",
+      "revision": 1,
+      "pack": {
+        "file": "packs/coil-spring-side.apack",
+        "bytes": 14710,
+        "sha256": "f76e7573a34c7e859602a088d881b2e2d414e3f0b5fdbdf180fcf5395287c7d7",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/coil-spring-side.png",
+        "bytes": 3968,
+        "sha256": "961179f63c7e2394d793d0e278edbd1df2d55c115dc6d293c9aaaeb9c398f4eb",
+        "url": ""
+      }
+    },
+    {
+      "id": "cable-run-bundle",
+      "name": "Cable Run Bundle",
+      "kind": "stamp",
+      "category": "Pipe",
+      "revision": 1,
+      "pack": {
+        "file": "packs/cable-run-bundle.apack",
+        "bytes": 6227,
+        "sha256": "212cabafe1e049e480d2b877dddcebb7b3314843ce4706117a4fda5dbdfd2603",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/cable-run-bundle.png",
+        "bytes": 1389,
+        "sha256": "a3115ff50c4c9536d27756671fdca95068cd02c93fe9b002ebf33b1fc6145d2d",
+        "url": ""
+      }
+    },
+    {
+      "id": "cable-tie-bundle",
+      "name": "Cable Tie Bundle",
+      "kind": "stamp",
+      "category": "Pipe",
+      "revision": 1,
+      "pack": {
+        "file": "packs/cable-tie-bundle.apack",
+        "bytes": 13561,
+        "sha256": "15e5f8223fd6ad707f28007f509a47ed994d26d55ab54302c216f990cace15e2",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/cable-tie-bundle.png",
+        "bytes": 3248,
+        "sha256": "813f5ab1c1f53b7031487cc902837b66f424f86dd9080860da582d2f028137b9",
+        "url": ""
+      }
+    },
+    {
+      "id": "pipe-clamp",
+      "name": "Pipe Clamp",
+      "kind": "stamp",
+      "category": "Pipe",
+      "revision": 1,
+      "pack": {
+        "file": "packs/pipe-clamp.apack",
+        "bytes": 9014,
+        "sha256": "885656f3313242acc143a6afd4b93bdadc6573bed328dd92cca9ed2a5a211efa",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/pipe-clamp.png",
+        "bytes": 2179,
+        "sha256": "82ee2ee7904ce5aa88529ed1784f33d3ea72e776d11ea40d2d855da24196cddf",
+        "url": ""
+      }
+    },
+    {
+      "id": "pipe-flange",
+      "name": "Pipe Flange",
+      "kind": "stamp",
+      "category": "Pipe",
+      "revision": 1,
+      "pack": {
+        "file": "packs/pipe-flange.apack",
+        "bytes": 17760,
+        "sha256": "7aa09f8dedddbf0a495095959785f9fcc7a1779422bafe4d3180877d7bc6f883",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/pipe-flange.png",
+        "bytes": 4474,
+        "sha256": "33f05fdd839913ad8b4d5f8e79bf2660f7c889866c86d871717823db04acdc81",
+        "url": ""
+      }
+    },
+    {
+      "id": "valve-wheel",
+      "name": "Valve Wheel",
+      "kind": "stamp",
+      "category": "Pipe",
+      "revision": 1,
+      "pack": {
+        "file": "packs/valve-wheel.apack",
+        "bytes": 18032,
+        "sha256": "acfada5165a55df4ea1f6ed2680d19551f7fe0554a3141e61d9cb1c69ee2ac8a",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/valve-wheel.png",
+        "bytes": 4413,
+        "sha256": "e1533a179ca7f4e93c080de727bc8f5322ee74bd80b28f087e5056d969f6920c",
+        "url": ""
+      }
+    },
+    {
+      "id": "elbow-joint",
+      "name": "Elbow Joint",
+      "kind": "stamp",
+      "category": "Pipe",
+      "revision": 1,
+      "pack": {
+        "file": "packs/elbow-joint.apack",
+        "bytes": 9107,
+        "sha256": "78b1fa104127ff0b1f5cbaed9455eb8e600805762ea6b103477104db25462999",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/elbow-joint.png",
+        "bytes": 2206,
+        "sha256": "dc187b440821f89dd804260b3dc4aa63befcf5088d7807f9a1f80c1987a45e26",
+        "url": ""
+      }
+    },
+    {
+      "id": "conduit-clips-row",
+      "name": "Conduit Clips Row",
+      "kind": "stamp",
+      "category": "Pipe",
+      "revision": 1,
+      "pack": {
+        "file": "packs/conduit-clips-row.apack",
+        "bytes": 6526,
+        "sha256": "0c12fdaa506fc74f8cef8363af77c2a151c332be92513cb3d15d9e1211a64db1",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/conduit-clips-row.png",
+        "bytes": 1958,
+        "sha256": "7fc02bbd5e255aa322fcf646b0d7ba35f04b8ca80efdd5d6133e8f8abf41f475",
+        "url": ""
+      }
+    },
+    {
+      "id": "hose-coil",
+      "name": "Hose Coil",
+      "kind": "stamp",
+      "category": "Pipe",
+      "revision": 1,
+      "pack": {
+        "file": "packs/hose-coil.apack",
+        "bytes": 31921,
+        "sha256": "58d8a8c56841ded7c863ec61847e04944224ced87c622e586e96e67dc63a931c",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/hose-coil.png",
+        "bytes": 6042,
+        "sha256": "7efc951458e7045bfea359cedbc852446d7d7e0a1230089bbd3c836d3d8ada42",
+        "url": ""
+      }
+    },
+    {
+      "id": "dent-round-soft",
+      "name": "Dent Round Soft",
+      "kind": "stamp",
+      "category": "Damage",
+      "revision": 1,
+      "pack": {
+        "file": "packs/dent-round-soft.apack",
+        "bytes": 26607,
+        "sha256": "a9e184eecddc904543c8930685aff1fbf94ed7aa07ac1b8fb947ebf47e134a98",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/dent-round-soft.png",
+        "bytes": 4779,
+        "sha256": "c4d69fc0e90d992aad573c223f4711b5035954c6ed43ee7a9b4f897f29459e5c",
+        "url": ""
+      }
+    },
+    {
+      "id": "dent-crease-sharp",
+      "name": "Dent Crease Sharp",
+      "kind": "stamp",
+      "category": "Damage",
+      "revision": 1,
+      "pack": {
+        "file": "packs/dent-crease-sharp.apack",
+        "bytes": 20699,
+        "sha256": "a0232c3c7cd8f835cc78e28b4ea8bb915beb6f78e4d4812ea9084311059115da",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/dent-crease-sharp.png",
+        "bytes": 3569,
+        "sha256": "4ed47e9c2fcae079a751250d1f04802c9374ca10479429d17fd988da59c59cb7",
+        "url": ""
+      }
+    },
+    {
+      "id": "bullet-hole-cluster-six",
+      "name": "Bullet Hole Cluster Six",
+      "kind": "stamp",
+      "category": "Damage",
+      "revision": 1,
+      "pack": {
+        "file": "packs/bullet-hole-cluster-six.apack",
+        "bytes": 16375,
+        "sha256": "4173af9ff868b1382d469b8b088b3814e950c379a91aed5c8bed585d451b71bd",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/bullet-hole-cluster-six.png",
+        "bytes": 3395,
+        "sha256": "36ac213af39a8b5aa658e22047bf602d04d4b66de67ec96d12fc57535030102e",
+        "url": ""
+      }
+    },
+    {
+      "id": "hammer-marks-row",
+      "name": "Hammer Marks Row",
+      "kind": "stamp",
+      "category": "Damage",
+      "revision": 1,
+      "pack": {
+        "file": "packs/hammer-marks-row.apack",
+        "bytes": 23048,
+        "sha256": "9ab982190b8c14bca7fb4b9ca4b6c7aeadc4eee511b6bedfe11d6d5e2857ee6d",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/hammer-marks-row.png",
+        "bytes": 2992,
+        "sha256": "3ff69e69214c541316e0dba1720b4f35026bbb4b18acccd951431b93d4909bbb",
+        "url": ""
+      }
+    },
+    {
+      "id": "pry-mark",
+      "name": "Pry Mark",
+      "kind": "stamp",
+      "category": "Damage",
+      "revision": 1,
+      "pack": {
+        "file": "packs/pry-mark.apack",
+        "bytes": 8018,
+        "sha256": "1304b16cd00ccbbf367c109b2e3eb7dd3e6b888fadf3e6c731b8dc64d20d4791",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/pry-mark.png",
+        "bytes": 1972,
+        "sha256": "cb16997a21fadde06f5cdc5edf4f74cd99d311a7617e2d6c6612156599c06e19",
+        "url": ""
+      }
+    },
+    {
+      "id": "drill-hole-blind",
+      "name": "Drill Hole Blind",
+      "kind": "stamp",
+      "category": "Damage",
+      "revision": 1,
+      "pack": {
+        "file": "packs/drill-hole-blind.apack",
+        "bytes": 16057,
+        "sha256": "dfa61ac42d5a578b3a667387c4355ae2097a4009051ea60fe94ab79f3f189609",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/drill-hole-blind.png",
+        "bytes": 3433,
+        "sha256": "9525a57ec6c3fef59b24dbf0564d98e5b2c2a56cb0b4167018a5cad9e42c2454",
+        "url": ""
+      }
+    },
+    {
+      "id": "torn-metal-edge",
+      "name": "Torn Metal Edge",
+      "kind": "stamp",
+      "category": "Damage",
+      "revision": 1,
+      "pack": {
+        "file": "packs/torn-metal-edge.apack",
+        "bytes": 9217,
+        "sha256": "b4805c1528500b10898b8d7ad29d21798ae633a11219fe7c217c905e8839dc03",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/torn-metal-edge.png",
+        "bytes": 2088,
+        "sha256": "670e5ba0cee26056f746aeb34c0a4bae50b3739681204212c2883d4ec4690bfe",
+        "url": ""
+      }
+    },
+    {
+      "id": "bite-chips-edge",
+      "name": "Bite Chips Edge",
+      "kind": "stamp",
+      "category": "Damage",
+      "revision": 1,
+      "pack": {
+        "file": "packs/bite-chips-edge.apack",
+        "bytes": 4710,
+        "sha256": "cfe678d103f3cd34cf0fdad4bc001fb04ed3fa3e4af374d28060460e9a4a4ff8",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/bite-chips-edge.png",
+        "bytes": 1223,
+        "sha256": "f3bd635c6043ca08550cf3916e6dd5dcc4133d726677f214ba01d9598f18f875",
+        "url": ""
+      }
+    },
+    {
+      "id": "blister-bubble",
+      "name": "Blister Bubble",
+      "kind": "stamp",
+      "category": "Damage",
+      "revision": 1,
+      "pack": {
+        "file": "packs/blister-bubble.apack",
+        "bytes": 25825,
+        "sha256": "b96d9df60075372c9fc164fcfc1dafd7077e9465c1e2b46defd0deae47e3e5b3",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/blister-bubble.png",
+        "bytes": 4434,
+        "sha256": "d454c0e21445845e38af3e3f6b09dad1f5fb272002108020958f33acb6edf7c5",
+        "url": ""
+      }
+    },
+    {
+      "id": "drip-frozen-wax",
+      "name": "Drip Frozen Wax",
+      "kind": "stamp",
+      "category": "Damage",
+      "revision": 1,
+      "pack": {
+        "file": "packs/drip-frozen-wax.apack",
+        "bytes": 3813,
+        "sha256": "8f8ee620d04782fe81ab27c7796102bb1d6a2b7b15c03febe6a1a3407644e0eb",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/drip-frozen-wax.png",
+        "bytes": 1124,
+        "sha256": "dd57681254d604560830fe7cd82ab83338ee7e8b00e9c080935e2d994674a94d",
         "url": ""
       }
     }
