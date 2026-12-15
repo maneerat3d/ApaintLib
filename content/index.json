@@ -2,7 +2,7 @@
   "format": 1,
   "name": "APaint content library",
   "author": "Candle 3D",
-  "revision": 13,
+  "revision": 14,
   "license": "CC-BY-4.0",
   "items": [
     {
@@ -2871,6 +2871,63 @@
         "file": "thumbs/sand-drift-base.png",
         "bytes": 18567,
         "sha256": "d640ea397450b83b004729571a284fac3af635812e69db4eba7e4507be7e0e3b",
+        "url": ""
+      }
+    },
+    {
+      "id": "damp-rise",
+      "name": "Damp Rise",
+      "kind": "mask",
+      "category": "Water",
+      "revision": 1,
+      "pack": {
+        "file": "packs/damp-rise.apack",
+        "bytes": 56782,
+        "sha256": "11ac241ee9fcb8d786b247704ad95dba54c17ea9e9f20068fc83304e53b30d15",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/damp-rise.png",
+        "bytes": 17600,
+        "sha256": "11016a73b17f95bf5fc00266d70a23d9f7bb68144e0b8704ca3c97eec8833814",
+        "url": ""
+      }
+    },
+    {
+      "id": "mould-black-spots",
+      "name": "Mould Black Spots",
+      "kind": "mask",
+      "category": "Moss",
+      "revision": 1,
+      "pack": {
+        "file": "packs/mould-black-spots.apack",
+        "bytes": 57620,
+        "sha256": "be1dd69bdb6e33c8421446e7100f4669d97dc5a343d7b9a2397875da3b3e2fd7",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/mould-black-spots.png",
+        "bytes": 17724,
+        "sha256": "2a357a5b82ba042ec0d8a33a82e78e45a1e1cf636765e19d3083718c1926f0a4",
+        "url": ""
+      }
+    },
+    {
+      "id": "rust-creeping-inward",
+      "name": "Rust Creeping Inward",
+      "kind": "mask",
+      "category": "Rust",
+      "revision": 1,
+      "pack": {
+        "file": "packs/rust-creeping-inward.apack",
+        "bytes": 63703,
+        "sha256": "ff3fe568f6d78e37bda47b9fdb1d53ba22c30b764cbd3886953a34ea69db9a76",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/rust-creeping-inward.png",
+        "bytes": 19020,
+        "sha256": "7e8296c5cb5ec6160d681fde615ba5bda68c1d3bd09c1b9555c78f7f45d746e0",
         "url": ""
       }
     }
