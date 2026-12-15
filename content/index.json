@@ -2,7 +2,7 @@
   "format": 1,
   "name": "APaint content library",
   "author": "Candle 3D",
-  "revision": 16,
+  "revision": 17,
   "license": "CC-BY-4.0",
   "items": [
     {
@@ -5668,7 +5668,9 @@
         "sha256": "e3175c344d51196d88f1e98167fb3d79d18e43a1276719ec88d0b1deeb9f17fd",
         "url": ""
       }
-    },
+    }
+  ],
+  "items_1_0_3": [
     {
       "id": "hex-bolt-head",
       "name": "Hex Bolt Head",
