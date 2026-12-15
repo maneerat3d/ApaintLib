@@ -2,7 +2,7 @@
   "format": 1,
   "name": "APaint content library",
   "author": "Candle 3D",
-  "revision": 10,
+  "revision": 11,
   "license": "CC-BY-4.0",
   "items": [
     {
@@ -2643,6 +2643,82 @@
         "file": "thumbs/scorch-marks.png",
         "bytes": 18548,
         "sha256": "99cfde4b5d72d765f6bd8bdb515fe3247a79a11d15bb2f18d89a8c8d679fd58e",
+        "url": ""
+      }
+    },
+    {
+      "id": "cement-dust",
+      "name": "Cement Dust",
+      "kind": "mask",
+      "category": "Dust",
+      "revision": 1,
+      "pack": {
+        "file": "packs/cement-dust.apack",
+        "bytes": 55237,
+        "sha256": "cf2fc3bbd283de9053fffa2dd5c0e123e8edafb732a0d55a29294fe82c4d8d43",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/cement-dust.png",
+        "bytes": 17211,
+        "sha256": "0e0097bae4862effae4f3c07e6d5bc4af35c6f9471ddf7e75041dddcd1c535ca",
+        "url": ""
+      }
+    },
+    {
+      "id": "rust-water-line",
+      "name": "Rust Water Line",
+      "kind": "mask",
+      "category": "Rust",
+      "revision": 1,
+      "pack": {
+        "file": "packs/rust-water-line.apack",
+        "bytes": 60202,
+        "sha256": "af21470ccc135fdefda92dc9d48119dfee80c9a7a548dc6fd96700870fd8f455",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/rust-water-line.png",
+        "bytes": 18543,
+        "sha256": "7c0f79fe236e003060724c4fb5537a84b47b5bb571d404b665e6bf0bf68a1fe2",
+        "url": ""
+      }
+    },
+    {
+      "id": "rust-at-seams",
+      "name": "Rust at Seams",
+      "kind": "mask",
+      "category": "Rust",
+      "revision": 1,
+      "pack": {
+        "file": "packs/rust-at-seams.apack",
+        "bytes": 61407,
+        "sha256": "ab91bd1a86e915b21a2e746a018cac3095d63945f8ea9a8bbe1c9c124c2e9549",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/rust-at-seams.png",
+        "bytes": 18638,
+        "sha256": "9596628183a7fe9b60c98b0995e7cea7ec47a679a8bc5d9af6e625d7376f550f",
+        "url": ""
+      }
+    },
+    {
+      "id": "sun-bleach-top",
+      "name": "Sun Bleach Top",
+      "kind": "mask",
+      "category": "Age",
+      "revision": 1,
+      "pack": {
+        "file": "packs/sun-bleach-top.apack",
+        "bytes": 50025,
+        "sha256": "74626d6c73cb40cb03ff634cf9efd9f300f816a58d6c8020b066f1634d8ea488",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/sun-bleach-top.png",
+        "bytes": 15820,
+        "sha256": "052ce02d063f540f537eb4f5df0ddeb8aabf674c995a1c78b68dfa58e30ee89d",
         "url": ""
       }
     }
