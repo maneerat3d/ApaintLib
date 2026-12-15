@@ -2,7 +2,7 @@
   "format": 1,
   "name": "APaint content library",
   "author": "Candle 3D",
-  "revision": 9,
+  "revision": 10,
   "license": "CC-BY-4.0",
   "items": [
     {
@@ -2567,6 +2567,82 @@
         "file": "thumbs/zellige-tiles.png",
         "bytes": 37339,
         "sha256": "001431a1da5669e833891b043840550fe745ab1a4cb17219c1ff75d28d6f55e4",
+        "url": ""
+      }
+    },
+    {
+      "id": "bright-edge-line",
+      "name": "Bright Edge Line",
+      "kind": "mask",
+      "category": "Edge",
+      "revision": 1,
+      "pack": {
+        "file": "packs/bright-edge-line.apack",
+        "bytes": 57495,
+        "sha256": "a0f48eadbc1f6d1069cbc9324c57992b57ad74b62c5e20981ebc070bd1367353",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/bright-edge-line.png",
+        "bytes": 17600,
+        "sha256": "ae4d562f55fc34ec1223b520e677e3c4f91de4f03d695cd1039ed7dbe67c79d1",
+        "url": ""
+      }
+    },
+    {
+      "id": "paint-chip-small-spray",
+      "name": "Paint Chip Small Spray",
+      "kind": "mask",
+      "category": "Chip",
+      "revision": 1,
+      "pack": {
+        "file": "packs/paint-chip-small-spray.apack",
+        "bytes": 59929,
+        "sha256": "0e9dd1d7fb4ee8a8c473297dc9c27d349b8236ad9f899cb6f5900adb707a2779",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/paint-chip-small-spray.png",
+        "bytes": 18206,
+        "sha256": "0b65b0d3e60bf190a45baafc8d21cdad24f67c44151e2976cb51daa00a6d3a86",
+        "url": ""
+      }
+    },
+    {
+      "id": "rust-scale-flake",
+      "name": "Rust Scale Flake",
+      "kind": "mask",
+      "category": "Rust",
+      "revision": 1,
+      "pack": {
+        "file": "packs/rust-scale-flake.apack",
+        "bytes": 55649,
+        "sha256": "a358dd348f0bcf9f921fa8af55f7708335214b26df2de26a0d1592de72a1eac5",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/rust-scale-flake.png",
+        "bytes": 17285,
+        "sha256": "0dbfb2ea86604c17a8583cbf30570232dbcc9153fb4bc45cb55acdc53a916859",
+        "url": ""
+      }
+    },
+    {
+      "id": "scorch-marks",
+      "name": "Scorch Marks",
+      "kind": "mask",
+      "category": "Burn",
+      "revision": 1,
+      "pack": {
+        "file": "packs/scorch-marks.apack",
+        "bytes": 61141,
+        "sha256": "ea21001876b04557cf626b5f160d14f37303efb3dc59471afed3a3d0e033669f",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/scorch-marks.png",
+        "bytes": 18548,
+        "sha256": "99cfde4b5d72d765f6bd8bdb515fe3247a79a11d15bb2f18d89a8c8d679fd58e",
         "url": ""
       }
     }
