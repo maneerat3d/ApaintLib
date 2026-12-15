@@ -2,7 +2,7 @@
   "format": 1,
   "name": "APaint content library",
   "author": "Candle 3D",
-  "revision": 12,
+  "revision": 13,
   "license": "CC-BY-4.0",
   "items": [
     {
@@ -2833,6 +2833,44 @@
         "file": "thumbs/wet-rain-sheen.png",
         "bytes": 16207,
         "sha256": "5baa82d587692b33955735b8c4ed3108df7e45fcc5a75800e312d5b53ff4a265",
+        "url": ""
+      }
+    },
+    {
+      "id": "rust-mottled-patina",
+      "name": "Rust Mottled Patina",
+      "kind": "mask",
+      "category": "Rust",
+      "revision": 1,
+      "pack": {
+        "file": "packs/rust-mottled-patina.apack",
+        "bytes": 52209,
+        "sha256": "53954b1e3bcb0d0140e6a56e9dda0b33f81362d31c9d78666a9f18d9d61fbe15",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/rust-mottled-patina.png",
+        "bytes": 16319,
+        "sha256": "d529c858ebcd2f4571b83fa43a5ebaf7fcf0fc07cbc2901e556d03e98b9ef021",
+        "url": ""
+      }
+    },
+    {
+      "id": "sand-drift-base",
+      "name": "Sand Drift Base",
+      "kind": "mask",
+      "category": "Dust",
+      "revision": 1,
+      "pack": {
+        "file": "packs/sand-drift-base.apack",
+        "bytes": 60248,
+        "sha256": "6ef9fe2e2ca1050a7b7f4a1691907a9371202af1d6155362f6a663ee65968697",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/sand-drift-base.png",
+        "bytes": 18567,
+        "sha256": "d640ea397450b83b004729571a284fac3af635812e69db4eba7e4507be7e0e3b",
         "url": ""
       }
     }
