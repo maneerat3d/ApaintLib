@@ -2,7 +2,7 @@
   "format": 1,
   "name": "APaint content library",
   "author": "Candle 3D",
-  "revision": 11,
+  "revision": 12,
   "license": "CC-BY-4.0",
   "items": [
     {
@@ -2719,6 +2719,120 @@
         "file": "thumbs/sun-bleach-top.png",
         "bytes": 15820,
         "sha256": "052ce02d063f540f537eb4f5df0ddeb8aabf674c995a1c78b68dfa58e30ee89d",
+        "url": ""
+      }
+    },
+    {
+      "id": "brush-direction-streaks",
+      "name": "Brush Direction Streaks",
+      "kind": "mask",
+      "category": "Scratch",
+      "revision": 1,
+      "pack": {
+        "file": "packs/brush-direction-streaks.apack",
+        "bytes": 62472,
+        "sha256": "0f962da68770f7b347851a96501ea3c4d97efcdc868f7674986683bbad3690a7",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/brush-direction-streaks.png",
+        "bytes": 17997,
+        "sha256": "2da00f48bc167e55b23b69e1d51be0f2f8310ceee63403ab233e54a93c32df10",
+        "url": ""
+      }
+    },
+    {
+      "id": "chip-layered-two-coats",
+      "name": "Chip Layered Two Coats",
+      "kind": "mask",
+      "category": "Chip",
+      "revision": 1,
+      "pack": {
+        "file": "packs/chip-layered-two-coats.apack",
+        "bytes": 62115,
+        "sha256": "f86fa1155e4ef62d0cf3ae51263271f3bd9b19f85fc272dc2545b77496a6c732",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/chip-layered-two-coats.png",
+        "bytes": 19118,
+        "sha256": "7ff83e300897b963d0db2b72458b2280dfd9787aebcb254d427aa3d6123bfdb6",
+        "url": ""
+      }
+    },
+    {
+      "id": "dirty-rain-runs",
+      "name": "Dirty Rain Runs",
+      "kind": "mask",
+      "category": "Dirt",
+      "revision": 1,
+      "pack": {
+        "file": "packs/dirty-rain-runs.apack",
+        "bytes": 58854,
+        "sha256": "43c64ab2e9f72770a47fe497eb1699c4bb37cda4391ce2762bd4b580698e1f1a",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/dirty-rain-runs.png",
+        "bytes": 17805,
+        "sha256": "47c75f2cbde1888975404f74926f08ca628ed32d5d0e95231bbbad66c5f67f33",
+        "url": ""
+      }
+    },
+    {
+      "id": "oil-drips-under-parts",
+      "name": "Oil Drips Under Parts",
+      "kind": "mask",
+      "category": "Oil",
+      "revision": 1,
+      "pack": {
+        "file": "packs/oil-drips-under-parts.apack",
+        "bytes": 61730,
+        "sha256": "c27d2ec25c2e77085eee0c5678036969d5548a5b5b110a622adb16d8e64ded37",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/oil-drips-under-parts.png",
+        "bytes": 18470,
+        "sha256": "fc7253eb5b87d7ba3398ae589fdc3ab7eed7aef600240a81a17195821a3e7519",
+        "url": ""
+      }
+    },
+    {
+      "id": "tyre-dirt-streak",
+      "name": "Tyre Dirt Streak",
+      "kind": "mask",
+      "category": "Dirt",
+      "revision": 1,
+      "pack": {
+        "file": "packs/tyre-dirt-streak.apack",
+        "bytes": 53097,
+        "sha256": "aa80c88663537fd303a7ae193735b89fec01c721e251afa39bd3f8e0b688c418",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/tyre-dirt-streak.png",
+        "bytes": 16715,
+        "sha256": "5f072e59b6000633cb6d064fed638218ff0d2ed4f0be70d22829074cb0bcd412",
+        "url": ""
+      }
+    },
+    {
+      "id": "wet-rain-sheen",
+      "name": "Wet Rain Sheen",
+      "kind": "mask",
+      "category": "Water",
+      "revision": 1,
+      "pack": {
+        "file": "packs/wet-rain-sheen.apack",
+        "bytes": 51057,
+        "sha256": "6e55bc7813b39f596d704c0c461fb134a5adad18d31bcd781b20b0d43adb54eb",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/wet-rain-sheen.png",
+        "bytes": 16207,
+        "sha256": "5baa82d587692b33955735b8c4ed3108df7e45fcc5a75800e312d5b53ff4a265",
         "url": ""
       }
     }
