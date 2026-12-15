@@ -2,7 +2,7 @@
   "format": 1,
   "name": "APaint content library",
   "author": "Candle 3D",
-  "revision": 14,
+  "revision": 15,
   "license": "CC-BY-4.0",
   "items": [
     {
@@ -4412,6 +4412,1260 @@
         "file": "thumbs/shell-corner-frame.png",
         "bytes": 11709,
         "sha256": "ee242149bf53a71e9b3357be947340279ce67b75263fc5c292a58f7d01800c23",
+        "url": ""
+      }
+    },
+    {
+      "id": "assembly-point-japanese-style",
+      "name": "Assembly Point Japanese Style",
+      "kind": "decal",
+      "category": "Exit",
+      "revision": 1,
+      "pack": {
+        "file": "packs/assembly-point-japanese-style.apack",
+        "bytes": 12284,
+        "sha256": "0f973551045063ec7cd2c5dbc6ff1531c51200de920a97533ba0b3cca0962285",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/assembly-point-japanese-style.png",
+        "bytes": 13174,
+        "sha256": "ea3411e024cd61469f7983fd8c6739e1dd004d0b45b8476a2d3d6c8c9a693100",
+        "url": ""
+      }
+    },
+    {
+      "id": "assembly-point-thai-style",
+      "name": "Assembly Point Thai Style",
+      "kind": "decal",
+      "category": "Exit",
+      "revision": 1,
+      "pack": {
+        "file": "packs/assembly-point-thai-style.apack",
+        "bytes": 12355,
+        "sha256": "6aac9d8677da4c055a103e0d14d976df4c85877cc25cd0ad0e6fea18053cc75a",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/assembly-point-thai-style.png",
+        "bytes": 12695,
+        "sha256": "a1a1601b58e8abb83e53ae93fd4e20e03b455148477ac251fe1cd379d2256e17",
+        "url": ""
+      }
+    },
+    {
+      "id": "caution-plate-japanese-style",
+      "name": "Caution Plate Japanese Style",
+      "kind": "decal",
+      "category": "Hazard",
+      "revision": 1,
+      "pack": {
+        "file": "packs/caution-plate-japanese-style.apack",
+        "bytes": 7260,
+        "sha256": "b6a3672ddac665a341466efae3f9ca0511d4d7fc18111177651c5eceea3c35ce",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/caution-plate-japanese-style.png",
+        "bytes": 6410,
+        "sha256": "cccf203b77fa65d8c4c3199113b8fb677d5a8badcb1aa7e71c3dda4d2b9efe57",
+        "url": ""
+      }
+    },
+    {
+      "id": "caution-plate-thai-style",
+      "name": "Caution Plate Thai Style",
+      "kind": "decal",
+      "category": "Hazard",
+      "revision": 1,
+      "pack": {
+        "file": "packs/caution-plate-thai-style.apack",
+        "bytes": 7442,
+        "sha256": "52b8cd9399bc18533bc1578005934fb7871a482194e0c53b50bb0b0e5d54eda5",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/caution-plate-thai-style.png",
+        "bytes": 5941,
+        "sha256": "bf6360c4dcc93815ee9f420fa92c0570cdfc6d08938b64cb6ee18a9e2fc5b62f",
+        "url": ""
+      }
+    },
+    {
+      "id": "cold-storage-label-japanese-style",
+      "name": "Cold Storage Label Japanese Style",
+      "kind": "decal",
+      "category": "Label",
+      "revision": 1,
+      "pack": {
+        "file": "packs/cold-storage-label-japanese-style.apack",
+        "bytes": 12627,
+        "sha256": "1267e0ceb57a14e18da9b196effd709392a2e7231952710fd28bbdba767b00c6",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/cold-storage-label-japanese-style.png",
+        "bytes": 13572,
+        "sha256": "07d7f78281de60c43a62b37db2c2449f664b5c6d7b05c78df194def81a595c11",
+        "url": ""
+      }
+    },
+    {
+      "id": "danger-plate-japanese-style",
+      "name": "Danger Plate Japanese Style",
+      "kind": "decal",
+      "category": "Hazard",
+      "revision": 1,
+      "pack": {
+        "file": "packs/danger-plate-japanese-style.apack",
+        "bytes": 8859,
+        "sha256": "2a89fea749986507f02ee64cb2983c15fef5c9e6dad064a570f8cf8200735262",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/danger-plate-japanese-style.png",
+        "bytes": 8312,
+        "sha256": "b6b87a866eff7eeb6f43dc7af9fff49cddbb712fccee65d6da99c32622a7d5e3",
+        "url": ""
+      }
+    },
+    {
+      "id": "danger-plate-thai-style",
+      "name": "Danger Plate Thai Style",
+      "kind": "decal",
+      "category": "Hazard",
+      "revision": 1,
+      "pack": {
+        "file": "packs/danger-plate-thai-style.apack",
+        "bytes": 9045,
+        "sha256": "b7b638c8e9726c2856037e9ff070a161650e4118d763820aaacc604288975a46",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/danger-plate-thai-style.png",
+        "bytes": 7612,
+        "sha256": "8d363429ff9075d9e2056b8b7fa6e3bed2dee30335c9c924100776fcbdf145ff",
+        "url": ""
+      }
+    },
+    {
+      "id": "elevator-plate-japanese-style",
+      "name": "Elevator Plate Japanese Style",
+      "kind": "decal",
+      "category": "Exit",
+      "revision": 1,
+      "pack": {
+        "file": "packs/elevator-plate-japanese-style.apack",
+        "bytes": 5490,
+        "sha256": "0264a69daf2d308ab5cd6415f03b9a7a0ef275f11349c32cb3878a6660e903ab",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/elevator-plate-japanese-style.png",
+        "bytes": 4236,
+        "sha256": "323d08be0c5ae9806b3d3b3765c9d6ee5c1d7ff2d57c6614fec286afdb030e09",
+        "url": ""
+      }
+    },
+    {
+      "id": "emergency-button-plate-japanese-style",
+      "name": "Emergency Button Plate Japanese Style",
+      "kind": "decal",
+      "category": "Exit",
+      "revision": 1,
+      "pack": {
+        "file": "packs/emergency-button-plate-japanese-style.apack",
+        "bytes": 10452,
+        "sha256": "ae2d36da1f269921c4bb7ba2f9b764a88b21196e667414ff9ced50b9941a41b3",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/emergency-button-plate-japanese-style.png",
+        "bytes": 9209,
+        "sha256": "4533d6252dad3b2d321002f067729dbc6d530782532df40e641458d5134ac380",
+        "url": ""
+      }
+    },
+    {
+      "id": "emergency-button-plate-thai-style",
+      "name": "Emergency Button Plate Thai Style",
+      "kind": "decal",
+      "category": "Exit",
+      "revision": 1,
+      "pack": {
+        "file": "packs/emergency-button-plate-thai-style.apack",
+        "bytes": 9961,
+        "sha256": "2c4c05cac6a57cac279759b65bc807d8767950d3139031f21d5ac749511350b4",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/emergency-button-plate-thai-style.png",
+        "bytes": 9048,
+        "sha256": "7f52b7fe99158a95bc764723350d1d3a90130e507344443d973e4e78e68eaa4e",
+        "url": ""
+      }
+    },
+    {
+      "id": "exit-plate-japanese-style",
+      "name": "Exit Plate Japanese Style",
+      "kind": "decal",
+      "category": "Exit",
+      "revision": 1,
+      "pack": {
+        "file": "packs/exit-plate-japanese-style.apack",
+        "bytes": 7041,
+        "sha256": "9660c4ef983c834d7c155ede2b7d870cd125801eb6749fef7f7d28d1382d9fda",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/exit-plate-japanese-style.png",
+        "bytes": 7577,
+        "sha256": "be35b748d7191737c33f2dd8ce4b9121d4f86bd8862a4e7d94f99f65f2190891",
+        "url": ""
+      }
+    },
+    {
+      "id": "exit-plate-thai-style",
+      "name": "Exit Plate Thai Style",
+      "kind": "decal",
+      "category": "Exit",
+      "revision": 1,
+      "pack": {
+        "file": "packs/exit-plate-thai-style.apack",
+        "bytes": 8094,
+        "sha256": "857f1b814a9ba169bd18808c83dfaf632577223ba0ee5443cec1c602de37e58f",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/exit-plate-thai-style.png",
+        "bytes": 7306,
+        "sha256": "e1945fed3959859060afe818a10bbf405e8db5b025e898240e993dcdf84f7e19",
+        "url": ""
+      }
+    },
+    {
+      "id": "exit-word-plate",
+      "name": "Exit Word Plate",
+      "kind": "decal",
+      "category": "Exit",
+      "revision": 1,
+      "pack": {
+        "file": "packs/exit-word-plate.apack",
+        "bytes": 6692,
+        "sha256": "a4ef3383be40be8e936158049b87692022ff2b43e55a1d1299b51e72b4fcd9b0",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/exit-word-plate.png",
+        "bytes": 7275,
+        "sha256": "a91a3660fb2dcd499e5f9acb4575e87868d95abd345625080a0bc5baa2cb9451",
+        "url": ""
+      }
+    },
+    {
+      "id": "fire-extinguisher-plate-japanese-style",
+      "name": "Fire Extinguisher Plate Japanese Style",
+      "kind": "decal",
+      "category": "Exit",
+      "revision": 1,
+      "pack": {
+        "file": "packs/fire-extinguisher-plate-japanese-style.apack",
+        "bytes": 10466,
+        "sha256": "a4f64f84c380cb06f9c1fe0a3ed281b31b1676deff4bebad7c47efcf27f0eb16",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/fire-extinguisher-plate-japanese-style.png",
+        "bytes": 9685,
+        "sha256": "57c63ddd0a26531550f9fced03b22dd2a75b5a8b0db9362714e445352cf618ee",
+        "url": ""
+      }
+    },
+    {
+      "id": "fire-extinguisher-plate-thai-style",
+      "name": "Fire Extinguisher Plate Thai Style",
+      "kind": "decal",
+      "category": "Exit",
+      "revision": 1,
+      "pack": {
+        "file": "packs/fire-extinguisher-plate-thai-style.apack",
+        "bytes": 11759,
+        "sha256": "d46ffe5283450e59d7826cd9cf0719baddd7e9b73eac28197672cc79e543999a",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/fire-extinguisher-plate-thai-style.png",
+        "bytes": 10291,
+        "sha256": "85ee1d0a08464fa209ccfbd561b26d8755843aceeabda64ec0b3c2b550a8de2f",
+        "url": ""
+      }
+    },
+    {
+      "id": "floor-guide-board-japanese-style",
+      "name": "Floor Guide Board Japanese Style",
+      "kind": "decal",
+      "category": "Level",
+      "revision": 1,
+      "pack": {
+        "file": "packs/floor-guide-board-japanese-style.apack",
+        "bytes": 14719,
+        "sha256": "1b6f36a9bda4a91a5fd830e8bf5daa3fc508b548408927761fa6a0aeab3910d5",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/floor-guide-board-japanese-style.png",
+        "bytes": 11329,
+        "sha256": "96d05600df90edf248fb6cf2f28fceb203ba86cc48bf0c02884d44a3b7f0420a",
+        "url": ""
+      }
+    },
+    {
+      "id": "floor-guide-board-thai-style",
+      "name": "Floor Guide Board Thai Style",
+      "kind": "decal",
+      "category": "Level",
+      "revision": 1,
+      "pack": {
+        "file": "packs/floor-guide-board-thai-style.apack",
+        "bytes": 16841,
+        "sha256": "0e807fb589e508649e23ec509e4953ecbdc5be20b75e4ea958766eecadd8d456",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/floor-guide-board-thai-style.png",
+        "bytes": 9758,
+        "sha256": "b72bfe49c44d67817ae9dc013cb15ea14ac362e29562fdd1655f670dcdc32778",
+        "url": ""
+      }
+    },
+    {
+      "id": "floor-number-block",
+      "name": "Floor Number Block",
+      "kind": "decal",
+      "category": "Level",
+      "revision": 1,
+      "pack": {
+        "file": "packs/floor-number-block.apack",
+        "bytes": 6767,
+        "sha256": "08c22fd8b9010a682e1c77a259a72c6e188e2b49716a99922c334f98ae2eb4b3",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/floor-number-block.png",
+        "bytes": 14919,
+        "sha256": "96852bef387be242542e43601e645254193267cc5f1aa0b1f28d967e09da0f62",
+        "url": ""
+      }
+    },
+    {
+      "id": "floor-number-japanese-style",
+      "name": "Floor Number Japanese Style",
+      "kind": "decal",
+      "category": "Level",
+      "revision": 1,
+      "pack": {
+        "file": "packs/floor-number-japanese-style.apack",
+        "bytes": 5875,
+        "sha256": "cf29b6cade023732578ea48ada1f40923e40408fb37d77bbbc4ac5c9c772f7ff",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/floor-number-japanese-style.png",
+        "bytes": 5599,
+        "sha256": "aaf1ef6d0c3f8ab4b7a68cce13085b7e652acf6e0b6e81096afcf2e08ff1a3b0",
+        "url": ""
+      }
+    },
+    {
+      "id": "floor-number-thai-style",
+      "name": "Floor Number Thai Style",
+      "kind": "decal",
+      "category": "Level",
+      "revision": 1,
+      "pack": {
+        "file": "packs/floor-number-thai-style.apack",
+        "bytes": 6385,
+        "sha256": "e3c2dd4a4158ce00c4a20757059b66ed1d2ccd9f8240e4f73295e8e96701cd92",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/floor-number-thai-style.png",
+        "bytes": 5246,
+        "sha256": "fdaad539c8c44e167d17d26c6867cd7b897326bc88fd72ef2a78ba7c4dc37430",
+        "url": ""
+      }
+    },
+    {
+      "id": "fragile-label-japanese-style",
+      "name": "Fragile Label Japanese Style",
+      "kind": "decal",
+      "category": "Label",
+      "revision": 1,
+      "pack": {
+        "file": "packs/fragile-label-japanese-style.apack",
+        "bytes": 10723,
+        "sha256": "66613dbcfd81c3bb19d016f41b02a2333ad6d24b5bb7204794ef5ea2dabaab10",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/fragile-label-japanese-style.png",
+        "bytes": 8415,
+        "sha256": "d8d6ad6c3629a5a913e01974ba0a3515766077233bd2ece641d6a7f33006125d",
+        "url": ""
+      }
+    },
+    {
+      "id": "fragile-label-thai-style",
+      "name": "Fragile Label Thai Style",
+      "kind": "decal",
+      "category": "Label",
+      "revision": 1,
+      "pack": {
+        "file": "packs/fragile-label-thai-style.apack",
+        "bytes": 9956,
+        "sha256": "b8d03077725c7906df1e701164ab3d965a8b5ce462db48b0a89e61bd679cc477",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/fragile-label-thai-style.png",
+        "bytes": 7690,
+        "sha256": "f8692f5b4bf18a7646d321e52200ea854d7bc6b110363916e41b53c68e045a17",
+        "url": ""
+      }
+    },
+    {
+      "id": "handle-with-care-japanese-style",
+      "name": "Handle With Care Japanese Style",
+      "kind": "decal",
+      "category": "Label",
+      "revision": 1,
+      "pack": {
+        "file": "packs/handle-with-care-japanese-style.apack",
+        "bytes": 9344,
+        "sha256": "cda871627ab7354cdc44ed966164ad4346e92a9465b78b75b7866d36f668c9de",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/handle-with-care-japanese-style.png",
+        "bytes": 8666,
+        "sha256": "51bdae618fb18aa5c5fce84d86b7d6dbd19b1900675463d06129ecfde15f86b2",
+        "url": ""
+      }
+    },
+    {
+      "id": "hot-warning-plate-japanese-style",
+      "name": "Hot Warning Plate Japanese Style",
+      "kind": "decal",
+      "category": "Hazard",
+      "revision": 1,
+      "pack": {
+        "file": "packs/hot-warning-plate-japanese-style.apack",
+        "bytes": 13023,
+        "sha256": "001c3db1eed5e07b865404261db9a1cc24943245871515497c128ec0b78ae5c2",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/hot-warning-plate-japanese-style.png",
+        "bytes": 12512,
+        "sha256": "8d36d86bd213cd088a70227fa8f417502676815914f3e4cf4b25bd3061c053a1",
+        "url": ""
+      }
+    },
+    {
+      "id": "hot-warning-plate-thai-style",
+      "name": "Hot Warning Plate Thai Style",
+      "kind": "decal",
+      "category": "Hazard",
+      "revision": 1,
+      "pack": {
+        "file": "packs/hot-warning-plate-thai-style.apack",
+        "bytes": 13699,
+        "sha256": "bd800f61c7cc132abb4b9504c03bd89bd03fe53d2595b85a8f4bfc6716997645",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/hot-warning-plate-thai-style.png",
+        "bytes": 11862,
+        "sha256": "d024560a010161d12d1197b956f0255275d52e5f8d37f9ea778f8804b9782772",
+        "url": ""
+      }
+    },
+    {
+      "id": "keep-dry-label-thai-style",
+      "name": "Keep Dry Label Thai Style",
+      "kind": "decal",
+      "category": "Label",
+      "revision": 1,
+      "pack": {
+        "file": "packs/keep-dry-label-thai-style.apack",
+        "bytes": 9450,
+        "sha256": "46e8e108e789562643d180f865564768e4f853e9d32144a6896e7423cb1ff238",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/keep-dry-label-thai-style.png",
+        "bytes": 8802,
+        "sha256": "03ef56838f8e5a5c30616581e3fcdba816b2d4edba603ef9db5455a2d5c116a5",
+        "url": ""
+      }
+    },
+    {
+      "id": "lantern-mark-japanese-style",
+      "name": "Lantern Mark Japanese Style",
+      "kind": "decal",
+      "category": "Wall",
+      "revision": 1,
+      "pack": {
+        "file": "packs/lantern-mark-japanese-style.apack",
+        "bytes": 12077,
+        "sha256": "f72acbd71a69b972c6e3a8eefab0322e266350418470178fdf9820a79c767db1",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/lantern-mark-japanese-style.png",
+        "bytes": 11259,
+        "sha256": "db58073d393a9f2acd2e55dcefdddaa7842a66336efa35fdac232318dffad8aa",
+        "url": ""
+      }
+    },
+    {
+      "id": "level-letter-marker",
+      "name": "Level Letter Marker",
+      "kind": "decal",
+      "category": "Level",
+      "revision": 1,
+      "pack": {
+        "file": "packs/level-letter-marker.apack",
+        "bytes": 4127,
+        "sha256": "0fbd710172c77c655e20c3b1e0eb678e15032af406141b9357a18d22d4dac19e",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/level-letter-marker.png",
+        "bytes": 3596,
+        "sha256": "b7e721eb8feb7e3a0a4a09daa5d3276876fa8c96bc37d57739f9e8631bf06fe2",
+        "url": ""
+      }
+    },
+    {
+      "id": "lift-plate-thai-style",
+      "name": "Lift Plate Thai Style",
+      "kind": "decal",
+      "category": "Exit",
+      "revision": 1,
+      "pack": {
+        "file": "packs/lift-plate-thai-style.apack",
+        "bytes": 6049,
+        "sha256": "346c6ad7859dd3565690e75e693bb47f9b2c255a74ff95a8013983153e5168b6",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/lift-plate-thai-style.png",
+        "bytes": 5350,
+        "sha256": "31ec23ee1f939cb42371dcd2037f629fe0d187d562d461e498adb3fd62f59aee",
+        "url": ""
+      }
+    },
+    {
+      "id": "mind-your-head-bar",
+      "name": "Mind Your Head Bar",
+      "kind": "decal",
+      "category": "Hazard",
+      "revision": 1,
+      "pack": {
+        "file": "packs/mind-your-head-bar.apack",
+        "bytes": 5983,
+        "sha256": "29f492c1a953632d740ea8610b8a6a7375fd4a196234217608ee5f33555bee6f",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/mind-your-head-bar.png",
+        "bytes": 8111,
+        "sha256": "223008f577bf8bf2e4ead756f90adea6332fb6b46d0b0ecaec914b79d7a56f24",
+        "url": ""
+      }
+    },
+    {
+      "id": "mind-your-step-plate-japanese-style",
+      "name": "Mind Your Step Plate Japanese Style",
+      "kind": "decal",
+      "category": "Hazard",
+      "revision": 1,
+      "pack": {
+        "file": "packs/mind-your-step-plate-japanese-style.apack",
+        "bytes": 5879,
+        "sha256": "09d4ccbf3122ac0c018b8364eb6d4bd08e86fbb6b5c5e5b22909702df4c95bc0",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/mind-your-step-plate-japanese-style.png",
+        "bytes": 4440,
+        "sha256": "8dab538bf5214ec8d23c326f245ee8b58a35bab76b3dd79ea744acd3fa581876",
+        "url": ""
+      }
+    },
+    {
+      "id": "mind-your-step-plate-thai-style",
+      "name": "Mind Your Step Plate Thai Style",
+      "kind": "decal",
+      "category": "Hazard",
+      "revision": 1,
+      "pack": {
+        "file": "packs/mind-your-step-plate-thai-style.apack",
+        "bytes": 7208,
+        "sha256": "fef9e0661506e5b5732139929febd63ac0cf7a5f460342302beaab1b890da1e3",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/mind-your-step-plate-thai-style.png",
+        "bytes": 3841,
+        "sha256": "1d324f58679d710c2261ef7d61a3d737e7c0e7f2b289975eddacd889e0ddb7d8",
+        "url": ""
+      }
+    },
+    {
+      "id": "motorcycle-parking-plate-thai-style",
+      "name": "Motorcycle Parking Plate Thai Style",
+      "kind": "decal",
+      "category": "Rule",
+      "revision": 1,
+      "pack": {
+        "file": "packs/motorcycle-parking-plate-thai-style.apack",
+        "bytes": 9656,
+        "sha256": "8d50011f2c5b268821736a8fa333b29c6633e414b7bc8b7e20b4413be057a592",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/motorcycle-parking-plate-thai-style.png",
+        "bytes": 7151,
+        "sha256": "b9b04e20d04b952a844f45e34b03b70484d5faf19d937c71a866d91cd8543a5c",
+        "url": ""
+      }
+    },
+    {
+      "id": "neon-sign-open",
+      "name": "Neon Sign Open",
+      "kind": "decal",
+      "category": "Wall",
+      "revision": 1,
+      "pack": {
+        "file": "packs/neon-sign-open.apack",
+        "bytes": 13799,
+        "sha256": "74a9ef3ec3f2bea9b90d4ce0adb6ea55cc15dece8fe30feb03d3795f461b1bd7",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/neon-sign-open.png",
+        "bytes": 7901,
+        "sha256": "b8acc644901781f5078407edf2dd27d72d2b4f8e1a3302a99d1b24e09247387c",
+        "url": ""
+      }
+    },
+    {
+      "id": "no-entry-plate-japanese-style",
+      "name": "No Entry Plate Japanese Style",
+      "kind": "decal",
+      "category": "Rule",
+      "revision": 1,
+      "pack": {
+        "file": "packs/no-entry-plate-japanese-style.apack",
+        "bytes": 12269,
+        "sha256": "557792f1b566d74664c15d40be291c4a0a93405c0aed50bc451941fec6a5c74f",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/no-entry-plate-japanese-style.png",
+        "bytes": 12552,
+        "sha256": "3bcf8d1d8fe320bba415585760e3a80f4bedd7c98075f3a1eed255cc07bc8e20",
+        "url": ""
+      }
+    },
+    {
+      "id": "no-entry-plate-thai-style",
+      "name": "No Entry Plate Thai Style",
+      "kind": "decal",
+      "category": "Rule",
+      "revision": 1,
+      "pack": {
+        "file": "packs/no-entry-plate-thai-style.apack",
+        "bytes": 11076,
+        "sha256": "139f7661088d5e6a1eaa56c00f6831e65a23b9f3f7304ce8d71efc8d12a95e3f",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/no-entry-plate-thai-style.png",
+        "bytes": 11378,
+        "sha256": "98924fc946c4702458f2f0caeccc0c0079f4065fb952ddab24d3a2a2bfddd420",
+        "url": ""
+      }
+    },
+    {
+      "id": "no-parking-plate-thai-style",
+      "name": "No Parking Plate Thai Style",
+      "kind": "decal",
+      "category": "Rule",
+      "revision": 1,
+      "pack": {
+        "file": "packs/no-parking-plate-thai-style.apack",
+        "bytes": 15989,
+        "sha256": "c13379b835897683fe3a3c3ee52af1efde6c7f7664648f7489ccb30f051a8d89",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/no-parking-plate-thai-style.png",
+        "bytes": 16447,
+        "sha256": "ea15ae71e5aae110ee92479d9f9d522fd13656f258c7f5f61ac3a08375293414",
+        "url": ""
+      }
+    },
+    {
+      "id": "no-smoking-plate-japanese-style",
+      "name": "No Smoking Plate Japanese Style",
+      "kind": "decal",
+      "category": "Rule",
+      "revision": 1,
+      "pack": {
+        "file": "packs/no-smoking-plate-japanese-style.apack",
+        "bytes": 15550,
+        "sha256": "e1e7a23741bc61fa9a74a673f805e180e8c9f34b4bb54c692e374323312ead08",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/no-smoking-plate-japanese-style.png",
+        "bytes": 16630,
+        "sha256": "3b32a3f26b1e01faeeb0643c7eca33b8eb4e5a3d2ad5525228c5e69796d3051d",
+        "url": ""
+      }
+    },
+    {
+      "id": "no-smoking-plate-thai-style",
+      "name": "No Smoking Plate Thai Style",
+      "kind": "decal",
+      "category": "Rule",
+      "revision": 1,
+      "pack": {
+        "file": "packs/no-smoking-plate-thai-style.apack",
+        "bytes": 17134,
+        "sha256": "fcd5e05b7cf6d783ba305363e19572bc1e76b86ac93e1257e310173a71870c82",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/no-smoking-plate-thai-style.png",
+        "bytes": 18167,
+        "sha256": "98cebecf04cb1765ef245800d86ac28fe69cd7ae257e25b2f5f7acb630075d15",
+        "url": ""
+      }
+    },
+    {
+      "id": "open-closed-sign-japanese-style",
+      "name": "Open Closed Sign Japanese Style",
+      "kind": "decal",
+      "category": "Wall",
+      "revision": 1,
+      "pack": {
+        "file": "packs/open-closed-sign-japanese-style.apack",
+        "bytes": 10143,
+        "sha256": "df29e7903d3497131ccc21b532daa26cd337e93d1004ed2758193709ea856a07",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/open-closed-sign-japanese-style.png",
+        "bytes": 8755,
+        "sha256": "fc6d500754f2f56b8811833e244ba74dbbfe5c5360fa34751cb686b8454f6bb4",
+        "url": ""
+      }
+    },
+    {
+      "id": "open-closed-sign-thai-style",
+      "name": "Open Closed Sign Thai Style",
+      "kind": "decal",
+      "category": "Wall",
+      "revision": 1,
+      "pack": {
+        "file": "packs/open-closed-sign-thai-style.apack",
+        "bytes": 7708,
+        "sha256": "4f533b25077eb1f38bb771b9eb9269459b87ca6c9afabacc86bb4837190eed80",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/open-closed-sign-thai-style.png",
+        "bytes": 6750,
+        "sha256": "ee9c02b3c7d0a31634ee08aa5e35f35944c6392ac55895023239a18fffe40acc",
+        "url": ""
+      }
+    },
+    {
+      "id": "parking-bay-number-japanese-style",
+      "name": "Parking Bay Number Japanese Style",
+      "kind": "decal",
+      "category": "Level",
+      "revision": 1,
+      "pack": {
+        "file": "packs/parking-bay-number-japanese-style.apack",
+        "bytes": 4706,
+        "sha256": "ae8892e0e4b808d39544e7a2dcf3736d1b88b1988244ce8704bc800ea4818055",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/parking-bay-number-japanese-style.png",
+        "bytes": 5254,
+        "sha256": "95de1c5144b9711283f44be18597067c90223d5cd8f2634a5eacf739a6f1f57e",
+        "url": ""
+      }
+    },
+    {
+      "id": "parking-bay-number-thai-style",
+      "name": "Parking Bay Number Thai Style",
+      "kind": "decal",
+      "category": "Level",
+      "revision": 1,
+      "pack": {
+        "file": "packs/parking-bay-number-thai-style.apack",
+        "bytes": 6516,
+        "sha256": "663735ef08c4c2e8387d401e60defd17f47bedb68e432b79584f829fbd142822",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/parking-bay-number-thai-style.png",
+        "bytes": 5048,
+        "sha256": "68c4c525f46bf79c841b4bf7105033701261bb3c3e2ccc53f954b3f7c8511630",
+        "url": ""
+      }
+    },
+    {
+      "id": "parking-entrance-plate-japanese-style",
+      "name": "Parking Entrance Plate Japanese Style",
+      "kind": "decal",
+      "category": "Exit",
+      "revision": 1,
+      "pack": {
+        "file": "packs/parking-entrance-plate-japanese-style.apack",
+        "bytes": 5246,
+        "sha256": "cb221baec32255671193c2877ace46205caa9953460b93e1078a89157f167f04",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/parking-entrance-plate-japanese-style.png",
+        "bytes": 5147,
+        "sha256": "5435507e3c1573a1b943b5ab1642397c105698e59621e092b3e7129868616d46",
+        "url": ""
+      }
+    },
+    {
+      "id": "parking-entrance-plate-thai-style",
+      "name": "Parking Entrance Plate Thai Style",
+      "kind": "decal",
+      "category": "Exit",
+      "revision": 1,
+      "pack": {
+        "file": "packs/parking-entrance-plate-thai-style.apack",
+        "bytes": 6575,
+        "sha256": "6b2bd9d2dc394f4c71aac91a50e5a8957c31888a52b956ea97e94ac25c1178e4",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/parking-entrance-plate-thai-style.png",
+        "bytes": 5773,
+        "sha256": "24c039023468634ace06116ab063e54a1b96e525e2fcd73da1196a5ee68ddabd",
+        "url": ""
+      }
+    },
+    {
+      "id": "parking-exit-plate-japanese-style",
+      "name": "Parking Exit Plate Japanese Style",
+      "kind": "decal",
+      "category": "Exit",
+      "revision": 1,
+      "pack": {
+        "file": "packs/parking-exit-plate-japanese-style.apack",
+        "bytes": 4455,
+        "sha256": "37e54c59e9df4c47dd5c39619b1d1c5caa2f087632743b2da04ccc28ca00aa92",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/parking-exit-plate-japanese-style.png",
+        "bytes": 4976,
+        "sha256": "7e5685028204678d3ad8b953d9c55543580bd3f190a9d06a275333ac22c55bf2",
+        "url": ""
+      }
+    },
+    {
+      "id": "parking-exit-plate-thai-style",
+      "name": "Parking Exit Plate Thai Style",
+      "kind": "decal",
+      "category": "Exit",
+      "revision": 1,
+      "pack": {
+        "file": "packs/parking-exit-plate-thai-style.apack",
+        "bytes": 6772,
+        "sha256": "d04f398cab92fdd36c4bfe1f323e8d4c88cb88073f78de10872ff9c9a20d8d75",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/parking-exit-plate-thai-style.png",
+        "bytes": 5725,
+        "sha256": "8b713fb6de39bd91b78c88e64f79b2183f23969be89ebf22b371f730b31d26ad",
+        "url": ""
+      }
+    },
+    {
+      "id": "price-banner-thai-style",
+      "name": "Price Banner Thai Style",
+      "kind": "decal",
+      "category": "Wall",
+      "revision": 1,
+      "pack": {
+        "file": "packs/price-banner-thai-style.apack",
+        "bytes": 6482,
+        "sha256": "c8458f97fccd0a86922aa1e052d3d2120421cbd334bcd9204755580925633bcf",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/price-banner-thai-style.png",
+        "bytes": 4375,
+        "sha256": "165b4083f7154cfe0f38bae20433257892607ec43ff6bd2676b56ebf28d52399",
+        "url": ""
+      }
+    },
+    {
+      "id": "rating-plate-japanese-style",
+      "name": "Rating Plate Japanese Style",
+      "kind": "decal",
+      "category": "Plate",
+      "revision": 1,
+      "pack": {
+        "file": "packs/rating-plate-japanese-style.apack",
+        "bytes": 20989,
+        "sha256": "ddb7874b08dfec1cd8717dd9a7ab1701b1a8233c7fe4a7716d66ce185868dedb",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/rating-plate-japanese-style.png",
+        "bytes": 15111,
+        "sha256": "31f81705f2819184778263008eed5e386fc3f6c0be46b09cfb9c6c4b5c366260",
+        "url": ""
+      }
+    },
+    {
+      "id": "rating-plate-thai-style",
+      "name": "Rating Plate Thai Style",
+      "kind": "decal",
+      "category": "Plate",
+      "revision": 1,
+      "pack": {
+        "file": "packs/rating-plate-thai-style.apack",
+        "bytes": 24549,
+        "sha256": "704ddcb7621f9ff5ae23f924563f8e458389b17065628c4e4fc37e64fd552373",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/rating-plate-thai-style.png",
+        "bytes": 15501,
+        "sha256": "89db3bef6119f6826d93f7a78dd0ed22ab9319d73566e07cadf6b3b5129eee1c",
+        "url": ""
+      }
+    },
+    {
+      "id": "reserved-bay-plate-thai-style",
+      "name": "Reserved Bay Plate Thai Style",
+      "kind": "decal",
+      "category": "Rule",
+      "revision": 1,
+      "pack": {
+        "file": "packs/reserved-bay-plate-thai-style.apack",
+        "bytes": 7116,
+        "sha256": "7a7378ca871fcc803f75e457d933fd97c8a7e4173b345300acc887e622a034a1",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/reserved-bay-plate-thai-style.png",
+        "bytes": 5221,
+        "sha256": "c4e8df506583e2f6c3b671fc68a13ff94ce7358f6291f56b53099e882d0390f8",
+        "url": ""
+      }
+    },
+    {
+      "id": "sale-banner-japanese-style",
+      "name": "Sale Banner Japanese Style",
+      "kind": "decal",
+      "category": "Wall",
+      "revision": 1,
+      "pack": {
+        "file": "packs/sale-banner-japanese-style.apack",
+        "bytes": 5587,
+        "sha256": "13fb0fa9ed5cfb9dac2252f1b8faf71bb3b034e2fea471e9f1ec209dbd0768b0",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/sale-banner-japanese-style.png",
+        "bytes": 4759,
+        "sha256": "dd86ee32c747f29610b9799c0d29510568714cd6f067cc13c315fb835792c50f",
+        "url": ""
+      }
+    },
+    {
+      "id": "serial-number-strip",
+      "name": "Serial Number Strip",
+      "kind": "decal",
+      "category": "Label",
+      "revision": 1,
+      "pack": {
+        "file": "packs/serial-number-strip.apack",
+        "bytes": 8448,
+        "sha256": "7694243a2226b921da0d2ecb6223535b044893d6257e70233904a1b9be1f8409",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/serial-number-strip.png",
+        "bytes": 5061,
+        "sha256": "be3099c7914d90837ea72739a37406f1ef38e847034ed114152fa389f605abd7",
+        "url": ""
+      }
+    },
+    {
+      "id": "shop-sign-banner-japanese-style",
+      "name": "Shop Sign Banner Japanese Style",
+      "kind": "decal",
+      "category": "Wall",
+      "revision": 1,
+      "pack": {
+        "file": "packs/shop-sign-banner-japanese-style.apack",
+        "bytes": 8313,
+        "sha256": "fec248f4df4e39d646d8261450dea745b7b447d4e623af2a513263c2a59eff25",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/shop-sign-banner-japanese-style.png",
+        "bytes": 6241,
+        "sha256": "fede92bdb5b574f0309743637bd688d00d5104840455417cdfac3ade506f2802",
+        "url": ""
+      }
+    },
+    {
+      "id": "shop-sign-banner-thai-style",
+      "name": "Shop Sign Banner Thai Style",
+      "kind": "decal",
+      "category": "Wall",
+      "revision": 1,
+      "pack": {
+        "file": "packs/shop-sign-banner-thai-style.apack",
+        "bytes": 8230,
+        "sha256": "056a34202881213a2da52718fffa9e2834ee1a1c8b101ad9dd59d6191edfb5b8",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/shop-sign-banner-thai-style.png",
+        "bytes": 5704,
+        "sha256": "dfdfab757126d8ba58d1e5b90fc6db90e9f2e7664f6f28edbc79f34f3bd42023",
+        "url": ""
+      }
+    },
+    {
+      "id": "staff-only-plate-japanese-style",
+      "name": "Staff Only Plate Japanese Style",
+      "kind": "decal",
+      "category": "Rule",
+      "revision": 1,
+      "pack": {
+        "file": "packs/staff-only-plate-japanese-style.apack",
+        "bytes": 9267,
+        "sha256": "e5acad351a4f73c9dcdec5b08b8485a037a7145d4892f99faf064c7a0890fb3d",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/staff-only-plate-japanese-style.png",
+        "bytes": 6402,
+        "sha256": "291ab1928cc4395809424c5299f102856ba66f4951f7c448378cbe76d65c62e6",
+        "url": ""
+      }
+    },
+    {
+      "id": "staff-only-plate-thai-style",
+      "name": "Staff Only Plate Thai Style",
+      "kind": "decal",
+      "category": "Rule",
+      "revision": 1,
+      "pack": {
+        "file": "packs/staff-only-plate-thai-style.apack",
+        "bytes": 6678,
+        "sha256": "adbe2089cd7410318d9576a9a31921ad9f595f1f0cff55ff3ecadecaf05795ad",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/staff-only-plate-thai-style.png",
+        "bytes": 4500,
+        "sha256": "33e44d9b627efdd6fcd3d91eced77c411a5b1adf520582777cbb423e254ba95f",
+        "url": ""
+      }
+    },
+    {
+      "id": "stairs-plate-japanese-style",
+      "name": "Stairs Plate Japanese Style",
+      "kind": "decal",
+      "category": "Exit",
+      "revision": 1,
+      "pack": {
+        "file": "packs/stairs-plate-japanese-style.apack",
+        "bytes": 7366,
+        "sha256": "d4c2b2bc44c46a4ac40197cfc51b55d78366e05dea31c4b01ca4f6e4c61e134b",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/stairs-plate-japanese-style.png",
+        "bytes": 6591,
+        "sha256": "f22407c13eecdcfb328acf0daa9ece02494b645d85f165869f6ad02151c36aa0",
+        "url": ""
+      }
+    },
+    {
+      "id": "stairs-plate-thai-style",
+      "name": "Stairs Plate Thai Style",
+      "kind": "decal",
+      "category": "Exit",
+      "revision": 1,
+      "pack": {
+        "file": "packs/stairs-plate-thai-style.apack",
+        "bytes": 6052,
+        "sha256": "b654573621bfdcd5036296d5180dbf6180e86f94b1519e35a76ee225665976a5",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/stairs-plate-thai-style.png",
+        "bytes": 5585,
+        "sha256": "60871b5d736b4bf2184e8e72812ed2ec987cadb1eeb45c70ae1df2a39ed12826",
+        "url": ""
+      }
+    },
+    {
+      "id": "toilet-plate-japanese-style",
+      "name": "Toilet Plate Japanese Style",
+      "kind": "decal",
+      "category": "Exit",
+      "revision": 1,
+      "pack": {
+        "file": "packs/toilet-plate-japanese-style.apack",
+        "bytes": 8052,
+        "sha256": "317a28eec08273d0591951002374b18ab3a22bf3aeb1723a13dada9a120199d0",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/toilet-plate-japanese-style.png",
+        "bytes": 6819,
+        "sha256": "5f28216beb8ac2a69ae9e9b8828c376e60e912a6cf72b1f55d5319f207ea043f",
+        "url": ""
+      }
+    },
+    {
+      "id": "toilet-plate-thai-style",
+      "name": "Toilet Plate Thai Style",
+      "kind": "decal",
+      "category": "Exit",
+      "revision": 1,
+      "pack": {
+        "file": "packs/toilet-plate-thai-style.apack",
+        "bytes": 7833,
+        "sha256": "c998d43202429ec60e298a523cb7b697b4292133e8f16971b9e26bce7800f23a",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/toilet-plate-thai-style.png",
+        "bytes": 6755,
+        "sha256": "25c27a321aceeb442d7966a9c9a08d8cbdac387f546c31e34f455ee8d6b72d4a",
+        "url": ""
+      }
+    },
+    {
+      "id": "under-construction-plate-japanese-style",
+      "name": "Under Construction Plate Japanese Style",
+      "kind": "decal",
+      "category": "Hazard",
+      "revision": 1,
+      "pack": {
+        "file": "packs/under-construction-plate-japanese-style.apack",
+        "bytes": 5738,
+        "sha256": "0aea5c1cb5ca9a62eef92ee71c738949fb25a11d207a7c055739688c7fe6e0fa",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/under-construction-plate-japanese-style.png",
+        "bytes": 5070,
+        "sha256": "b91087ade747f45d356e95b516e42662dd9a25f9df9dda69304065bf367ff849",
+        "url": ""
+      }
+    },
+    {
+      "id": "under-construction-plate-thai-style",
+      "name": "Under Construction Plate Thai Style",
+      "kind": "decal",
+      "category": "Hazard",
+      "revision": 1,
+      "pack": {
+        "file": "packs/under-construction-plate-thai-style.apack",
+        "bytes": 9036,
+        "sha256": "ab72766d073c54a0bd850396fbcc32e001b5ccaea260d6506f086d560b7eafd6",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/under-construction-plate-thai-style.png",
+        "bytes": 4875,
+        "sha256": "3c418eb97707f660f0c30c7f38fd49df42daf8f1e7787910a2a4a9b6684532d0",
+        "url": ""
+      }
+    },
+    {
+      "id": "vehicle-caution-plate-japanese-style",
+      "name": "Vehicle Caution Plate Japanese Style",
+      "kind": "decal",
+      "category": "Hazard",
+      "revision": 1,
+      "pack": {
+        "file": "packs/vehicle-caution-plate-japanese-style.apack",
+        "bytes": 7318,
+        "sha256": "c98d5e998f35e64b0fa4a73339e4c897d503e456e7c3c09e5913de51bbb61e39",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/vehicle-caution-plate-japanese-style.png",
+        "bytes": 5999,
+        "sha256": "c3222d250eb1f52ee4ec7669a8eee5ac24a93593479d0a98ba1e5bfdbd252525",
+        "url": ""
+      }
+    },
+    {
+      "id": "wet-floor-plate-japanese-style",
+      "name": "Wet Floor Plate Japanese Style",
+      "kind": "decal",
+      "category": "Hazard",
+      "revision": 1,
+      "pack": {
+        "file": "packs/wet-floor-plate-japanese-style.apack",
+        "bytes": 15233,
+        "sha256": "76a7ec247a5f9622db5b302fde065355324b856a7a22c89e58319c19d661b778",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/wet-floor-plate-japanese-style.png",
+        "bytes": 13512,
+        "sha256": "0971cdf302e0459165157b2368396d2903f8cef2a30cecf1baf6dd464b4463b0",
+        "url": ""
+      }
+    },
+    {
+      "id": "wet-floor-plate-thai-style",
+      "name": "Wet Floor Plate Thai Style",
+      "kind": "decal",
+      "category": "Hazard",
+      "revision": 1,
+      "pack": {
+        "file": "packs/wet-floor-plate-thai-style.apack",
+        "bytes": 13005,
+        "sha256": "00aa558f6c2ff9f8a8b45fa7994802f0168c78b91b990564afd7a8806fbdc985",
+        "url": ""
+      },
+      "thumb": {
+        "file": "thumbs/wet-floor-plate-thai-style.png",
+        "bytes": 11798,
+        "sha256": "e3175c344d51196d88f1e98167fb3d79d18e43a1276719ec88d0b1deeb9f17fd",
         "url": ""
       }
     }
