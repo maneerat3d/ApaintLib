@@ -2,7 +2,7 @@
   "format": 1,
   "name": "APaint content library",
   "author": "Candle 3D",
-  "revision": 17,
+  "revision": 18,
   "license": "CC-BY-4.0",
   "items": [
     {
@@ -922,11 +922,11 @@
       "name": "Anodised Aluminium Blue",
       "kind": "material",
       "category": "Metal",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/anodised-aluminium-blue.apack",
-        "bytes": 61574,
-        "sha256": "049f30f73982b37796d4d5a3f77d9920f854c4c10af44bb3dffd49ef8fe0c8f4",
+        "bytes": 61578,
+        "sha256": "c834559fe986393b167a58c2a837e66fb27aafe8ed506d8e12d6a482311ea55c",
         "url": ""
       },
       "thumb": {
@@ -941,11 +941,11 @@
       "name": "Bamboo Strip",
       "kind": "material",
       "category": "Wood",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/bamboo-strip.apack",
-        "bytes": 53049,
-        "sha256": "45cb5d94408b11859790bc44bf2fd1b37fc3291faccb9adc6bc0ff44f2551ce7",
+        "bytes": 53051,
+        "sha256": "ad3030b0ae59fc19ab7f22cd572e6b04e4131d6528ca6e0325d1fa0f3e2df919",
         "url": ""
       },
       "thumb": {
@@ -960,11 +960,11 @@
       "name": "Beach Sand Ripples",
       "kind": "material",
       "category": "Ground",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/beach-sand-ripples.apack",
-        "bytes": 140084,
-        "sha256": "c002333b92210a8949b519cfca86f1534afd5c10d1340a9eff37d69cf26df167",
+        "bytes": 140085,
+        "sha256": "243212b5284ec5a0eedd95425b970c7d34604d382166ba0f203ec5ed3d20db8c",
         "url": ""
       },
       "thumb": {
@@ -979,11 +979,11 @@
       "name": "Birch Plywood",
       "kind": "material",
       "category": "Wood",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/birch-plywood.apack",
-        "bytes": 29761,
-        "sha256": "9a26f024dcb8d641357770986ddff3dd52c0eb78da5d4737040305c94a53069a",
+        "bytes": 29760,
+        "sha256": "4ac884e1e6fc5f125e2b6dc036249da609b485fc8da7df884b2ac0f5be490e6f",
         "url": ""
       },
       "thumb": {
@@ -998,11 +998,11 @@
       "name": "Black Gold Marble",
       "kind": "material",
       "category": "Stone",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/black-gold-marble.apack",
-        "bytes": 76461,
-        "sha256": "fcce6afe53cda8b3e708186f5753344fa479d178f5df4265a00439c2e73fa783",
+        "bytes": 76465,
+        "sha256": "1eec7323d75815c5c50e7728e34eb787f8a6bcc2515d2f01fe3e7cd456c20313",
         "url": ""
       },
       "thumb": {
@@ -1017,11 +1017,11 @@
       "name": "Blued Steel",
       "kind": "material",
       "category": "Metal",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/blued-steel.apack",
-        "bytes": 67643,
-        "sha256": "77a5da652132a2c15c0c3f04862a8b003c22cf985f420dd3284b63657b7a4dbd",
+        "bytes": 67646,
+        "sha256": "cd38bd094155df72834be926ba1c131b042ce1a5256f2c39d7481eb1754e9915",
         "url": ""
       },
       "thumb": {
@@ -1036,11 +1036,11 @@
       "name": "Board-Formed Concrete",
       "kind": "material",
       "category": "Stone",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/board-formed-concrete.apack",
-        "bytes": 91370,
-        "sha256": "b8e8413de02b3add79485bb29f12ac9eeaace9a391495e11e086936426618cf7",
+        "bytes": 91372,
+        "sha256": "8f1d537e16ee6e18f281c8b83a18063c32115179efd983dde0cc8fc41a0cdc13",
         "url": ""
       },
       "thumb": {
@@ -1055,11 +1055,11 @@
       "name": "Burlap Sack",
       "kind": "material",
       "category": "Fabric",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/burlap-sack.apack",
         "bytes": 68607,
-        "sha256": "27cb231bf70ab246bb72a718df6f1310cec34b97cb4a402e19d889e0bb92316b",
+        "sha256": "ea2b7e7a6b4d8be3a7ae34c5251699fd07233f42c967374e77ee60b267c8d474",
         "url": ""
       },
       "thumb": {
@@ -1074,11 +1074,11 @@
       "name": "Carbon Fibre Twill",
       "kind": "material",
       "category": "Fabric",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/carbon-fibre-twill.apack",
-        "bytes": 111341,
-        "sha256": "55da1de298c7944f277c1f4babc45ac320e9b585c8d0dae0885fe6fd01532f22",
+        "bytes": 111345,
+        "sha256": "19ef86c21160c5b2facc98d03a318304e5bd13f2f94b7bf668fcb2854249769b",
         "url": ""
       },
       "thumb": {
@@ -1093,11 +1093,11 @@
       "name": "Cast Iron Pitted",
       "kind": "material",
       "category": "Metal",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/cast-iron-pitted.apack",
-        "bytes": 68870,
-        "sha256": "a94c239bb99f0d19a5360d3a764e7f8fa5ccfe63260b0be4af34d5dd9d3798fd",
+        "bytes": 68874,
+        "sha256": "09f52f17e93a5c601307b5e3a59247668a1fbd6577358f950964fb58f3f9d4f4",
         "url": ""
       },
       "thumb": {
@@ -1112,11 +1112,11 @@
       "name": "Cedar Shingles",
       "kind": "material",
       "category": "Wood",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/cedar-shingles.apack",
         "bytes": 83345,
-        "sha256": "5cfb0d4a25da1fb0c81560a93ee03fb79808894485e501400e769283b8971baf",
+        "sha256": "8262964b06f5cb56445420d2ed6adeaa00f9c977e73ad8a75786cb73dc80e86c",
         "url": ""
       },
       "thumb": {
@@ -1131,11 +1131,11 @@
       "name": "Cobblestone Street",
       "kind": "material",
       "category": "Stone",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/cobblestone-street.apack",
         "bytes": 139371,
-        "sha256": "96a84ee387b9b3afc8166a1cea44b714fe2a1fdd6d832b89bed8a93c7b4a2b9b",
+        "sha256": "074b6fcfe336b945a31f501a8c8892c5671a8d2a42e044a94fe03691177d6827",
         "url": ""
       },
       "thumb": {
@@ -1150,11 +1150,11 @@
       "name": "Corrugated Iron Sheet",
       "kind": "material",
       "category": "Metal",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/corrugated-iron-sheet.apack",
-        "bytes": 63299,
-        "sha256": "6227f4d5773e8fc9f11da9b9075b3fdd23db267677a24ed8fff5c010680cf483",
+        "bytes": 63300,
+        "sha256": "9d68241ff317fbd43607c9c6ba6829483ac24c786048ee63e7ba6b367c925e7e",
         "url": ""
       },
       "thumb": {
@@ -1169,11 +1169,11 @@
       "name": "Diamond Plate",
       "kind": "material",
       "category": "Metal",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/diamond-plate.apack",
-        "bytes": 117017,
-        "sha256": "fc9db8e5df54b29d7238b09078cebfe19c9614d73a87e97ddab21f14649ab508",
+        "bytes": 117019,
+        "sha256": "f91f5faf166ce9adda677fb366ab88c0be5231d782075209714c815f1bc76330",
         "url": ""
       },
       "thumb": {
@@ -1188,11 +1188,11 @@
       "name": "Dry Cracked Mud",
       "kind": "material",
       "category": "Ground",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/dry-cracked-mud.apack",
-        "bytes": 100884,
-        "sha256": "b1e6059c7006917bb86092e61249207109547ff50d19a6135ba3dd73ff81ed53",
+        "bytes": 100888,
+        "sha256": "5635d8bec3850f0339bf0fa25bf5e1cd87550c995589bddea45d98c2e7d957f7",
         "url": ""
       },
       "thumb": {
@@ -1207,11 +1207,11 @@
       "name": "Ebony Polished",
       "kind": "material",
       "category": "Wood",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/ebony-polished.apack",
-        "bytes": 43313,
-        "sha256": "1359a22835a53bb013f97daadc3c0543db5ff7d85ec0b274490470838b7ecd4f",
+        "bytes": 43316,
+        "sha256": "718ab8d6bca341a9107758aee64cd4643b45cfb563e4d3234a2635f9612e8414",
         "url": ""
       },
       "thumb": {
@@ -1226,11 +1226,11 @@
       "name": "Forest Floor Litter",
       "kind": "material",
       "category": "Ground",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/forest-floor-litter.apack",
-        "bytes": 96420,
-        "sha256": "cb8c0d9331d304f90b654539f78d00ed4186b8cad6c305273056ea3ff773fcf8",
+        "bytes": 96423,
+        "sha256": "bccb69815142549e9b2f79c6249b468b73ab55ddb8198b6c8314f3b28c033276",
         "url": ""
       },
       "thumb": {
@@ -1245,11 +1245,11 @@
       "name": "Gravel Path",
       "kind": "material",
       "category": "Ground",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/gravel-path.apack",
-        "bytes": 140986,
-        "sha256": "94813ac800567c69cd01c764e70ccd2800a609b946926f46dbf400f28c813c1d",
+        "bytes": 140988,
+        "sha256": "3f2026a5b7537e494e32834d63f61aea5f69e4e962d4ab5bafe433d3bd39e17e",
         "url": ""
       },
       "thumb": {
@@ -1264,11 +1264,11 @@
       "name": "Hammered Copper",
       "kind": "material",
       "category": "Metal",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/hammered-copper.apack",
-        "bytes": 88153,
-        "sha256": "fdc9bc3ac59c4910699fd4a601e80370b5407e917e5eddef449c57d06c354869",
+        "bytes": 88155,
+        "sha256": "3806788a0268ca3ef015fca10ce895480f73e2c6c3c75fe4fa57dcb879a0a23a",
         "url": ""
       },
       "thumb": {
@@ -1283,11 +1283,11 @@
       "name": "Herringbone Parquet",
       "kind": "material",
       "category": "Wood",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/herringbone-parquet.apack",
-        "bytes": 105064,
-        "sha256": "5b5fcaea2ff2a5173fac5a92ddf1a69067cebeaac2e167334b7b699f2d4ee68a",
+        "bytes": 105065,
+        "sha256": "feb33458e28f69f7382c17ed12cd83cb29e7f5235016e723b6a9b63385c9b7de",
         "url": ""
       },
       "thumb": {
@@ -1302,11 +1302,11 @@
       "name": "Herringbone Tweed",
       "kind": "material",
       "category": "Fabric",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/herringbone-tweed.apack",
-        "bytes": 68115,
-        "sha256": "e38f1d6d0aff0312d5f6281fd97262576021a57c066222b157f1fc8e45d4ceb4",
+        "bytes": 68116,
+        "sha256": "37e70a175f4c33f016f3afd61bc8bf2139a891a1c99dc846de5d31d471dad55b",
         "url": ""
       },
       "thumb": {
@@ -1321,11 +1321,11 @@
       "name": "Hex Mosaic Tiles",
       "kind": "material",
       "category": "Stone",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/hex-mosaic-tiles.apack",
-        "bytes": 100709,
-        "sha256": "cba7786ff664324c70d5be1e2cdce300bb17686e4e4cec7ffb709eb7ed9eef61",
+        "bytes": 100711,
+        "sha256": "d831e1424257478784980bbaa504e72ad1802394489c8d62ae4009442e513406",
         "url": ""
       },
       "thumb": {
@@ -1340,11 +1340,11 @@
       "name": "Honed Travertine",
       "kind": "material",
       "category": "Stone",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/honed-travertine.apack",
-        "bytes": 86448,
-        "sha256": "db3ea46e0c65cd7c0be46e5296be2d4a593829c995279a696b869accdd560c3e",
+        "bytes": 86451,
+        "sha256": "0e10ac4d81a8b53f11c037ecaf2cefefaab6a4eb66ef4d08f197fc2c25b1114c",
         "url": ""
       },
       "thumb": {
@@ -1359,11 +1359,11 @@
       "name": "Linen Canvas",
       "kind": "material",
       "category": "Fabric",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/linen-canvas.apack",
         "bytes": 68797,
-        "sha256": "a7d1ace0bcdf177f7f0ad9ad21a5ce750f9aa1ff367a6716349e200287716071",
+        "sha256": "8ab6ce9e51933ecd1b8dfa08f492a7fe4a8fc7985930efcff54419f24ef77276",
         "url": ""
       },
       "thumb": {
@@ -1378,11 +1378,11 @@
       "name": "Mahogany Gloss",
       "kind": "material",
       "category": "Wood",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/mahogany-gloss.apack",
-        "bytes": 65374,
-        "sha256": "7ec796be6f07301991eea45d6c845a31771128ed177963c4569714dfd6eeca8c",
+        "bytes": 65376,
+        "sha256": "d6ea0d0c23b9e288e683879b849629485ae485b8691180f46a02a14dde5d2d61",
         "url": ""
       },
       "thumb": {
@@ -1397,11 +1397,11 @@
       "name": "Maple Butcher Block",
       "kind": "material",
       "category": "Wood",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/maple-butcher-block.apack",
-        "bytes": 99573,
-        "sha256": "012d475df9c734c1c92e69ca5860d9d43ee8b2b005812a9399b0e5aa7bc29ebe",
+        "bytes": 99574,
+        "sha256": "87468df1f0f48a270a20c911a1ea81641dc073a2c98546a1d5caf4f03b65cb8f",
         "url": ""
       },
       "thumb": {
@@ -1416,11 +1416,11 @@
       "name": "Oak Plank Floor",
       "kind": "material",
       "category": "Wood",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/oak-plank-floor.apack",
-        "bytes": 105753,
-        "sha256": "a7f8e6929927ce79cd407913541930b1ea4ab96ba4950a6ef209af33b88c8486",
+        "bytes": 105754,
+        "sha256": "7eb14deacdc653f54b20d7a3a40c936a8fb1c849250b6e13e958438e71bd3f4f",
         "url": ""
       },
       "thumb": {
@@ -1435,11 +1435,11 @@
       "name": "Perforated Sheet",
       "kind": "material",
       "category": "Metal",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/perforated-sheet.apack",
-        "bytes": 77789,
-        "sha256": "208d1267b6824f54a740eade6fb09534079a0d51e422d2f3ff3f030d5972b845",
+        "bytes": 77792,
+        "sha256": "f093aca2fc29a198b6a1b41a756694bb09f197d6f81594fc74b66ba9434d3627",
         "url": ""
       },
       "thumb": {
@@ -1454,11 +1454,11 @@
       "name": "Pine Boards",
       "kind": "material",
       "category": "Wood",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/pine-boards.apack",
         "bytes": 91474,
-        "sha256": "616b6b1edd66cfefb9e074780649ab75e37285d7560613b188bd9bf1c42a6a31",
+        "sha256": "5c1888a95129d98613df301306749a33dd9bfefd212795e83308bb39a1b49afc",
         "url": ""
       },
       "thumb": {
@@ -1473,11 +1473,11 @@
       "name": "Quilted Leather",
       "kind": "material",
       "category": "Fabric",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/quilted-leather.apack",
         "bytes": 132908,
-        "sha256": "b22d34a3851ace687d02c4e5f65d5006fb017b95392c44ec79e6416efe363d08",
+        "sha256": "8cf2d340196d907578745506dc4fc81b82f5dd19b2f3fb8de7492aa65981fb95",
         "url": ""
       },
       "thumb": {
@@ -1492,11 +1492,11 @@
       "name": "Red Brick Running Bond",
       "kind": "material",
       "category": "Stone",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/red-brick-running-bond.apack",
-        "bytes": 148516,
-        "sha256": "05788137e63315a5b44d27973f738c9437d3048486c74eed96323b10ef9efd56",
+        "bytes": 148519,
+        "sha256": "b75655b2cae829bd235ee2867bd76feba2499309d0fef43838b2ff517047ece4",
         "url": ""
       },
       "thumb": {
@@ -1511,11 +1511,11 @@
       "name": "Red Quarry Tiles",
       "kind": "material",
       "category": "Stone",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/red-quarry-tiles.apack",
-        "bytes": 63981,
-        "sha256": "32b7ed1af27f2e722e02652b8f991324b8c6f77a3e0c7605e428ff57a0af598e",
+        "bytes": 63983,
+        "sha256": "8e5d43c95ce49cecb2a8e9fe8f28a58aa662ecfc5740b6e00f5fcc9db9f67f99",
         "url": ""
       },
       "thumb": {
@@ -1530,11 +1530,11 @@
       "name": "Slate Tiles",
       "kind": "material",
       "category": "Stone",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/slate-tiles.apack",
         "bytes": 91370,
-        "sha256": "c482ebb82d1037ed5fe926f72b5930004ca253802bc071298d552af1aa4e1732",
+        "sha256": "d74c38c739b12b67373bb513eca5916fb3640f094554c68a75729a284e69ad58",
         "url": ""
       },
       "thumb": {
@@ -1549,11 +1549,11 @@
       "name": "Subway Tile White",
       "kind": "material",
       "category": "Stone",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/subway-tile-white.apack",
-        "bytes": 28932,
-        "sha256": "09fdb8fd7bf4eb1aec37745710e829db11448b42d6d8e3945d8f0357b5ad54a5",
+        "bytes": 28934,
+        "sha256": "3546b842003ed62f1392d86472f4944b727be7b7c9d847cf2c0d10e13f94485e",
         "url": ""
       },
       "thumb": {
@@ -1568,11 +1568,11 @@
       "name": "Teak Deck",
       "kind": "material",
       "category": "Wood",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/teak-deck.apack",
-        "bytes": 49588,
-        "sha256": "563fac7a03ae44104c654dcd9a60cf50beeee9d01729b8652b3f819f05b6aaf1",
+        "bytes": 49590,
+        "sha256": "c7136eaf622e42b308720161d62c26eb1b0e952ce5f7754aaf6b40615465a0c7",
         "url": ""
       },
       "thumb": {
@@ -1587,11 +1587,11 @@
       "name": "Titanium Heat Tint",
       "kind": "material",
       "category": "Metal",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/titanium-heat-tint.apack",
-        "bytes": 107191,
-        "sha256": "2d3ae9a37de24ce5dfd5bba2fbe5130561df1686807275a0b7bd5402b681808d",
+        "bytes": 107195,
+        "sha256": "08d435e509b6f1b384a2349e1ddc6f9e6b1488916fb97bc1f7ab3c25b96cc44a",
         "url": ""
       },
       "thumb": {
@@ -1606,11 +1606,11 @@
       "name": "Walnut Veneer",
       "kind": "material",
       "category": "Wood",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/walnut-veneer.apack",
-        "bytes": 62822,
-        "sha256": "d4ccac60d5b7408e64bffaed613518aea2acc9960b80165889c7af164027d6e3",
+        "bytes": 62823,
+        "sha256": "a1117062a5fe3fc2ad277f7e69e0b18a567899c6c57b3644f3ee3e81ed9b119b",
         "url": ""
       },
       "thumb": {
@@ -1625,11 +1625,11 @@
       "name": "Wrought Iron Forged",
       "kind": "material",
       "category": "Metal",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/wrought-iron-forged.apack",
-        "bytes": 78102,
-        "sha256": "0939f0571686e6963b6bef69ccd296a09179e9b26dbca41dd8df1d51cd4d9079",
+        "bytes": 78104,
+        "sha256": "135d9cb5310a05f84e3f9c09e1062de7c98241b55b5ab20e969667fb24f51f67",
         "url": ""
       },
       "thumb": {
@@ -1834,11 +1834,11 @@
       "name": "Barrel Roof Tiles",
       "kind": "material",
       "category": "Stone",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/barrel-roof-tiles.apack",
-        "bytes": 53426,
-        "sha256": "fcd2d39e09e1a00e25dbe7398a97fb23362d1ff97605a7c52d5db6687ab73ccc",
+        "bytes": 53913,
+        "sha256": "3729c9faa957e49aa35f772f99cdec425612048887a106438bdc3f9557177b46",
         "url": ""
       },
       "thumb": {
@@ -1853,11 +1853,11 @@
       "name": "Checker Marble Floor",
       "kind": "material",
       "category": "Stone",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/checker-marble-floor.apack",
-        "bytes": 66038,
-        "sha256": "47bd672d8bfd11db4e8532bdf2a0b6563bb91b3184b0471755bd28a5c06b258b",
+        "bytes": 66737,
+        "sha256": "26ca63c14249aa912fb4c2f8f259c76186f1a40aea01b11cbb9516b94bb5a9a5",
         "url": ""
       },
       "thumb": {
@@ -1872,11 +1872,11 @@
       "name": "Chevron Paving",
       "kind": "material",
       "category": "Stone",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/chevron-paving.apack",
-        "bytes": 137069,
-        "sha256": "ec89ad33ed539ce2ce96c6a42a96abe6197bcbd33ed8741a3ebafb407e25c1c4",
+        "bytes": 137986,
+        "sha256": "be8984eb364ac60a648e50ba70880ac9c92765d1a37bb3d2d54e42cb77a3d8f2",
         "url": ""
       },
       "thumb": {
@@ -1891,11 +1891,11 @@
       "name": "Corduroy",
       "kind": "material",
       "category": "Fabric",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/corduroy.apack",
-        "bytes": 142670,
-        "sha256": "ee2f13c50452f0fe8bbf7032390cfd67236c7b3c56b7c3ae9b8aea77e73935b3",
+        "bytes": 143082,
+        "sha256": "93f1ba6aab317fc7a8a005f1347564de7056d65fcaf8f56a12af5e84d7bb4fa8",
         "url": ""
       },
       "thumb": {
@@ -1910,11 +1910,11 @@
       "name": "Crocodile Leather",
       "kind": "material",
       "category": "Fabric",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/crocodile-leather.apack",
-        "bytes": 115110,
-        "sha256": "a7232088931740e263049e05055b6ee7c015299aa0f5589cb952d1acd99ac894",
+        "bytes": 115464,
+        "sha256": "81771312435891537b6b8a030b87fe242a796446dfa543c1893b9e3e83a05119",
         "url": ""
       },
       "thumb": {
@@ -1929,11 +1929,11 @@
       "name": "Driftwood Silver",
       "kind": "material",
       "category": "Wood",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/driftwood-silver.apack",
-        "bytes": 138231,
-        "sha256": "0aa40e5c27c531b0f229bbeb68b12d6f484a05bd416ed6b4ba86f9b952ccdf9a",
+        "bytes": 139771,
+        "sha256": "c99540f44ff3f0cd91ee13f9add9c5b06f6aefde2b544ddf9d2f4c5d3226b5ef",
         "url": ""
       },
       "thumb": {
@@ -1948,11 +1948,11 @@
       "name": "Expanded Metal Mesh",
       "kind": "material",
       "category": "Metal",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/expanded-metal-mesh.apack",
-        "bytes": 133949,
-        "sha256": "5fc29058564c048007be7e2c5959eb04e4954e459a82ee91dc0859ad0fbce91d",
+        "bytes": 136223,
+        "sha256": "2f5bbefa445d96a56df0bfbb8dfbfdd772d04edb4f7906f4ad31fb278f6627c5",
         "url": ""
       },
       "thumb": {
@@ -1967,11 +1967,11 @@
       "name": "Exposed Aggregate",
       "kind": "material",
       "category": "Stone",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/exposed-aggregate.apack",
-        "bytes": 62418,
-        "sha256": "171c52482ca0cb55084c361472e6789a76d88316894a70fcc66990771c43b60d",
+        "bytes": 62545,
+        "sha256": "289304aff4a3ee0a9908c0fd5f14f9e13b708809754e2d5faa1e496c5577dd74",
         "url": ""
       },
       "thumb": {
@@ -1986,11 +1986,11 @@
       "name": "Flagstone Paving",
       "kind": "material",
       "category": "Stone",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/flagstone-paving.apack",
-        "bytes": 106816,
-        "sha256": "521eb36d94bb8a48ac2d634e684b1f1f5564b779a2a5e890db5674f372641607",
+        "bytes": 107595,
+        "sha256": "b018015cb7eaac613044533d0c5a3443dea16d003be82525fdf3b79501835ce3",
         "url": ""
       },
       "thumb": {
@@ -2005,11 +2005,11 @@
       "name": "Frozen Ice Cracks",
       "kind": "material",
       "category": "Ground",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/frozen-ice-cracks.apack",
-        "bytes": 100215,
-        "sha256": "4c0b8d1ddc79cc250f3157aed143ac179b8ccc8d72184e83f922450b50d9ef96",
+        "bytes": 100599,
+        "sha256": "874f80d70144abb773def83ca5bd96d73fd191514c39e11f7cb90cc7229d5aca",
         "url": ""
       },
       "thumb": {
@@ -2024,11 +2024,11 @@
       "name": "Gold Leaf Cracked",
       "kind": "material",
       "category": "Metal",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/gold-leaf-cracked.apack",
-        "bytes": 97407,
-        "sha256": "2b9e28adbc89e05a2a00b76a8159c21deecb03a877e6ca8706de7dd2c065f57e",
+        "bytes": 97807,
+        "sha256": "97c2d376b22d56cb58b7940b3e02d7f7c3d7801ae3db28a87d84ba6bdee5421e",
         "url": ""
       },
       "thumb": {
@@ -2043,11 +2043,11 @@
       "name": "Herringbone Brick",
       "kind": "material",
       "category": "Stone",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/herringbone-brick.apack",
-        "bytes": 136341,
-        "sha256": "86dd1e22d7cfa34a6d5b1fbabe41e5a0c8c57f685469028037fa7f3069cfd7e1",
+        "bytes": 136744,
+        "sha256": "2e1b34ce877d8cdaec65d1c6cdfd324de76e71378d5516b0b87db5604079d13d",
         "url": ""
       },
       "thumb": {
@@ -2062,11 +2062,11 @@
       "name": "Knurled Grip",
       "kind": "material",
       "category": "Metal",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/knurled-grip.apack",
-        "bytes": 64963,
-        "sha256": "be94a238078c58dcbd8a92ef73db5c560623c4f48bf4cb442f7d6330e977d632",
+        "bytes": 65240,
+        "sha256": "80a6d0f1b95053c31d79524ffec4e01c0bf189075ff1c81923bd9513b17234ee",
         "url": ""
       },
       "thumb": {
@@ -2081,11 +2081,11 @@
       "name": "Lava Crust",
       "kind": "material",
       "category": "Ground",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/lava-crust.apack",
-        "bytes": 109036,
-        "sha256": "e05d8a01f5cfa6787d428c60df041bec8dc5f98c0dd619266ac358c51622f596",
+        "bytes": 109497,
+        "sha256": "0f47fbe180b1ea1744045896c4489c9a58c73ad56f08d6fdf30c2adede8dea32",
         "url": ""
       },
       "thumb": {
@@ -2100,11 +2100,11 @@
       "name": "Lawn Grass",
       "kind": "material",
       "category": "Ground",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/lawn-grass.apack",
-        "bytes": 79479,
-        "sha256": "352e6be3dd1ca796cdfde1f9b8169fcdccbc6f21029c377ea7c24d8492bbc391",
+        "bytes": 80086,
+        "sha256": "ca10a59bc0d511876ec6cef26b5a50ea236189ce1f5861693c5e69c242ff9eb2",
         "url": ""
       },
       "thumb": {
@@ -2119,11 +2119,11 @@
       "name": "Layered Sandstone",
       "kind": "material",
       "category": "Stone",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/layered-sandstone.apack",
-        "bytes": 51729,
-        "sha256": "2ce6a963cbc0d64ae7bb669ae7d51f8a2e7d245b3e61794b755b7864efe469b8",
+        "bytes": 51778,
+        "sha256": "9acf046a58dd03aeb095b7ab2a2fc7d34d5b881557492a47ebe9665783243bc0",
         "url": ""
       },
       "thumb": {
@@ -2138,11 +2138,11 @@
       "name": "Limed Oak",
       "kind": "material",
       "category": "Wood",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/limed-oak.apack",
-        "bytes": 112199,
-        "sha256": "3ed1928f3630a01bd4daa0fcf719f79fa824fab25380c554b0e38d5cd8c40957",
+        "bytes": 113318,
+        "sha256": "7cff423cf6182c01320c52831794d50640b7b3e352f397794c347397d1baa3f4",
         "url": ""
       },
       "thumb": {
@@ -2157,11 +2157,11 @@
       "name": "Limestone Ashlar",
       "kind": "material",
       "category": "Stone",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/limestone-ashlar.apack",
-        "bytes": 63645,
-        "sha256": "ebf40c8a1ac8da849c78eb81683d386a33ebe36d60cb680301516f701782fe3b",
+        "bytes": 64255,
+        "sha256": "f642d2f504eb7be015c3b75bfe129354fce0908e8a36b0a01e371cff798ffc61",
         "url": ""
       },
       "thumb": {
@@ -2176,11 +2176,11 @@
       "name": "Mill Scale Steel",
       "kind": "material",
       "category": "Metal",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/mill-scale-steel.apack",
-        "bytes": 121755,
-        "sha256": "30e6073617e325d23792b58001f0fbbf7ad048b90da708317301503fb7002061",
+        "bytes": 122698,
+        "sha256": "77e170a840a7b08c63d7dfa321c94e893e82eb17db9c6f6d7bf55088a8f168fa",
         "url": ""
       },
       "thumb": {
@@ -2195,11 +2195,11 @@
       "name": "Moss Cushion",
       "kind": "material",
       "category": "Ground",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/moss-cushion.apack",
-        "bytes": 74786,
-        "sha256": "cd67f82a93d68f52e3027888cee2c093fc39c612252e781164dc537da113c74d",
+        "bytes": 75111,
+        "sha256": "a05bfef4a4a992d4e5621f7527a1591f9be3ae570dce1fbda0c3b0bcf4e4ae1a",
         "url": ""
       },
       "thumb": {
@@ -2214,11 +2214,11 @@
       "name": "Painted Beadboard",
       "kind": "material",
       "category": "Wood",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/painted-beadboard.apack",
-        "bytes": 30528,
-        "sha256": "a1af3dc9b8e1870f0790b26edff595027ce23747745974608eed4fdd2c941489",
+        "bytes": 30946,
+        "sha256": "3ba59ac179da7899d351489af751601f0ed667292854f795bc406ec0778e869b",
         "url": ""
       },
       "thumb": {
@@ -2233,11 +2233,11 @@
       "name": "Pebble Beach",
       "kind": "material",
       "category": "Ground",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/pebble-beach.apack",
-        "bytes": 152673,
-        "sha256": "c769f1cf15ff270462d32eed1f58904c67988c1e05e08a0c4229a2d113f0cae6",
+        "bytes": 153178,
+        "sha256": "73bf2f845823afa84b8db8d323155ac3f293f9f1b34fc9fd869820110a7e5eda",
         "url": ""
       },
       "thumb": {
@@ -2252,11 +2252,11 @@
       "name": "Pewter Soft",
       "kind": "material",
       "category": "Metal",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/pewter-soft.apack",
-        "bytes": 76835,
-        "sha256": "1c9310ff0c02a8561c6903a2b78c451b2ec0b06d2ec0be9bb017a5be76400324",
+        "bytes": 77559,
+        "sha256": "93d818cc3507a80d5d150fd20d39766bb557fb7c712f87ff50eba71ad6b34f78",
         "url": ""
       },
       "thumb": {
@@ -2271,11 +2271,11 @@
       "name": "Pine Bark",
       "kind": "material",
       "category": "Wood",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/pine-bark.apack",
-        "bytes": 91572,
-        "sha256": "47c5e065a5e22d9ff686b15f4f99d124c132baf3e52e5925f13c05e629748835",
+        "bytes": 92342,
+        "sha256": "2c2a7700cca752b6c71bbd8d44bc9d568c6ac91455a40bfa06c0c18429a7a3bf",
         "url": ""
       },
       "thumb": {
@@ -2290,11 +2290,11 @@
       "name": "Plaster Trowelled",
       "kind": "material",
       "category": "Stone",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/plaster-trowelled.apack",
-        "bytes": 63126,
-        "sha256": "840c75cd9adc163fc88c8188caf48ad3863b60c98d8b8a425457cfeef4086db3",
+        "bytes": 63881,
+        "sha256": "aa342d619d670d1d246a43da096820f1f90c645c354e9ba7964de39c2c48d0bc",
         "url": ""
       },
       "thumb": {
@@ -2309,11 +2309,11 @@
       "name": "Reclaimed Barn Boards",
       "kind": "material",
       "category": "Wood",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/reclaimed-barn-boards.apack",
-        "bytes": 140041,
-        "sha256": "761516f4e448cb726ed6400572c8cdbc35df53da81aed6eaf4b64976c93a9a34",
+        "bytes": 141255,
+        "sha256": "1dd745b80982618bb1a271e4c2e8a15dfd7aa120e8c189138ccfb722ad339f46",
         "url": ""
       },
       "thumb": {
@@ -2328,11 +2328,11 @@
       "name": "Ripstop Nylon",
       "kind": "material",
       "category": "Fabric",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/ripstop-nylon.apack",
-        "bytes": 73825,
-        "sha256": "21074455de22fee2c4289e9d0a12f51aa8e461e6aa8c26307c38ac463bdcc0bb",
+        "bytes": 74149,
+        "sha256": "c4b0f46c80714da7a086a1dc6d29ba1f69400831c5d7f0eb95284a608ab80324",
         "url": ""
       },
       "thumb": {
@@ -2347,11 +2347,11 @@
       "name": "Riveted Plate",
       "kind": "material",
       "category": "Metal",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/riveted-plate.apack",
-        "bytes": 91655,
-        "sha256": "d5cd49d982df0e44a1dc86c81a79938dc2c4459341df5a37559077cdc2e4ffaa",
+        "bytes": 92095,
+        "sha256": "2e13040789f5787e936a99cdf167f55e983b731f89e5ed6efe9cd8dc92288c74",
         "url": ""
       },
       "thumb": {
@@ -2366,11 +2366,11 @@
       "name": "Rough Sawn Timber",
       "kind": "material",
       "category": "Wood",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/rough-sawn-timber.apack",
-        "bytes": 149037,
-        "sha256": "a8c363b1eeaa25ee3395d869318c2f17fcf329a6c4337051fe88917b48ba72c6",
+        "bytes": 149830,
+        "sha256": "f95383315b99c0dda3ac5f34113b210df60f77a5bf780538a122c4e474088e77",
         "url": ""
       },
       "thumb": {
@@ -2385,11 +2385,11 @@
       "name": "Rough Stucco",
       "kind": "material",
       "category": "Stone",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/rough-stucco.apack",
-        "bytes": 78983,
-        "sha256": "e05d97823ce9ec4285beeda1e2f4dd4fd18effb2469dc7efed930658163f07f8",
+        "bytes": 79432,
+        "sha256": "a610a4a4d0a6fbbcf3e002e5b52f1273c900630acd0ecc35bb6dd70d061b040e",
         "url": ""
       },
       "thumb": {
@@ -2404,11 +2404,11 @@
       "name": "Shou Sugi Ban",
       "kind": "material",
       "category": "Wood",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/shou-sugi-ban.apack",
-        "bytes": 138093,
-        "sha256": "3b8e172a370a24626406ce156ee7994e82329091a452d6373c902a1ab888a5b8",
+        "bytes": 139049,
+        "sha256": "0154a03d1a8ddabc066081e10aa4b8d2c1e6a10e71d9b83f1e107a4ca4781af6",
         "url": ""
       },
       "thumb": {
@@ -2423,11 +2423,11 @@
       "name": "Silver Tarnish Dark",
       "kind": "material",
       "category": "Metal",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/silver-tarnish-dark.apack",
-        "bytes": 121828,
-        "sha256": "84e3674fcbe6dbb9be42ed9b7c93339879b5c62aa7d78f0ab50816a79d63eb36",
+        "bytes": 122643,
+        "sha256": "9d209a3d50766161bf6c13b88b5bcaac30bb258ad19e0e6e441a651cc4dfd1ca",
         "url": ""
       },
       "thumb": {
@@ -2442,11 +2442,11 @@
       "name": "Sports Mesh",
       "kind": "material",
       "category": "Fabric",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/sports-mesh.apack",
-        "bytes": 85496,
-        "sha256": "f401f5239031c3e1ff3eb8eb645b35177f6bcc2ba59a03ba8e22cdc099e600f0",
+        "bytes": 86217,
+        "sha256": "315ac169fee15ba38dea78ad9f097c363fbb062699f58bad415ab4496a12165c",
         "url": ""
       },
       "thumb": {
@@ -2461,11 +2461,11 @@
       "name": "Standing Seam Roof",
       "kind": "material",
       "category": "Metal",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/standing-seam-roof.apack",
-        "bytes": 93260,
-        "sha256": "99cdfcf00742da5c07b8d06441abd07f116d1bab272c08dd74dfb3cfc84bcc0b",
+        "bytes": 94058,
+        "sha256": "04c57b7d0a8a9681a48880a7674a674974467afd95d891e620810dcf22e8a67d",
         "url": ""
       },
       "thumb": {
@@ -2480,11 +2480,11 @@
       "name": "Tartan Wool",
       "kind": "material",
       "category": "Fabric",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/tartan-wool.apack",
-        "bytes": 65572,
-        "sha256": "30683fb1f1b0437bd75655b96731d2f6b44960261acf021eb74edd708cf81404",
+        "bytes": 65650,
+        "sha256": "b77ffad715e16bfd9c9b666fa1816af7ce0bf328ddf25c6233d06becfd9a20d1",
         "url": ""
       },
       "thumb": {
@@ -2499,11 +2499,11 @@
       "name": "Waxed Canvas",
       "kind": "material",
       "category": "Fabric",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/waxed-canvas.apack",
-        "bytes": 149383,
-        "sha256": "6c0af6c8efaf6a59375087512816ff95ec6e41571e2acc0aa25f908f95380c94",
+        "bytes": 150306,
+        "sha256": "3f0bac63c1eb953997432b3a1d133219d6d2dd30667d0d3642f1d3db63fc4132",
         "url": ""
       },
       "thumb": {
@@ -2518,11 +2518,11 @@
       "name": "Wicker Weave",
       "kind": "material",
       "category": "Wood",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/wicker-weave.apack",
-        "bytes": 129959,
-        "sha256": "0ff16bfcc9c1c8970984e2fd00c7db37aa75add88160a818a4858ecb7acb992c",
+        "bytes": 130273,
+        "sha256": "db4c5d4b5ce30adf59f3f9d812a384e788ec120276dbb9d8833848ca617e480f",
         "url": ""
       },
       "thumb": {
@@ -2537,11 +2537,11 @@
       "name": "Zebrawood Stripe",
       "kind": "material",
       "category": "Wood",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/zebrawood-stripe.apack",
-        "bytes": 70287,
-        "sha256": "d19ffec65654e4e7372bcae816e7bacc1a735ff4d995002b6c9b0533a2fa5be8",
+        "bytes": 70678,
+        "sha256": "26df3f3919ed44284a39ee9403b744aa5265610458298fc42ce511a19def68eb",
         "url": ""
       },
       "thumb": {
@@ -2556,11 +2556,11 @@
       "name": "Zellige Tiles",
       "kind": "material",
       "category": "Stone",
-      "revision": 2,
+      "revision": 3,
       "pack": {
         "file": "packs/zellige-tiles.apack",
-        "bytes": 128103,
-        "sha256": "9a40b60ded38b6ba7d59f2381741369bae3b04b9ca1586a1bed9029a8e71ce6c",
+        "bytes": 128368,
+        "sha256": "4c174b112ddd54e9bcf71c8d3673aa08312e6fbc3d3247650b80f3a543729a42",
         "url": ""
       },
       "thumb": {
